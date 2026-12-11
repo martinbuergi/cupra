@@ -1,0 +1,56 @@
+/* rdisc — legal disclaimers */
+.rdisc {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 20px 20px 40px;
+  background: var(--c-bg);
+  color: var(--c-text-subtle);
+}
+
+.rdisc .rdisc-item {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.rdisc .rdisc-item:not(.is-in) {
+  visibility: hidden;
+}
+
+.rdisc .rdisc-index {
+  flex: none;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text-subtlest);
+}
+
+.rdisc .rdisc-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+}
+
+.rdisc .rdisc-text strong {
+  font-weight: 700;
+}
+
+@media (width < 1024px) {
+  .rdisc {
+    padding-bottom: 16px;
+  }
+}
+
+@media (width >= 1024px) {
+  .rdisc .rdisc-item {
+    padding: 0 40px;
+  }
+}

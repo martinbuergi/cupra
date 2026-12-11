@@ -1,0 +1,111 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-11T17:00:53.457Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 1,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 1,
+   "missingButtons": 4,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 6,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [
+   ".cmp-image-title-cards__slider-container=.universe-rail"
+  ],
+  "reason": "session-variable on the source: the en universe rail is the same continuous marquee as es-es (swiper autoplay delay 0, speed 5000) — which cards are on-page differs per capture (published 1440 run 15:33: origin froze CUPRA DESIGN HOUSE / Movistar, served showed other cards; stardust/replica/gates/all-1440/en/content.json). en has no campaign pop-up.",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 27,
+   "textNodes": 106,
+   "controls": 87,
+   "total": 1
+  },
+  "groups": [
+   {
+    "kind": "TEXT HIDDEN",
+    "advisory": false,
+    "n": 1,
+    "clipper": "div.hero-desc",
+    "path": "div.shell.hero-content > div.hero-info > div.hero-desc > p",
+    "text": "born from pure impulse, a new force is charging. witness the",
+    "cutMin": 16,
+    "cutMax": 16
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.universe-rail",
+    "path": "div.universe-rail > div.universe-track.is-moving > div.ucard.swiper-slide-prev > a.ucard-link",
+    "text": "cupra for fcb",
+    "cutMin": 137,
+    "cutMax": 159
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hero-cars",
+    "path": "div.hero-cars-track > div.hero-car > div.hero-car-text > p",
+    "text": "terramar",
+    "cutMin": 48,
+    "cutMax": 48
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.chips",
+    "path": "div.chips > div.chips-row > ul > li",
+    "text": "route planner",
+    "cutMin": 84,
+    "cutMax": 84
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.universe-rail",
+    "path": "div.ucard.swiper-slide-next > a.ucard-link > div.ucard-title > h3#cupra-raval-vz-custom-cupra-by-abt",
+    "text": "cupra raval vz custom cupra by abt",
+    "cutMin": 110,
+    "cutMax": 110
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 5,
+   "offPage": 26,
+   "textNodes": 109,
+   "controls": 94,
+   "total": 1
+  },
+  "source": "content-presence"
+ }
+}

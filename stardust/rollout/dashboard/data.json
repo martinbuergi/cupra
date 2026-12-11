@@ -1,0 +1,176 @@
+{
+  "generatedAt": "2026-12-11T17:09:37.949Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.cupra.com/es-es/",
+    "liveHost": "main--8535ca2b--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 7,
+    "prototyped": 7,
+    "deployed": 7,
+    "optimised": 7
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 7
+  },
+  "pages": [
+    {
+      "slug": "en",
+      "path": "/en/",
+      "stage": "optimised",
+      "templateId": "landing",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-es",
+      "path": "/es-es/",
+      "stage": "optimised",
+      "templateId": "es-es",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-es-coches-raval",
+      "path": "/es-es/coches/raval",
+      "stage": "optimised",
+      "templateId": "es-es-coches-raval",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "path": "/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "stage": "optimised",
+      "templateId": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+      "path": "/es-es/coches/raval/caracteristicas-raval-endurance",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+      "path": "/es-es/coches/raval/caracteristicas-raval-plus",
+      "stage": "optimised",
+      "templateId": "es-es-coches-raval-caracteristicas-raval-plus",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+      "path": "/es-es/coches/raval/caracteristicas-raval-vz",
+      "stage": "optimised",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "es-es",
+      "archetype": "es-es",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "es-es-coches-raval",
+      "archetype": "es-es-coches-raval",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "es-es-coches-raval-caracteristicas-raval-plus",
+      "archetype": "es-es-coches-raval-caracteristicas-raval-plus",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "archetype": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "landing",
+      "archetype": "en",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "program",
+      "archetype": "es-es-coches-raval-caracteristicas-raval-endurance",
+      "pageCount": 2,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 2
+      }
+    }
+  ],
+  "blocks": {
+    "total": 27,
+    "converted": 27
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": null
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 12
+    },
+    "byAutofix": {}
+  }
+}

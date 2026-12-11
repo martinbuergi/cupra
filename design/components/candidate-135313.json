@@ -1,0 +1,39 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-135313",
+  "title": "header-specs",
+  "properties": [
+    {
+      "name": "back-link",
+      "type": "link"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "text",
+      "type": "richtext"
+    },
+    {
+      "name": "stats",
+      "type": "list",
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "required": true
+    },
+    {
+      "name": "disclaimer",
+      "type": "richtext"
+    }
+  ]
+}

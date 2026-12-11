@@ -1,0 +1,156 @@
+/* cmedia — content + media, media left */
+.cmedia {
+  --hm: 32px;
+  --hm-lh: 40px;
+  --sp-xxxl: 40px;
+  --sp-l: 24px;
+  --sp-m: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: var(--sp-xxxl) var(--margin);
+}
+
+.cmedia [data-reveal] {
+  will-change: opacity, transform;
+}
+
+.cmedia .cmedia-media {
+  position: relative;
+  width: 100%;
+  max-width: 304px;
+  aspect-ratio: 1;
+  margin-left: calc(-1 * var(--margin));
+  overflow: hidden;
+  border-radius: 0 8px 8px 0;
+}
+
+.cmedia .cmedia-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cmedia .cmedia-title {
+  font-size: var(--hm);
+  line-height: var(--hm-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.cmedia .cmedia-text {
+  margin-top: var(--sp-m);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  color: var(--c-text);
+}
+
+.cmedia .cmedia-buttons p {
+  display: contents;
+}
+
+/* the source separates its paragraphs with an empty one (one line) */
+.cmedia .cmedia-text p + p {
+  margin-top: 24px;
+}
+
+.cmedia .cmedia-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: var(--sp-m);
+}
+
+@media (width < 1024px) {
+  .cmedia {
+    padding-top: 40px;
+  }
+
+  .cmedia .cmedia-text {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .cmedia .cmedia-buttons .btn {
+    height: 40px;
+    padding: 8px 12px;
+  }
+}
+
+@media (width >= 480px) {
+  .cmedia {
+    --sp-xxxl: 56px;
+  }
+
+  .cmedia .cmedia-media {
+    max-width: 456px;
+  }
+}
+
+@media (width >= 768px) {
+  .cmedia {
+    --sp-xxxl: 72px;
+    --sp-l: 32px;
+  }
+
+  .cmedia .cmedia-media {
+    max-width: 736px;
+    border-radius: 0 20px 20px 0;
+  }
+
+  .cmedia .cmedia-text {
+    margin-top: 16px;
+  }
+}
+
+@media (width >= 1024px) {
+  .cmedia {
+    flex-direction: row;
+    gap: 40px;
+    max-width: 1920px;
+    margin: 0 auto;
+  }
+
+  .cmedia .cmedia-media {
+    flex: 1 0 auto;
+    max-width: 496px;
+  }
+
+  .cmedia .cmedia-info {
+    display: flex;
+    flex-direction: column;
+    width: 380px;
+    margin: auto;
+  }
+
+  .cmedia .cmedia-text {
+    margin-top: var(--sp-l);
+    line-height: 24px;
+  }
+}
+
+@media (width >= 1440px) {
+  .cmedia {
+    --hm: 40px;
+    --hm-lh: 48px;
+    --sp-xxxl: 88px;
+    --sp-l: 40px;
+    --sp-m: 24px;
+
+    padding-top: 90px;
+  }
+
+  .cmedia .cmedia-media {
+    width: 705px;
+    max-width: 705px;
+  }
+
+  .cmedia .cmedia-info {
+    width: 435px;
+  }
+}

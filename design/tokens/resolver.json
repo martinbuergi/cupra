@@ -1,0 +1,125 @@
+{
+  "version": "2025.10",
+  "sets": {
+    "base": {
+      "sources": [
+        {
+          "$ref": "tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "media": {
+      "contexts": {
+        "base": [],
+        "width-480px": [
+          {
+            "margin": {
+              "$type": "dimension",
+              "$value": {
+                "value": 24,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--margin"
+                }
+              }
+            }
+          }
+        ],
+        "width-768px": [
+          {
+            "margin": {
+              "$type": "dimension",
+              "$value": {
+                "value": 32,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--margin"
+                }
+              }
+            },
+            "header": {
+              "h": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 88,
+                  "unit": "px"
+                }
+              }
+            }
+          }
+        ],
+        "width-1024px": [
+          {
+            "margin": {
+              "$type": "dimension",
+              "$value": {
+                "value": 40,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--margin"
+                }
+              }
+            }
+          }
+        ],
+        "width-1440px": [
+          {
+            "header": {
+              "h": {
+                "$type": "dimension",
+                "$value": {
+                  "value": 96,
+                  "unit": "px"
+                }
+              }
+            }
+          }
+        ],
+        "width-1920px": [
+          {
+            "margin": {
+              "$type": "dimension",
+              "$value": {
+                "value": 48,
+                "unit": "px"
+              },
+              "$extensions": {
+                "com.stardust": {
+                  "cssName": "--margin"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "default": "base",
+      "$extensions": {
+        "com.stardust": {
+          "conditions": {
+            "width-480px": "@media (width >= 480px)",
+            "width-768px": "@media (width >= 768px)",
+            "width-1024px": "@media (width >= 1024px)",
+            "width-1440px": "@media (width >= 1440px)",
+            "width-1920px": "@media (width >= 1920px)"
+          }
+        }
+      }
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/base"
+    },
+    {
+      "$ref": "#/modifiers/media"
+    }
+  ]
+}

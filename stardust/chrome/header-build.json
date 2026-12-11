@@ -1,0 +1,2932 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--8535ca2b--aemcoder.aem.page/es-es/nav",
+ "at": "2026-12-11T14:16:35.315Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "360": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "Go to Homepage",
+     "key": "go to homepage",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>div>a",
+     "href": "https://main--8535ca2b--aemcoder.aem.page/es-es/",
+     "expanded": null,
+     "rect": [
+      16,
+      16,
+      56,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Button to open the navigation menu",
+     "key": "button to open the navigation menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>header>div>div>div>div>div>div:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      304,
+      16,
+      40,
+      40
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "CUPRA For Business",
+          "href": "https://www.cupra.com/es-es/cupra-for-business"
+         },
+         {
+          "text": "CUPRA Canarias",
+          "href": "https://www.cupra.com/es-es/canarias"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Pedir cita taller",
+          "href": "https://www.cupra.com/es-es/propietarios/red"
+         },
+         {
+          "text": "Contacto",
+          "href": "https://www.cupra.com/es-es/contacto"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Configurador",
+          "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Modelos",
+         "Ofertas y Stock",
+         "CUPRA Approved Vehículos de Ocasión",
+         "Propietarios",
+         "Universo CUPRA",
+         "Coches eléctricos e híbridos",
+         "Cookies",
+         "Accesibilidad"
+        ],
+        "options": 0,
+        "rect": [
+         17,
+         113,
+         326,
+         692
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.gnav"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 250,
+         "delay": 120,
+         "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "bottom",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        }
+       ],
+       "shot": "360-001-Button-to-open-the-navigation-menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "CUPRA For Business",
+          "href": "https://www.cupra.com/es-es/cupra-for-business"
+         },
+         {
+          "text": "CUPRA Canarias",
+          "href": "https://www.cupra.com/es-es/canarias"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Pedir cita taller",
+          "href": "https://www.cupra.com/es-es/propietarios/red"
+         },
+         {
+          "text": "Contacto",
+          "href": "https://www.cupra.com/es-es/contacto"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Configurador",
+          "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Modelos",
+         "Ofertas y Stock",
+         "CUPRA Approved Vehículos de Ocasión",
+         "Propietarios",
+         "Universo CUPRA",
+         "Coches eléctricos e híbridos",
+         "Cookies",
+         "Accesibilidad"
+        ],
+        "options": 0,
+        "rect": [
+         17,
+         113,
+         326,
+         692
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.gnav"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 250,
+         "delay": 120,
+         "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "bottom",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        }
+       ],
+       "shot": "360-002-Button-to-open-the-navigation-menu-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Modelos",
+       "key": "modelos",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(1)>span",
+       "expanded": null,
+       "rect": [
+        17,
+        113,
+        59,
+        16
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "NUEVO CUPRA RAVAL",
+            "href": "https://main--8535ca2b--aemcoder.aem.page/es-es/coches/raval"
+           },
+           {
+            "text": "NUEVO CUPRA BORN",
+            "href": "https://www.cupra.com/es-es/coches/born"
+           },
+           {
+            "text": "CUPRA TERRAMAR",
+            "href": "https://www.cupra.com/es-es/coches/terramar"
+           },
+           {
+            "text": "CUPRA FORMENTOR",
+            "href": "https://www.cupra.com/es-es/coches/formentor"
+           },
+           {
+            "text": "CUPRA LEÓN",
+            "href": "https://www.cupra.com/es-es/coches/leon"
+           },
+           {
+            "text": "CUPRA LEÓN SPORTSTOURER",
+            "href": "https://www.cupra.com/es-es/coches/leon-sportstourer"
+           },
+           {
+            "text": "CUPRA TAVASCAN",
+            "href": "https://www.cupra.com/es-es/coches/tavascan"
+           }
+          ],
+          "headings": [],
+          "images": 7,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           613
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-003-Modelos-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "NUEVO CUPRA RAVAL",
+            "href": "https://main--8535ca2b--aemcoder.aem.page/es-es/coches/raval"
+           },
+           {
+            "text": "NUEVO CUPRA BORN",
+            "href": "https://www.cupra.com/es-es/coches/born"
+           },
+           {
+            "text": "CUPRA TERRAMAR",
+            "href": "https://www.cupra.com/es-es/coches/terramar"
+           },
+           {
+            "text": "CUPRA FORMENTOR",
+            "href": "https://www.cupra.com/es-es/coches/formentor"
+           },
+           {
+            "text": "CUPRA LEÓN",
+            "href": "https://www.cupra.com/es-es/coches/leon"
+           },
+           {
+            "text": "CUPRA LEÓN SPORTSTOURER",
+            "href": "https://www.cupra.com/es-es/coches/leon-sportstourer"
+           },
+           {
+            "text": "CUPRA TAVASCAN",
+            "href": "https://www.cupra.com/es-es/coches/tavascan"
+           }
+          ],
+          "headings": [],
+          "images": 7,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           613
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-004-Modelos-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Ofertas y Stock",
+       "key": "ofertas y stock",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(2)>span",
+       "expanded": null,
+       "rect": [
+        17,
+        161,
+        105,
+        16
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Vehículos nuevos en Stock",
+            "href": "https://www.cupra.com/es-es/localizador-stock"
+           },
+           {
+            "text": "Servicios Financieros",
+            "href": "https://www.cupra.com/es-es/servicios-financieros"
+           },
+           {
+            "text": "Vehículos de Ocasión en Stock",
+            "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+           },
+           {
+            "text": "Encuéntranos",
+            "href": "https://www.cupra.com/es-es/red"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Ofertas CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-005-Ofertas-y-Stock-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Vehículos nuevos en Stock",
+            "href": "https://www.cupra.com/es-es/localizador-stock"
+           },
+           {
+            "text": "Servicios Financieros",
+            "href": "https://www.cupra.com/es-es/servicios-financieros"
+           },
+           {
+            "text": "Vehículos de Ocasión en Stock",
+            "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+           },
+           {
+            "text": "Encuéntranos",
+            "href": "https://www.cupra.com/es-es/red"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Ofertas CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-006-Ofertas-y-Stock-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Ofertas CUPRA",
+         "key": "ofertas cupra",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>span",
+         "expanded": null,
+         "rect": [
+          17,
+          185,
+          326,
+          20
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "CUPRA Formentor",
+              "href": "https://www.cupra.com/es-es/ofertas-formentor?model=formentor"
+             },
+             {
+              "text": "CUPRA Terramar",
+              "href": "https://www.cupra.com/es-es/ofertas-terramar?model=terramar"
+             },
+             {
+              "text": "CUPRA León",
+              "href": "https://www.cupra.com/es-es/ofertas-leon?model=le%C3%B3n"
+             },
+             {
+              "text": "CUPRA León Sportstourer",
+              "href": "https://www.cupra.com/es-es/ofertas-leon-sportstourer?model=le%C3%B3n-sportstourer"
+             },
+             {
+              "text": "CUPRA Tavascan",
+              "href": "https://www.cupra.com/es-es/ofertas-tavascan?model=tavascan"
+             },
+             {
+              "text": "CUPRA Born",
+              "href": "https://www.cupra.com/es-es/ofertas-born?model=born"
+             },
+             {
+              "text": "CUPRA Raval",
+              "href": "https://www.cupra.com/es-es/ofertas-raval?model=raval"
+             },
+             {
+              "text": "Todas las ofertas CUPRA",
+              "href": "https://www.cupra.com/es-es/ofertas"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             17,
+             229,
+             326,
+             332
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-007-Ofertas-CUPRA-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "CUPRA Approved Vehículos de Ocasión",
+       "key": "cupra approved vehículos de ocasión",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(3)>span",
+       "expanded": null,
+       "rect": [
+        17,
+        209,
+        272,
+        16
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Vehículos de ocasión en Stock",
+            "href": "https://www.cupraofficial.es/localizador-stock?t_cartype=used"
+           },
+           {
+            "text": "Beneficios CUPRA Approved",
+            "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-008-CUPRA-Approved-Veh-culos-de-Ocasi-n-clic.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Vehículos de ocasión en Stock",
+            "href": "https://www.cupraofficial.es/localizador-stock?t_cartype=used"
+           },
+           {
+            "text": "Beneficios CUPRA Approved",
+            "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-009-CUPRA-Approved-Veh-culos-de-Ocasi-n-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Propietarios",
+       "key": "propietarios",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(4)>span",
+       "expanded": null,
+       "rect": [
+        17,
+        257,
+        84,
+        16
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Hub Propietarios",
+            "href": "https://www.cupra.com/es-es/propietarios"
+           },
+           {
+            "text": "Servicio Oficial CUPRA",
+            "href": "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra"
+           },
+           {
+            "text": "Conectividad",
+            "href": "https://www.cupra.com/es-es/propietarios/cupra-connect"
+           },
+           {
+            "text": "CUPRA Tribe",
+            "href": "https://www.cupra.com/es-es/propietarios/membresia-tribu-cupra"
+           },
+           {
+            "text": "Consejos y Guías",
+            "href": "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche"
+           },
+           {
+            "text": "Asistencia y Atención al Cliente",
+            "href": "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra"
+           },
+           {
+            "text": "Ofertas Posventa",
+            "href": "https://www.cupra.com/es-es/propietarios/ofertas-posventa"
+           },
+           {
+            "text": "Calculadora de Mantenimiento",
+            "href": "https://calculadoramantenimiento.cupraofficial.es/home"
+           },
+           {
+            "text": "Pide Cita Taller",
+            "href": "https://www.cupra.com/es-es/propietarios/red"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Sobre tu CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-010-Propietarios-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Hub Propietarios",
+            "href": "https://www.cupra.com/es-es/propietarios"
+           },
+           {
+            "text": "Servicio Oficial CUPRA",
+            "href": "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra"
+           },
+           {
+            "text": "Conectividad",
+            "href": "https://www.cupra.com/es-es/propietarios/cupra-connect"
+           },
+           {
+            "text": "CUPRA Tribe",
+            "href": "https://www.cupra.com/es-es/propietarios/membresia-tribu-cupra"
+           },
+           {
+            "text": "Consejos y Guías",
+            "href": "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche"
+           },
+           {
+            "text": "Asistencia y Atención al Cliente",
+            "href": "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra"
+           },
+           {
+            "text": "Ofertas Posventa",
+            "href": "https://www.cupra.com/es-es/propietarios/ofertas-posventa"
+           },
+           {
+            "text": "Calculadora de Mantenimiento",
+            "href": "https://calculadoramantenimiento.cupraofficial.es/home"
+           },
+           {
+            "text": "Pide Cita Taller",
+            "href": "https://www.cupra.com/es-es/propietarios/red"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Sobre tu CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-011-Propietarios-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Sobre tu CUPRA",
+         "key": "sobre tu cupra",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>span",
+         "expanded": null,
+         "rect": [
+          17,
+          209,
+          326,
+          20
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 1,
+           "panel": {
+            "links": [
+             {
+              "text": "Información de tu coche",
+              "href": "https://www.cupra.com/es-es/propietarios/informacion-del-coche"
+             },
+             {
+              "text": "Manuales",
+              "href": "https://www.cupra.com/es-es/propietarios/manuales-cupra"
+             },
+             {
+              "text": "Garantías",
+              "href": "https://www.cupra.com/es-es/propietarios/garantias-de-coche"
+             },
+             {
+              "text": "Asistencia en Carretera",
+              "href": "https://www.cupra.com/es-es/propietarios/asistencia-carretera-cupra"
+             },
+             {
+              "text": "CUPRA Care",
+              "href": "https://www.cupra.com/es-es/propietarios/seguro-coche-cupra"
+             },
+             {
+              "text": "Accesorios",
+              "href": "https://www.cupra.com/es-es/propietarios/accesorios-de-coche"
+             },
+             {
+              "text": "Actualización de Software",
+              "href": "https://www.cupra.com/es-es/propietarios/actualizaciones-ota"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             17,
+             253,
+             326,
+             288
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-012-Sobre-tu-CUPRA-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Universo CUPRA",
+       "key": "universo cupra",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(5)>span",
+       "expanded": null,
+       "rect": [
+        17,
+        305,
+        114,
+        16
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Descubre el Universo CUPRA",
+            "href": "https://www.cupra.com/es-es/universo-cupra"
+           },
+           {
+            "text": "Embajadores",
+            "href": "https://www.cupra.com/es-es/universo-cupra/tribu-cupra"
+           },
+           {
+            "text": "CUPRA SHOP",
+            "href": "http://shop.cupraofficial.com/es-es/pages/cuprashop-landing"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Patrocinios",
+           "Concept Cars",
+           "Race Cars",
+           "Sobre CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-013-Universo-CUPRA-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Descubre el Universo CUPRA",
+            "href": "https://www.cupra.com/es-es/universo-cupra"
+           },
+           {
+            "text": "Embajadores",
+            "href": "https://www.cupra.com/es-es/universo-cupra/tribu-cupra"
+           },
+           {
+            "text": "CUPRA SHOP",
+            "href": "http://shop.cupraofficial.com/es-es/pages/cuprashop-landing"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Patrocinios",
+           "Concept Cars",
+           "Race Cars",
+           "Sobre CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-014-Universo-CUPRA-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Patrocinios",
+         "key": "patrocinios",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>span",
+         "expanded": null,
+         "rect": [
+          17,
+          213,
+          326,
+          20
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Pádel",
+              "href": "https://www.cupra.com/es-es/universo-cupra/padel"
+             },
+             {
+              "text": "Next Gen",
+              "href": "https://www.cupra.com/es-es/universo-cupra/next-gen"
+             },
+             {
+              "text": "Música",
+              "href": "https://www.cupra.com/es-es/universo-cupra/musica"
+             },
+             {
+              "text": "Barcelona FC",
+              "href": "https://www.cupra.com/es-es/universo-cupra/patrocinios-y-colaboraciones/fc-barcelona"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             17,
+             257,
+             326,
+             156
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-015-Patrocinios-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Concept Cars",
+         "key": "concept cars",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>span",
+         "expanded": null,
+         "rect": [
+          17,
+          233,
+          326,
+          20
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "CUPRA Tindaya",
+              "href": "https://www.cupra.com/es-es/universo-cupra/noticias/coches/cupra-tindaya-showcar-iaa-mobility-2025"
+             },
+             {
+              "text": "CUPRA DarkRebel",
+              "href": "https://www.cupra.com/es-es/universo-cupra/noticias/coches/el-cupra-darkrebel-desvelado-como-concept-car-en-la-volkswagen-group-night-durante-el-salon-iaa-de-munich"
+             },
+             {
+              "text": "CUPRA Urban Rebel Racing",
+              "href": "https://www.cupra.com/es-es/concept-cars/urbanrebel-racing"
+             },
+             {
+              "text": "CUPRA Tavascan Extreme E",
+              "href": "https://www.cupra.com/es-es/concept-cars/tavascan-extrem-e"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             17,
+             277,
+             326,
+             156
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-016-Concept-Cars-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Race Cars",
+         "key": "race cars",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(5)>span",
+         "expanded": null,
+         "rect": [
+          17,
+          253,
+          326,
+          20
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "CUPRA León VZ TCR",
+              "href": "https://www.cupra.com/es-es/coches/leon-vz-tcr"
+             },
+             {
+              "text": "CUPRA e-Racer",
+              "href": "https://www.cupra.com/es-es/coches/leon-e-racer"
+             },
+             {
+              "text": "CUPRA Formula E",
+              "href": "https://www.cupra.com/es-es/universo-cupra/racing/formula-e"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             17,
+             297,
+             326,
+             112
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-017-Race-Cars-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Sobre CUPRA",
+         "key": "sobre cupra",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(6)>span",
+         "expanded": null,
+         "rect": [
+          17,
+          273,
+          326,
+          20
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Sobre nosotros",
+              "href": "https://www.cupra.com/es-es/universo-cupra/sobre-cupra/sobre-nosotros"
+             },
+             {
+              "text": "Preguntas frecuentes",
+              "href": "https://www.cupra.com/es-es/faqs"
+             },
+             {
+              "text": "Noticias",
+              "href": "https://www.cupra.com/es-es/universo-cupra/noticias"
+             },
+             {
+              "text": "Trabaja con nosotros",
+              "href": "https://www.cupra.com/es-es/trabaja-con-nosotros"
+             },
+             {
+              "text": "Integridad y Compliance",
+              "href": "https://www.cupra.com/es-es/integridad-compliance"
+             },
+             {
+              "text": "CUPRA Design House",
+              "href": "https://www.cupra.com/es-es/cupra-design-house"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             17,
+             317,
+             326,
+             244
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "360-018-Sobre-CUPRA-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Coches eléctricos e híbridos",
+       "key": "coches eléctricos e híbridos",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(6)>span",
+       "expanded": null,
+       "rect": [
+        17,
+        353,
+        196,
+        16
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Híbridos y eléctricos CUPRA",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos"
+           },
+           {
+            "text": "Carga Pública",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica"
+           },
+           {
+            "text": "Carga en casa",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa"
+           },
+           {
+            "text": "Incentivos & Beneficios",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios"
+           },
+           {
+            "text": "Tips",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/tips"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-019-Coches-el-ctricos-e-h-bridos-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 13,
+         "panel": {
+          "links": [
+           {
+            "text": "Híbridos y eléctricos CUPRA",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos"
+           },
+           {
+            "text": "Carga Pública",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica"
+           },
+           {
+            "text": "Carga en casa",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa"
+           },
+           {
+            "text": "Incentivos & Beneficios",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios"
+           },
+           {
+            "text": "Tips",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/tips"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           17,
+           109,
+           326,
+           590
+          ]
+         },
+         "expanded": null,
+         "focus": "body",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "360-020-Coches-el-ctricos-e-h-bridos-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Cookies",
+       "key": "cookies",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(9)>span:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        17,
+        517,
+        55,
+        20
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Accesibilidad",
+       "key": "accesibilidad",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(9)>span:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        17,
+        673,
+        89,
+        20
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 72,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 72,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 20,
+   "truncated": null,
+   "loads": 1,
+   "requests": 36,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "Go to Homepage",
+     "key": "go to homepage",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>div>a",
+     "href": "https://main--8535ca2b--aemcoder.aem.page/es-es/",
+     "expanded": null,
+     "rect": [
+      40,
+      24,
+      284,
+      48
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Encuéntranos",
+     "key": "encuéntranos",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>div>div>div:nth-of-type(1)>span:nth-of-type(1)>p>a",
+     "href": "https://www.cupra.com/es-es/red",
+     "expanded": null,
+     "rect": [
+      762,
+      36,
+      139,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Configurador",
+     "key": "configurador",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>div>div>div:nth-of-type(1)>span:nth-of-type(2)>p>a",
+     "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es",
+     "expanded": null,
+     "rect": [
+      951,
+      36,
+      139,
+      24
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Button to open the navigation menu",
+     "key": "button to open the navigation menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>header>div>div>div>div>div>div:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      1352,
+      24,
+      48,
+      48
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "CUPRA For Business",
+          "href": "https://www.cupra.com/es-es/cupra-for-business"
+         },
+         {
+          "text": "CUPRA Canarias",
+          "href": "https://www.cupra.com/es-es/canarias"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Pedir cita taller",
+          "href": "https://www.cupra.com/es-es/propietarios/red"
+         },
+         {
+          "text": "Contacto",
+          "href": "https://www.cupra.com/es-es/contacto"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Configurador",
+          "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Modelos",
+         "Ofertas y Stock",
+         "CUPRA Approved Vehículos de Ocasión",
+         "Propietarios",
+         "Universo CUPRA",
+         "Coches eléctricos e híbridos",
+         "Cookies",
+         "Accesibilidad"
+        ],
+        "options": 0,
+        "rect": [
+         33,
+         142,
+         458,
+         581
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.gnav"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 250,
+         "delay": 120,
+         "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "bottom",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        }
+       ],
+       "shot": "1440-001-Button-to-open-the-navigation-menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "CUPRA For Business",
+          "href": "https://www.cupra.com/es-es/cupra-for-business"
+         },
+         {
+          "text": "CUPRA Canarias",
+          "href": "https://www.cupra.com/es-es/canarias"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Pedir cita taller",
+          "href": "https://www.cupra.com/es-es/propietarios/red"
+         },
+         {
+          "text": "Contacto",
+          "href": "https://www.cupra.com/es-es/contacto"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Configurador",
+          "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [
+         "Modelos",
+         "Ofertas y Stock",
+         "CUPRA Approved Vehículos de Ocasión",
+         "Propietarios",
+         "Universo CUPRA",
+         "Coches eléctricos e híbridos",
+         "Cookies",
+         "Accesibilidad"
+        ],
+        "options": 0,
+        "rect": [
+         33,
+         142,
+         458,
+         581
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 300,
+         "delay": 0,
+         "easing": "ease",
+         "target": "nav.gnav"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 250,
+         "delay": 120,
+         "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "bottom",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.burger-inner"
+        }
+       ],
+       "shot": "1440-002-Button-to-open-the-navigation-menu-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Modelos",
+       "key": "modelos",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(1)>span",
+       "expanded": null,
+       "rect": [
+        46,
+        142,
+        59,
+        16
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "NUEVO CUPRA RAVAL",
+            "href": "https://main--8535ca2b--aemcoder.aem.page/es-es/coches/raval"
+           },
+           {
+            "text": "NUEVO CUPRA BORN",
+            "href": "https://www.cupra.com/es-es/coches/born"
+           },
+           {
+            "text": "CUPRA TERRAMAR",
+            "href": "https://www.cupra.com/es-es/coches/terramar"
+           },
+           {
+            "text": "CUPRA FORMENTOR",
+            "href": "https://www.cupra.com/es-es/coches/formentor"
+           },
+           {
+            "text": "CUPRA LEÓN",
+            "href": "https://www.cupra.com/es-es/coches/leon"
+           },
+           {
+            "text": "CUPRA LEÓN SPORTSTOURER",
+            "href": "https://www.cupra.com/es-es/coches/leon-sportstourer"
+           },
+           {
+            "text": "CUPRA TAVASCAN",
+            "href": "https://www.cupra.com/es-es/coches/tavascan"
+           }
+          ],
+          "headings": [],
+          "images": 7,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-003-Modelos-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "NUEVO CUPRA RAVAL",
+            "href": "https://main--8535ca2b--aemcoder.aem.page/es-es/coches/raval"
+           },
+           {
+            "text": "NUEVO CUPRA BORN",
+            "href": "https://www.cupra.com/es-es/coches/born"
+           },
+           {
+            "text": "CUPRA TERRAMAR",
+            "href": "https://www.cupra.com/es-es/coches/terramar"
+           },
+           {
+            "text": "CUPRA FORMENTOR",
+            "href": "https://www.cupra.com/es-es/coches/formentor"
+           },
+           {
+            "text": "CUPRA LEÓN",
+            "href": "https://www.cupra.com/es-es/coches/leon"
+           },
+           {
+            "text": "CUPRA LEÓN SPORTSTOURER",
+            "href": "https://www.cupra.com/es-es/coches/leon-sportstourer"
+           },
+           {
+            "text": "CUPRA TAVASCAN",
+            "href": "https://www.cupra.com/es-es/coches/tavascan"
+           }
+          ],
+          "headings": [],
+          "images": 7,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-004-Modelos-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Ofertas y Stock",
+       "key": "ofertas y stock",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(2)>span",
+       "expanded": null,
+       "rect": [
+        46,
+        192,
+        105,
+        16
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Vehículos nuevos en Stock",
+            "href": "https://www.cupra.com/es-es/localizador-stock"
+           },
+           {
+            "text": "Servicios Financieros",
+            "href": "https://www.cupra.com/es-es/servicios-financieros"
+           },
+           {
+            "text": "Vehículos de Ocasión en Stock",
+            "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+           },
+           {
+            "text": "Encuéntranos",
+            "href": "https://www.cupra.com/es-es/red"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Ofertas CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-005-Ofertas-y-Stock-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Vehículos nuevos en Stock",
+            "href": "https://www.cupra.com/es-es/localizador-stock"
+           },
+           {
+            "text": "Servicios Financieros",
+            "href": "https://www.cupra.com/es-es/servicios-financieros"
+           },
+           {
+            "text": "Vehículos de Ocasión en Stock",
+            "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+           },
+           {
+            "text": "Encuéntranos",
+            "href": "https://www.cupra.com/es-es/red"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Ofertas CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-006-Ofertas-y-Stock-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Ofertas CUPRA",
+         "key": "ofertas cupra",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>span",
+         "expanded": null,
+         "rect": [
+          491,
+          205,
+          458,
+          20
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "CUPRA Formentor",
+              "href": "https://www.cupra.com/es-es/ofertas-formentor?model=formentor"
+             },
+             {
+              "text": "CUPRA Terramar",
+              "href": "https://www.cupra.com/es-es/ofertas-terramar?model=terramar"
+             },
+             {
+              "text": "CUPRA León",
+              "href": "https://www.cupra.com/es-es/ofertas-leon?model=le%C3%B3n"
+             },
+             {
+              "text": "CUPRA León Sportstourer",
+              "href": "https://www.cupra.com/es-es/ofertas-leon-sportstourer?model=le%C3%B3n-sportstourer"
+             },
+             {
+              "text": "CUPRA Tavascan",
+              "href": "https://www.cupra.com/es-es/ofertas-tavascan?model=tavascan"
+             },
+             {
+              "text": "CUPRA Born",
+              "href": "https://www.cupra.com/es-es/ofertas-born?model=born"
+             },
+             {
+              "text": "CUPRA Raval",
+              "href": "https://www.cupra.com/es-es/ofertas-raval?model=raval"
+             },
+             {
+              "text": "Todas las ofertas CUPRA",
+              "href": "https://www.cupra.com/es-es/ofertas"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             491,
+             249,
+             458,
+             332
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "1440-007-Ofertas-CUPRA-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "CUPRA Approved Vehículos de Ocasión",
+       "key": "cupra approved vehículos de ocasión",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(3)>span",
+       "expanded": null,
+       "rect": [
+        46,
+        242,
+        272,
+        16
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Vehículos de ocasión en Stock",
+            "href": "https://www.cupraofficial.es/localizador-stock?t_cartype=used"
+           },
+           {
+            "text": "Beneficios CUPRA Approved",
+            "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-008-CUPRA-Approved-Veh-culos-de-Ocasi-n-clic.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Vehículos de ocasión en Stock",
+            "href": "https://www.cupraofficial.es/localizador-stock?t_cartype=used"
+           },
+           {
+            "text": "Beneficios CUPRA Approved",
+            "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-009-CUPRA-Approved-Veh-culos-de-Ocasi-n-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Propietarios",
+       "key": "propietarios",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(4)>span",
+       "expanded": null,
+       "rect": [
+        46,
+        292,
+        84,
+        16
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Hub Propietarios",
+            "href": "https://www.cupra.com/es-es/propietarios"
+           },
+           {
+            "text": "Servicio Oficial CUPRA",
+            "href": "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra"
+           },
+           {
+            "text": "Conectividad",
+            "href": "https://www.cupra.com/es-es/propietarios/cupra-connect"
+           },
+           {
+            "text": "CUPRA Tribe",
+            "href": "https://www.cupra.com/es-es/propietarios/membresia-tribu-cupra"
+           },
+           {
+            "text": "Consejos y Guías",
+            "href": "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche"
+           },
+           {
+            "text": "Asistencia y Atención al Cliente",
+            "href": "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra"
+           },
+           {
+            "text": "Ofertas Posventa",
+            "href": "https://www.cupra.com/es-es/propietarios/ofertas-posventa"
+           },
+           {
+            "text": "Calculadora de Mantenimiento",
+            "href": "https://calculadoramantenimiento.cupraofficial.es/home"
+           },
+           {
+            "text": "Pide Cita Taller",
+            "href": "https://www.cupra.com/es-es/propietarios/red"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Sobre tu CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-010-Propietarios-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Hub Propietarios",
+            "href": "https://www.cupra.com/es-es/propietarios"
+           },
+           {
+            "text": "Servicio Oficial CUPRA",
+            "href": "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra"
+           },
+           {
+            "text": "Conectividad",
+            "href": "https://www.cupra.com/es-es/propietarios/cupra-connect"
+           },
+           {
+            "text": "CUPRA Tribe",
+            "href": "https://www.cupra.com/es-es/propietarios/membresia-tribu-cupra"
+           },
+           {
+            "text": "Consejos y Guías",
+            "href": "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche"
+           },
+           {
+            "text": "Asistencia y Atención al Cliente",
+            "href": "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra"
+           },
+           {
+            "text": "Ofertas Posventa",
+            "href": "https://www.cupra.com/es-es/propietarios/ofertas-posventa"
+           },
+           {
+            "text": "Calculadora de Mantenimiento",
+            "href": "https://calculadoramantenimiento.cupraofficial.es/home"
+           },
+           {
+            "text": "Pide Cita Taller",
+            "href": "https://www.cupra.com/es-es/propietarios/red"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Sobre tu CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-011-Propietarios-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Sobre tu CUPRA",
+         "key": "sobre tu cupra",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>span",
+         "expanded": null,
+         "rect": [
+          491,
+          229,
+          458,
+          20
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Información de tu coche",
+              "href": "https://www.cupra.com/es-es/propietarios/informacion-del-coche"
+             },
+             {
+              "text": "Manuales",
+              "href": "https://www.cupra.com/es-es/propietarios/manuales-cupra"
+             },
+             {
+              "text": "Garantías",
+              "href": "https://www.cupra.com/es-es/propietarios/garantias-de-coche"
+             },
+             {
+              "text": "Asistencia en Carretera",
+              "href": "https://www.cupra.com/es-es/propietarios/asistencia-carretera-cupra"
+             },
+             {
+              "text": "CUPRA Care",
+              "href": "https://www.cupra.com/es-es/propietarios/seguro-coche-cupra"
+             },
+             {
+              "text": "Accesorios",
+              "href": "https://www.cupra.com/es-es/propietarios/accesorios-de-coche"
+             },
+             {
+              "text": "Actualización de Software",
+              "href": "https://www.cupra.com/es-es/propietarios/actualizaciones-ota"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             491,
+             273,
+             458,
+             288
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "1440-012-Sobre-tu-CUPRA-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Universo CUPRA",
+       "key": "universo cupra",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(5)>span",
+       "expanded": null,
+       "rect": [
+        46,
+        342,
+        114,
+        16
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Descubre el Universo CUPRA",
+            "href": "https://www.cupra.com/es-es/universo-cupra"
+           },
+           {
+            "text": "Embajadores",
+            "href": "https://www.cupra.com/es-es/universo-cupra/tribu-cupra"
+           },
+           {
+            "text": "CUPRA SHOP",
+            "href": "http://shop.cupraofficial.com/es-es/pages/cuprashop-landing"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Patrocinios",
+           "Concept Cars",
+           "Race Cars",
+           "Sobre CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-013-Universo-CUPRA-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Descubre el Universo CUPRA",
+            "href": "https://www.cupra.com/es-es/universo-cupra"
+           },
+           {
+            "text": "Embajadores",
+            "href": "https://www.cupra.com/es-es/universo-cupra/tribu-cupra"
+           },
+           {
+            "text": "CUPRA SHOP",
+            "href": "http://shop.cupraofficial.com/es-es/pages/cuprashop-landing"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [
+           "Patrocinios",
+           "Concept Cars",
+           "Race Cars",
+           "Sobre CUPRA"
+          ],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-014-Universo-CUPRA-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Patrocinios",
+         "key": "patrocinios",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>span",
+         "expanded": null,
+         "rect": [
+          491,
+          233,
+          458,
+          20
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Pádel",
+              "href": "https://www.cupra.com/es-es/universo-cupra/padel"
+             },
+             {
+              "text": "Next Gen",
+              "href": "https://www.cupra.com/es-es/universo-cupra/next-gen"
+             },
+             {
+              "text": "Música",
+              "href": "https://www.cupra.com/es-es/universo-cupra/musica"
+             },
+             {
+              "text": "Barcelona FC",
+              "href": "https://www.cupra.com/es-es/universo-cupra/patrocinios-y-colaboraciones/fc-barcelona"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             491,
+             277,
+             458,
+             156
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "1440-015-Patrocinios-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Concept Cars",
+         "key": "concept cars",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>span",
+         "expanded": null,
+         "rect": [
+          491,
+          253,
+          458,
+          20
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "CUPRA Tindaya",
+              "href": "https://www.cupra.com/es-es/universo-cupra/noticias/coches/cupra-tindaya-showcar-iaa-mobility-2025"
+             },
+             {
+              "text": "CUPRA DarkRebel",
+              "href": "https://www.cupra.com/es-es/universo-cupra/noticias/coches/el-cupra-darkrebel-desvelado-como-concept-car-en-la-volkswagen-group-night-durante-el-salon-iaa-de-munich"
+             },
+             {
+              "text": "CUPRA Urban Rebel Racing",
+              "href": "https://www.cupra.com/es-es/concept-cars/urbanrebel-racing"
+             },
+             {
+              "text": "CUPRA Tavascan Extreme E",
+              "href": "https://www.cupra.com/es-es/concept-cars/tavascan-extrem-e"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             491,
+             297,
+             458,
+             156
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "1440-016-Concept-Cars-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Race Cars",
+         "key": "race cars",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(5)>span",
+         "expanded": null,
+         "rect": [
+          491,
+          273,
+          458,
+          20
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "CUPRA León VZ TCR",
+              "href": "https://www.cupra.com/es-es/coches/leon-vz-tcr"
+             },
+             {
+              "text": "CUPRA e-Racer",
+              "href": "https://www.cupra.com/es-es/coches/leon-e-racer"
+             },
+             {
+              "text": "CUPRA Formula E",
+              "href": "https://www.cupra.com/es-es/universo-cupra/racing/formula-e"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             491,
+             317,
+             458,
+             112
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "1440-017-Race-Cars-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        },
+        {
+         "name": "Sobre CUPRA",
+         "key": "sobre cupra",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#gnav>div>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(6)>span",
+         "expanded": null,
+         "rect": [
+          491,
+          293,
+          458,
+          20
+         ],
+         "actions": {
+          "hover": null,
+          "click": {
+           "opened": true,
+           "hidden": 0,
+           "panel": {
+            "links": [
+             {
+              "text": "Sobre nosotros",
+              "href": "https://www.cupra.com/es-es/universo-cupra/sobre-cupra/sobre-nosotros"
+             },
+             {
+              "text": "Preguntas frecuentes",
+              "href": "https://www.cupra.com/es-es/faqs"
+             },
+             {
+              "text": "Noticias",
+              "href": "https://www.cupra.com/es-es/universo-cupra/noticias"
+             },
+             {
+              "text": "Trabaja con nosotros",
+              "href": "https://www.cupra.com/es-es/trabaja-con-nosotros"
+             },
+             {
+              "text": "Integridad y Compliance",
+              "href": "https://www.cupra.com/es-es/integridad-compliance"
+             },
+             {
+              "text": "CUPRA Design House",
+              "href": "https://www.cupra.com/es-es/cupra-design-house"
+             }
+            ],
+            "headings": [],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             491,
+             337,
+             458,
+             244
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [],
+           "shot": "1440-018-Sobre-CUPRA-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": true
+         },
+         "children": []
+        }
+       ]
+      },
+      {
+       "name": "Coches eléctricos e híbridos",
+       "key": "coches eléctricos e híbridos",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(6)>span",
+       "expanded": null,
+       "rect": [
+        46,
+        392,
+        196,
+        16
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Híbridos y eléctricos CUPRA",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos"
+           },
+           {
+            "text": "Carga Pública",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica"
+           },
+           {
+            "text": "Carga en casa",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa"
+           },
+           {
+            "text": "Incentivos & Beneficios",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios"
+           },
+           {
+            "text": "Tips",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/tips"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-019-Coches-el-ctricos-e-h-bridos-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Híbridos y eléctricos CUPRA",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos"
+           },
+           {
+            "text": "Carga Pública",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica"
+           },
+           {
+            "text": "Carga en casa",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa"
+           },
+           {
+            "text": "Incentivos & Beneficios",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios"
+           },
+           {
+            "text": "Tips",
+            "href": "https://www.cupra.com/es-es/hibridos-y-electricos/tips"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           491,
+           129,
+           458,
+           564
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [],
+         "shot": "1440-020-Coches-el-ctricos-e-h-bridos-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Cookies",
+       "key": "cookies",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(9)>span:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        45,
+        517,
+        55,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Accesibilidad",
+       "key": "accesibilidad",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#gnav>div>ul>li:nth-of-type(9)>span:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        45,
+        673,
+        89,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 96,
+     "position": "relative",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 96,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 96,
+     "position": "relative",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 96,
+     "position": "relative",
+     "inView": true
+    }
+   ],
+   "states": 20,
+   "truncated": null,
+   "loads": 1,
+   "requests": 34,
+   "maxRequests": 0,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": null
+}

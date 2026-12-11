@@ -1,0 +1,20 @@
+{
+  "/es-es/coches/raval/caracteristicas-raval-endurance": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-11T15:34:20.419Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es-es/coches/raval/caracteristicas-raval-vz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-11T15:34:20.419Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

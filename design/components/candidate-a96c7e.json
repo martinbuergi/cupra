@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-a96c7e",
+  "title": "slide-cards-center-click",
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus
+  modules  3 sections: capped 1920 ×2 · full-bleed ×1
+  contentMaxWidth 1920px (module) · shellMaxWidth fluid · root body.aem-site.specs-landing > div.container-body.smooth-scroll-JS
+build  http://localhost:8791/es-es-coches-raval-caracteristicas-raval-plus-proposed.html
+  modules  3 sections: capped 1920 ×2 · full-bleed ×1
+  contentMaxWidth 1920px (module) · shellMaxWidth fluid · root body.bg-raval.pg-specs > div.container-body
+rows
+  ✓ content cap: live 1920px = build 1920px (±20, shared module cap)
+  ✓ module 1/3: 1920px = 1920px
+  ✓ module 2/3: 1920px = 1920px
+  ✓ module 3/3: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-2560/cap-iter.json)

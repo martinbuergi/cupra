@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-11T12:42:17.990Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-11T12:48:43.749Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-11T12:51:57.862Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-11T15-17-50-440Z",
+          "at": "2026-12-11T15:18:30.442Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-11T15-19-25-872Z",
+          "at": "2026-12-11T15:20:04.135Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T15-21-53-092Z",
+          "at": "2026-12-11T15:22:33.547Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T15-24-29-187Z",
+          "at": "2026-12-11T15:25:21.780Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T15-54-13-893Z",
+          "at": "2026-12-11T15:56:09.990Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T15-56-47-640Z",
+          "at": "2026-12-11T15:58:53.414Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T16-06-56-818Z",
+          "at": "2026-12-11T16:08:52.105Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T16-57-41-382Z",
+          "at": "2026-12-11T16:59:49.603Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

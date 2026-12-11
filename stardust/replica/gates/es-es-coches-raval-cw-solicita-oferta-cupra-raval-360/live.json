@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+  "width": 360,
+  "at": "2026-12-11T13:18:47.144Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-11T13:18:47.144Z",
+    "height": 5288
+  }
+}

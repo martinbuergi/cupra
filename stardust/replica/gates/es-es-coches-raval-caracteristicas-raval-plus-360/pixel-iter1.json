@@ -1,0 +1,306 @@
+{
+  "a": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/live.png",
+  "b": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/build.png",
+  "compared": {
+    "width": 360,
+    "height": 7727,
+    "mode": "overlap"
+  },
+  "heightDelta": 35,
+  "differingPixels": 30779,
+  "pct": 1.69,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/diff-iter1.png",
+  "masks": [
+    {
+      "yA": 4772,
+      "h": 156,
+      "yB": 4772
+    },
+    {
+      "yA": 4952,
+      "h": 36,
+      "yB": 4952
+    },
+    {
+      "yA": 5012,
+      "h": 196,
+      "yB": 5012
+    },
+    {
+      "yA": 5232,
+      "h": 36,
+      "yB": 5232
+    },
+    {
+      "yA": 5292,
+      "h": 456,
+      "yB": 5292
+    },
+    {
+      "yA": 5772,
+      "h": 396,
+      "yB": 5772
+    },
+    {
+      "yA": 6192,
+      "h": 36,
+      "yB": 6192
+    },
+    {
+      "yA": 6252,
+      "h": 196,
+      "yB": 6252
+    },
+    {
+      "yA": 6472,
+      "h": 176,
+      "yB": 6472
+    },
+    {
+      "yA": 6672,
+      "h": 196,
+      "yB": 6672
+    },
+    {
+      "yA": 6892,
+      "h": 256,
+      "yB": 6892
+    },
+    {
+      "yA": 7172,
+      "h": 36,
+      "yB": 7172
+    },
+    {
+      "yA": 7232,
+      "h": 516,
+      "yB": 7232
+    }
+  ],
+  "maskedRows": 2667,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 2
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.3
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0.1
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 0.5
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 0.3
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 0.3
+    },
+    {
+      "y0": 7500,
+      "y1": 7727,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.44,
+    "differingPixels": 26306,
+    "compared": {
+      "width": 360,
+      "height": 5077,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 3055,
+        "shift": 3,
+        "cumulative": 3
+      },
+      {
+        "y": 3597,
+        "shift": -3,
+        "cumulative": 0
+      },
+      {
+        "y": 7727,
+        "shift": -35,
+        "cumulative": -35
+      }
+    ],
+    "maxOffset": 35,
+    "totalShift": 41,
+    "insertedRows": 3,
+    "deletedRows": 38,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2,
+        "unaligned": 2
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.4,
+        "unaligned": 3.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 2.9,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.6,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 2
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 2.3,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 3.3,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 3.2,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 7500,
+        "y1": 7762,
+        "pct": 100,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/diff-iter1-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 41,
+    "pass": false
+  },
+  "reason": "offsets: 3 step(s), 41px total — +3px at y=3055, −3px at y=3597, −35px at y=7727 (bound 8px)"
+}

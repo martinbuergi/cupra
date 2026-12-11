@@ -1,0 +1,906 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-11T09:07:25.943Z",
+    "readArtifacts": [
+      "stardust/current/pages/en.json",
+      "stardust/current/pages/es-es-coches-raval-caracteristicas-raval-endurance.json",
+      "stardust/current/pages/es-es-coches-raval-caracteristicas-raval-plus.json",
+      "stardust/current/pages/es-es-coches-raval-caracteristicas-raval-vz.json",
+      "stardust/current/pages/es-es-coches-raval-cw-solicita-oferta-cupra-raval.json",
+      "stardust/current/pages/es-es-coches-raval.json",
+      "stardust/current/pages/es-es.json",
+      "stardust/current/_computed-styles.json",
+      "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+      "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/fonts.css"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.10.0",
+    "notes": "palette/type/motifs aggregated over all 7 pages (census at 1440 + 360); role names cross-checked against the site design-system stylesheet (cupra-diagonal theme.css)"
+  },
+  "site": {
+    "name": "CUPRA",
+    "tagline": "Descubre los nuevos modelos de CUPRA: la combinación perfecta de electrificación y deportividad, creada para desafiar lo convencional.",
+    "originUrl": "https://www.cupra.com"
+  },
+  "origins": [
+    {
+      "origin": "https://www.cupra.com",
+      "role": "primary",
+      "pages": 7
+    },
+    {
+      "origin": "https://ds-assets.cupra.com",
+      "role": "design-system-assets",
+      "pages": 0,
+      "notes": "fonts, theme.css, background SVGs"
+    }
+  ],
+  "logo": {
+    "kind": "img-svg",
+    "url": "https://www.cupra.com/etc.clientlibs/cupra-website/components/clientlibs/resources/cupra-diagonal/icons/logo-cupra.svg",
+    "localPath": "stardust/current/assets/logo.svg",
+    "selector": ".cmp-global-header a.cmp-global-top__logo > img.cmp-global-top__logo-img",
+    "size": "284×48 viewBox, white wordmark + emblem"
+  },
+  "favicon": {
+    "url": "https://www.cupra.com/etc/designs/cupra/favicon.ico",
+    "localPath": "stardust/current/assets/favicon.ico",
+    "selector": "link[rel=icon]"
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#15181e",
+      "weight": 30,
+      "sources": [
+        {
+          "url": "https://www.cupra.com/es-es/coches/raval",
+          "selector": "body",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.cupra.com/es-es/",
+          "selector": "body",
+          "prop": "background"
+        },
+        {
+          "url": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+          "selector": "--ds-color-moonslate-130 (surface-elevated)"
+        }
+      ],
+      "notes": "page body ground; sections paint dark radial \"ds-bg\" glows (purple / teal / copper) over it"
+    },
+    {
+      "role": "text",
+      "value": "#fafafa",
+      "weight": 1514,
+      "sources": [
+        {
+          "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+          "selector": "header > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ds-button > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+          "selector": "div:nth-of-type(1) > section > div > div:nth-of-type(1) > div > div:nth-of-type(1) > h1 > span:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+          "selector": "--ds-color-neutral-10"
+        }
+      ]
+    },
+    {
+      "role": "text-muted",
+      "value": "#aeaeb7",
+      "weight": 1536,
+      "sources": [
+        {
+          "url": "https://www.cupra.com/es-es/",
+          "selector": "#disclaimer > div > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+          "selector": "div > div:nth-of-type(1) > div > div > div > div > div > p",
+          "prop": "text"
+        }
+      ],
+      "notes": "disclaimers, secondary links, footer copy"
+    },
+    {
+      "role": "text-secondary",
+      "value": "#d3d6d9",
+      "weight": 792,
+      "sources": [
+        {
+          "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+          "selector": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > ds-interactive-card:nth-of-type(1) > div > div > div:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.cupra.com/es-es/",
+          "selector": "div > div:nth-of-type(5) > section > div > div:nth-of-type(1) > div:nth-of-type(2) > div > p",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#fafafa",
+      "sources": [
+        {
+          "url": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+          "selector": "--ds-color-interaction-brand-bg-default-start/end → --ds-color-neutral-10"
+        },
+        {
+          "url": "https://www.cupra.com/es-es/",
+          "selector": "header > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ds-button > a",
+          "prop": "link"
+        }
+      ],
+      "notes": "primary ds-button: white fill, #09090b label (e.g. header \"Configurador\")"
+    },
+    {
+      "role": "on-primary",
+      "value": "#09090b",
+      "weight": 212,
+      "sources": [
+        {
+          "url": "https://www.cupra.com/es-es/",
+          "selector": "header > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ds-button > a",
+          "prop": "link"
+        },
+        {
+          "url": "https://www.cupra.com/es-es/",
+          "selector": "header > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ds-button > a",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "role": "surface",
+      "value": "#fafafa0d",
+      "weight": 16,
+      "sources": [
+        {
+          "url": "https://www.cupra.com/es-es/coches/raval",
+          "selector": "div:nth-of-type(7) > div > div:nth-of-type(10) > div > div:nth-of-type(2) > div > div:nth-of-type(1) > article:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+          "selector": "--ds-color-surface-container-default → --ds-opacity-white-05"
+        }
+      ],
+      "notes": "translucent white card / container fill"
+    },
+    {
+      "role": "surface-active",
+      "value": "#fafafa26",
+      "weight": 6,
+      "sources": [
+        {
+          "url": "https://www.cupra.com/en/",
+          "selector": "#RAVAL",
+          "prop": "background"
+        },
+        {
+          "url": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+          "selector": "--ds-opacity-white-15"
+        }
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#fafafa1a",
+      "weight": 344,
+      "sources": [
+        {
+          "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+          "selector": "header > div > div > div:nth-of-type(3)",
+          "prop": "border"
+        },
+        {
+          "url": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+          "selector": "--ds-color-border-default → --ds-opacity-white-10"
+        }
+      ]
+    },
+    {
+      "role": "accent",
+      "value": "#b2764d",
+      "sources": [
+        {
+          "url": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+          "selector": "--ds-color-surface-marker-brand-default → --ds-color-copper-80"
+        }
+      ],
+      "notes": "CUPRA copper; brand marker colour, mostly present inside background glow art rather than flat fills"
+    },
+    {
+      "role": "scrim",
+      "value": "#09090bb3",
+      "weight": 2,
+      "sources": [
+        {
+          "url": "https://www.cupra.com/en/",
+          "selector": "#chatbot-icon",
+          "prop": "background"
+        }
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "cupra-screen",
+      "stack": "cupra-screen, sans-serif",
+      "weights": [
+        300,
+        350,
+        400,
+        500
+      ],
+      "sizesByLevel": {
+        "h1": {
+          "fontSize": "72px",
+          "fontWeight": 300,
+          "lineHeight": "88px",
+          "letterSpacing": "1px",
+          "textTransform": "uppercase",
+          "source": {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "#RAVAL h2:nth-of-type(2)",
+            "note": "display headline (home hero model name; authored as h2 on the source)"
+          }
+        },
+        "h2": {
+          "fontSize": "48px",
+          "fontWeight": 300,
+          "lineHeight": "56px",
+          "letterSpacing": "0.5px",
+          "textTransform": "uppercase",
+          "source": {
+            "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+            "selector": "section h2 (ASPECTOS DESTACADOS)"
+          }
+        },
+        "h3": {
+          "fontSize": "24px",
+          "fontWeight": 400,
+          "lineHeight": "32px",
+          "letterSpacing": "0.5px",
+          "textTransform": "none",
+          "source": {
+            "url": "stardust/current/_computed-styles.json",
+            "selector": "aggregate.type.levels.h3 (50 instances)"
+          }
+        }
+      }
+    },
+    "bodyFamily": {
+      "name": "cupra-screen",
+      "stack": "cupra-screen, sans-serif",
+      "sizes": [
+        "16px",
+        "14px"
+      ],
+      "weights": [
+        350
+      ],
+      "lineHeights": [
+        "24px",
+        "20px"
+      ],
+      "letterSpacing": [
+        "0.5px"
+      ],
+      "source": {
+        "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+        "selector": "header-specs p / footer p"
+      }
+    },
+    "families": [
+      {
+        "family": "cupra-screen",
+        "count": 383,
+        "headings": 274,
+        "text": 108,
+        "buttons": 1,
+        "role": "heading+body"
+      }
+    ],
+    "fontFaces": [
+      {
+        "family": "cupra-screen",
+        "weight": 300,
+        "file": "stardust/current/assets/fonts/CupraScreen-Light.woff2",
+        "source": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/fonts.css"
+      },
+      {
+        "family": "cupra-screen",
+        "weight": 350,
+        "file": "stardust/current/assets/fonts/CupraScreen-Book.woff2",
+        "source": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/fonts.css"
+      },
+      {
+        "family": "cupra-screen",
+        "weight": 400,
+        "file": "stardust/current/assets/fonts/CupraScreen-Regular.woff2",
+        "source": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/fonts.css"
+      },
+      {
+        "family": "cupra-screen",
+        "weight": 500,
+        "file": "stardust/current/assets/fonts/CupraScreen-Medium.woff2",
+        "source": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/fonts.css"
+      }
+    ],
+    "sizes": [
+      {
+        "px": 72,
+        "count": 2
+      },
+      {
+        "px": 48,
+        "count": 3
+      },
+      {
+        "px": 40,
+        "count": 16
+      },
+      {
+        "px": 32,
+        "count": 16
+      },
+      {
+        "px": 24,
+        "count": 64
+      },
+      {
+        "px": 18,
+        "count": 78
+      },
+      {
+        "px": 16,
+        "count": 84
+      },
+      {
+        "px": 14,
+        "count": 118
+      },
+      {
+        "px": 12,
+        "count": 1
+      },
+      {
+        "px": 10,
+        "count": 1
+      }
+    ],
+    "weights": [
+      {
+        "weight": "400",
+        "count": 227,
+        "headings": 214,
+        "text": 12,
+        "buttons": 1
+      },
+      {
+        "weight": "350",
+        "count": 92,
+        "headings": 8,
+        "text": 84,
+        "buttons": 0
+      },
+      {
+        "weight": "300",
+        "count": 52,
+        "headings": 52,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "weight": "500",
+        "count": 12,
+        "headings": 0,
+        "text": 12,
+        "buttons": 0
+      }
+    ],
+    "censusLevels": {
+      "h1": {
+        "fontSize": 40,
+        "fontWeight": "300",
+        "count": 3,
+        "score": 51.96
+      },
+      "h2": {
+        "fontSize": 14,
+        "fontWeight": "400",
+        "count": 70,
+        "score": 117.13
+      },
+      "h3": {
+        "fontSize": 24,
+        "fontWeight": "400",
+        "count": 50,
+        "score": 169.71
+      }
+    },
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": "72/48/40/32/24/18/16/14 — design-system steps (--ds-font-size-*), not one modular ratio",
+      "source": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css"
+    },
+    "notes": "Single proprietary family (cupra-screen) for everything; headings Light 300 uppercase with positive tracking; body Book 350 with 0.5px tracking. Spec pages carry an SEO h1 at 16px (cmp-header-specs__seo-block); the visual title is the eyebrow/pretitle."
+  },
+  "spacing": {
+    "scale": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48,
+      56,
+      96
+    ],
+    "sectionPadding": "48px",
+    "gridGap": "24px",
+    "source": {
+      "url": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+      "selector": "--ds-spacing-* / --ds-spacing-layout-*"
+    },
+    "notes": "sectionPadding from footer padding 48px 0 (census surfaces); layout-m gap 24px"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "12px",
+      "secondary": "6px",
+      "pill": "100000px",
+      "mode": "12px",
+      "sources": [
+        {
+          "url": "https://www.cupra.com/en/",
+          "selector": "#RAVAL"
+        },
+        {
+          "url": "https://www.cupra.com/en/",
+          "selector": "body > div:nth-of-type(4) > div:nth-of-type(1) > section > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)"
+        },
+        {
+          "url": "https://ds-assets.cupra.com/2.0.0-canary.250/styles/cupra-diagonal/theme.css",
+          "selector": "--ds-border-radius-m 12px / --ds-border-radius-interaction-default 6px (buttons) / --ds-border-radius-full"
+        }
+      ]
+    },
+    "shadows": [
+      {
+        "value": "rgba(9, 9, 11, 0.6) 0px 8px 32px 0px",
+        "uses": "card",
+        "count": 54,
+        "sources": [
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "div > div:nth-of-type(4) > section > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(1)"
+          },
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "div > div:nth-of-type(4) > section > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "value": "rgba(14, 139, 137, 0.3) 0px 1px 1px 1px",
+        "uses": "elevation-2",
+        "count": 4,
+        "sources": [
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "#chatbot-icon"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "#chatbot-icon"
+          }
+        ]
+      },
+      {
+        "value": "rgb(128, 128, 128) 0px 0px 5px 0px",
+        "uses": "elevation-3",
+        "count": 2,
+        "sources": [
+          {
+            "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+            "selector": "body > div:nth-of-type(10) > div"
+          }
+        ]
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(179deg, rgba(250, 250, 250, 0.15) 0%, rgba(195, 195, 203, 0.05) 85%, rgba(195, 195, 203, 0.1) 100%), linear-gradient(179deg, rgba(250, 250, 250, 0.15) 0.73%, rgba(195, 195, 203, 0.05) 84.63%, rgba(195, 195, 203, 0.1) 99.44%)",
+        "count": 18,
+        "sources": [
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "div > div:nth-of-type(5) > section > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div:nth-of-type(2)"
+          },
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "div > div:nth-of-type(5) > section > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(2)"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(179deg, rgba(250, 250, 250, 0.15) 0%, rgba(195, 195, 203, 0.05) 85%, rgba(195, 195, 203, 0.1) 100%)",
+        "count": 16,
+        "sources": [
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > section > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "div:nth-of-type(1) > div:nth-of-type(2) > section > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "value": "linear-gradient(rgb(250, 250, 250), rgb(250, 250, 250))",
+        "count": 4,
+        "sources": [
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "#RAVAL > a > span > span"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "#RAVAL > a > span > span"
+          }
+        ]
+      }
+    ],
+    "backgroundMotif": {
+      "kind": "svg-glow",
+      "url": "https://ds-assets.cupra.com/backgrounds/cupra-diagonal/default-xl.svg",
+      "pages": [
+        "en",
+        "es-es-coches-raval-caracteristicas-raval-endurance",
+        "es-es-coches-raval-caracteristicas-raval-plus",
+        "es-es-coches-raval-caracteristicas-raval-vz",
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+        "es-es-coches-raval",
+        "es-es"
+      ],
+      "notes": "full-page dark ground with soft purple / teal / copper radial glows (body.ds-bg, variant ds-bg--raval on model pages)"
+    },
+    "patterns": [
+      "translucent glass cards (white 5–15 % fill, 1px white-10 border, 12px radius)",
+      "uppercase light display headings",
+      "full-bleed car photography and hero video",
+      "horizontal card sliders (swiper)",
+      "GSAP ScrollTrigger fade-up reveals and pinned scrollytelling"
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#fafafa",
+        "color": "#09090b",
+        "borderRadius": "6px",
+        "source": {
+          "url": "https://www.cupra.com/es-es/",
+          "selector": "header ds-button > a (Configurador)"
+        }
+      },
+      "secondary": {
+        "background": "transparent",
+        "color": "#fafafa",
+        "border": "1px solid #fafafa",
+        "borderRadius": "6px",
+        "source": {
+          "url": "https://www.cupra.com/es-es/",
+          "selector": "header ds-button > a (Encuéntranos)"
+        }
+      }
+    },
+    "cards": {
+      "background": "#fafafa0d",
+      "color": "#fafafa",
+      "borderRadius": "12px",
+      "shadow": "rgba(9, 9, 11, 0.6) 0px 8px 32px 0px",
+      "source": {
+        "url": "https://www.cupra.com/en/",
+        "selector": "#RAVAL (car-range tile)"
+      }
+    },
+    "inputs": {
+      "background": "#c3c3cb0d",
+      "color": "#fafafa",
+      "source": {
+        "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+        "selector": "form > div input"
+      }
+    },
+    "hover": [
+      {
+        "kind": "link",
+        "from": {
+          "color": "rgb(9, 9, 11)"
+        },
+        "to": {
+          "color": "rgb(14, 14, 16)"
+        },
+        "count": 11,
+        "sources": [
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "#RAVAL > div:nth-of-type(2) > div:nth-of-type(2) > div > ds-button > a"
+          },
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "#RAVAL > div:nth-of-type(2) > div:nth-of-type(2) > div > ds-button > a"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "#RAVAL > div:nth-of-type(2) > div:nth-of-type(2) > div > ds-button > a"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "header > div > div > div:nth-of-type(1) > div:nth-of-type(2) > ds-button > a"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/coches/raval",
+            "selector": "section > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div > ds-button > a"
+          }
+        ]
+      },
+      {
+        "kind": "link",
+        "from": {
+          "color": "rgb(250, 250, 250)"
+        },
+        "to": {
+          "color": "rgb(243, 243, 247)"
+        },
+        "count": 9,
+        "sources": [
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "#RAVAL > div:nth-of-type(2) > div:nth-of-type(2) > ds-button > a"
+          },
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "#RAVAL > div:nth-of-type(2) > div:nth-of-type(2) > ds-button > a"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "#RAVAL > div:nth-of-type(2) > div:nth-of-type(2) > ds-button > a"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "header > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ds-button > a"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/coches/raval",
+            "selector": "header > div > div > div:nth-of-type(1) > div:nth-of-type(1) > ds-button > a"
+          }
+        ]
+      },
+      {
+        "kind": "link",
+        "from": {
+          "color": "rgb(250, 250, 250)"
+        },
+        "to": {
+          "color": "rgb(228, 228, 231)"
+        },
+        "count": 4,
+        "sources": [
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "#RAVAL > a"
+          },
+          {
+            "url": "https://www.cupra.com/en/",
+            "selector": "#RAVAL > a"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "#RAVAL > a"
+          },
+          {
+            "url": "https://www.cupra.com/es-es/",
+            "selector": "#RAVAL > a"
+          }
+        ]
+      }
+    ]
+  },
+  "systemComponents": [
+    {
+      "name": "global-header",
+      "kind": "header",
+      "occurrences": 7,
+      "headingSequence": [
+        "New CUPRA"
+      ],
+      "ctaLabels": [
+        "Encuéntranos",
+        "Configurador"
+      ],
+      "domFingerprintHash": "sha256:c5f8555784b1bfaf",
+      "exampleSlug": "en",
+      "exampleSelector": ".cmp-global-header",
+      "examplePages": [
+        "en",
+        "es-es-coches-raval-caracteristicas-raval-endurance",
+        "es-es-coches-raval-caracteristicas-raval-plus",
+        "es-es-coches-raval-caracteristicas-raval-vz",
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+        "es-es-coches-raval",
+        "es-es"
+      ]
+    },
+    {
+      "name": "disclaimer",
+      "kind": "other",
+      "occurrences": 6,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "domFingerprintHash": "sha256:5b9330465af14d87",
+      "exampleSlug": "en",
+      "exampleSelector": ".cmp-disclaimer",
+      "examplePages": [
+        "en",
+        "es-es-coches-raval-caracteristicas-raval-endurance",
+        "es-es-coches-raval-caracteristicas-raval-plus",
+        "es-es-coches-raval-caracteristicas-raval-vz",
+        "es-es-coches-raval",
+        "es-es"
+      ]
+    },
+    {
+      "name": "prefooter",
+      "kind": "cta-band",
+      "occurrences": 7,
+      "headingSequence": [],
+      "ctaLabels": [
+        "Suscríbete"
+      ],
+      "domFingerprintHash": "sha256:33ffb63b5f5bebfe",
+      "exampleSlug": "en",
+      "exampleSelector": ".cmp-prefooter",
+      "examplePages": [
+        "en",
+        "es-es-coches-raval-caracteristicas-raval-endurance",
+        "es-es-coches-raval-caracteristicas-raval-plus",
+        "es-es-coches-raval-caracteristicas-raval-vz",
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+        "es-es-coches-raval",
+        "es-es"
+      ]
+    },
+    {
+      "name": "global-footer",
+      "kind": "footer",
+      "occurrences": 7,
+      "headingSequence": [
+        "Models"
+      ],
+      "ctaLabels": [],
+      "domFingerprintHash": "sha256:edab7d31b510c7da",
+      "exampleSlug": "en",
+      "exampleSelector": ".cmp-global-footer",
+      "examplePages": [
+        "en",
+        "es-es-coches-raval-caracteristicas-raval-endurance",
+        "es-es-coches-raval-caracteristicas-raval-plus",
+        "es-es-coches-raval-caracteristicas-raval-vz",
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+        "es-es-coches-raval",
+        "es-es"
+      ]
+    },
+    {
+      "name": "shortcuts-links",
+      "kind": "cross-promo",
+      "occurrences": 4,
+      "headingSequence": [
+        "¿Y AHORA QUÉ?"
+      ],
+      "ctaLabels": [],
+      "domFingerprintHash": "sha256:235ac4eca4024779",
+      "exampleSlug": "es-es-coches-raval-caracteristicas-raval-endurance",
+      "exampleSelector": ".cmp-shortcuts-links",
+      "examplePages": [
+        "es-es-coches-raval-caracteristicas-raval-endurance",
+        "es-es-coches-raval-caracteristicas-raval-plus",
+        "es-es-coches-raval-caracteristicas-raval-vz",
+        "es-es-coches-raval"
+      ]
+    }
+  ],
+  "iconFont": null,
+  "iconFontNote": "only [\"swiper-icons\"] (Swiper arrow font) detected; UI icons are inline SVG / img",
+  "voice": {
+    "heroHeadline": "Nuevo CUPRA RAVAL",
+    "heroSubcopy": "Nacido de un auténtico impulso. Sé testigo del poder rebelde del CUPRA Raval.",
+    "heroImage": {
+      "url": null,
+      "alt": null,
+      "source": null,
+      "domPath": ".cmp-car-range-hero",
+      "localPath": null,
+      "note": "hero is a background video; no still hero image on the home page"
+    },
+    "heroMedium": {
+      "kind": "video",
+      "mechanism": "video-file",
+      "src": "https://www.cupra.comundefined",
+      "domPath": ".cmp-car-range-hero video.cmp-video-v2__video",
+      "loader": null,
+      "note": "model-carousel hero (RAVAL, TERRAMAR, BORN …) over a looping 10 s video; model page hero is also video (cmp-cw-hero)"
+    },
+    "primaryCTALabel": "Configurador",
+    "ctaSamples": [
+      "Descúbrelo",
+      "Ver todas las ofertas",
+      "Pide Cita",
+      "Más información",
+      "Encuentra el tuyo"
+    ],
+    "navItems": [
+      "Modelos",
+      "Ofertas y Stock",
+      "Ofertas CUPRA",
+      "CUPRA Approved Vehículos de Ocasión",
+      "Propietarios",
+      "Sobre tu CUPRA",
+      "Universo CUPRA",
+      "Patrocinios",
+      "Concept Cars",
+      "Race Cars",
+      "Sobre CUPRA",
+      "Coches eléctricos e híbridos"
+    ],
+    "footerHeadings": [
+      "Modelos",
+      "Descubre CUPRA",
+      "Coches Eléctricos e Híbridos",
+      "Propietarios CUPRA",
+      "Más información"
+    ],
+    "firstParagraph": "Nacido de un auténtico impulso. Sé testigo del poder rebelde del CUPRA Raval.",
+    "tone": {
+      "guess": "bold-direct",
+      "evidence": "“Nacido de un auténtico impulso. Sé testigo del poder rebelde del CUPRA Raval.” — short imperative lines, rebel/impulse vocabulary, uppercase headlines, price-led offer copy with legal footnotes"
+    },
+    "locales": [
+      "es-ES (es-es)",
+      "en (international /en/)"
+    ]
+  },
+  "voiceTable": {
+    "register": "brand",
+    "person": "second person (tú)",
+    "casing": "UPPERCASE display headings, sentence case body",
+    "numerals": "prices with € and footnote markers (¹ ² *)"
+  },
+  "crossPromo": {
+    "present": true,
+    "components": [
+      "slide-cards-center-click (Descubre CUPRA)",
+      "image-title-cards (Explora el universo CUPRA)",
+      "shortcuts-links (¿Y AHORA QUÉ?)"
+    ]
+  },
+  "register": "brand"
+}

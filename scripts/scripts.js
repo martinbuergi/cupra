@@ -160,7 +160,11 @@ export function decorateMain(main) {
  * @param {Element} doc The container element
  */
 async function loadEager(doc) {
-  document.documentElement.lang = 'en';
+  import('./martech.js').then((m) => m.loadConsent());
+  // locale from the first path segment (/es-es/… → es-ES); the site's other trees are English
+  const [, locale] = window.location.pathname.split('/');
+  const m = /^([a-z]{2})-([a-z]{2})$/.exec(locale || '');
+  document.documentElement.lang = m ? `${m[1]}-${m[2].toUpperCase()}` : 'en';
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {

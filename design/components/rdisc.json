@@ -1,0 +1,38 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "rdisc",
+  "title": "Legal disclaimers",
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".rdisc-item",
+      "description": "Optional footnote index + justified text, revealed on scroll.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "description": "Rows: optional index cell | text cell.",
+      "of": [
+        {
+          "name": "index",
+          "type": "text"
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

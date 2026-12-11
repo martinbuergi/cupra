@@ -1,0 +1,63 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/diff-iter1.png",
+    "json": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/pixel-iter1.json",
+    "pct": 1.69,
+    "alignedPct": 1.44,
+    "alignedUsed": true,
+    "totalShift": 41,
+    "steps": [
+      {
+        "y": 3055,
+        "shift": 3,
+        "cumulative": 3
+      },
+      {
+        "y": 3597,
+        "shift": -3,
+        "cumulative": 0
+      },
+      {
+        "y": 7727,
+        "shift": -35,
+        "cumulative": -35
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 2667,
+    "noiseFloor": 1.05,
+    "reason": "offsets: 3 step(s), 41px total — +3px at y=3055, −3px at y=3597, −35px at y=7727 (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-11T12:43:44.469Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "4772:156,4952:36,5012:196,5232:36,5292:456,5772:396,6192:36,6252:196,6472:176,6672:196,6892:256,7172:36,7232:516"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/clip-iter1.txt"
+    }
+  },
+  "structural": 1,
+  "nothingLost": 0,
+  "at": "2026-12-11T12:45:03.941Z"
+}

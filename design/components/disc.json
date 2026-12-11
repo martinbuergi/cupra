@@ -1,0 +1,47 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "disc",
+  "title": "Disc",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".disc-item",
+      "description": "Footnote: index + justified text.",
+      "repeats": true
+    },
+    {
+      "part": "index",
+      "selector": ".disc-index",
+      "description": "Footnote number referenced by the hero prices."
+    },
+    {
+      "part": "text",
+      "selector": ".disc-text",
+      "description": "Legal copy, inline bold / underline kept."
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "of": [
+        {
+          "name": "index",
+          "type": "text"
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

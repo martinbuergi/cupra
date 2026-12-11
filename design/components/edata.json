@@ -1,0 +1,73 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "edata",
+  "title": "Engine data",
+  "anatomy": [
+    {
+      "part": "top",
+      "selector": ".edata-top",
+      "description": "Title and engine subtitle, revealed on scroll."
+    },
+    {
+      "part": "group",
+      "selector": ".edata-block",
+      "description": "Group title + figures.",
+      "repeats": true
+    },
+    {
+      "part": "figure",
+      "selector": ".edata-item",
+      "description": "Label over value + unit.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "top"
+    },
+    {
+      "name": "subtitle",
+      "type": "richtext",
+      "part": "top"
+    },
+    {
+      "name": "groups",
+      "type": "list",
+      "required": true,
+      "part": "group",
+      "description": "h4 row, then label | value rows.",
+      "of": [
+        {
+          "name": "title",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "figures",
+          "type": "list",
+          "of": [
+            {
+              "name": "label",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "value",
+              "type": "richtext",
+              "required": true,
+              "description": "strong = value, rest = unit"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

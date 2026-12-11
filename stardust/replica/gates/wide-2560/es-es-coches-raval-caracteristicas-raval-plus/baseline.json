@@ -1,0 +1,80 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-11T16:17:17.462Z",
+  "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+  "width": 2560,
+  "vh": 900,
+  "height": 4758,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 9,
+    "chains": 4,
+    "delays": [
+      2000,
+      5000,
+      5500,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 4758,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    4758,
+    4758
+  ],
+  "noiseFloor": 0.01,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 972,
+      "h": 36,
+      "pct": 0.8
+    },
+    {
+      "y": 1032,
+      "h": 36,
+      "pct": 0.9
+    }
+  ],
+  "variableShare": 1.51,
+  "maskArg": "972:36,1032:36",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-11T16:18:00.506Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

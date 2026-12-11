@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-11T13:28:31.752Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.cupra.com/es-es/",
+    "da": {
+      "org": "aemcoder",
+      "site": "8535ca2b",
+      "ref": "main"
+    },
+    "liveHost": "main--8535ca2b--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 7,
+    "discovered": 7,
+    "capped": false,
+    "pageCap": 7
+  },
+  "lastRun": {
+    "at": "2026-12-11T17:08:48.714Z",
+    "pages": {
+      "total": 7,
+      "verified": 7,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 27,
+      "converted": 27,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

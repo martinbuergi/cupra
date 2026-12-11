@@ -1,0 +1,27 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "http://localhost:8791/es-es-proposed.html",
+  "width": 360,
+  "vh": 900,
+  "height": 15932,
+  "chunks": 18,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 0,
+    "chains": 1,
+    "delays": [
+      5000
+    ]
+  },
+  "at": "2026-12-11T13:24:41.947Z"
+}

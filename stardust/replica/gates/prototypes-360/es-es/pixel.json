@@ -1,0 +1,546 @@
+{
+  "a": "stardust/replica/gates/prototypes-360/es-es/origin.png",
+  "b": "stardust/replica/gates/prototypes-360/es-es/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 15932,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 143387,
+  "pct": 2.56,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-360/es-es/diff.png",
+  "masks": [
+    {
+      "yA": 5812,
+      "h": 396,
+      "yB": 5812
+    }
+  ],
+  "maskedRows": 396,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4.3
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 12
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 4.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 1
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 8.4
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.7
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 4.5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 3.1
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 3.5
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 5.1
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 2.1
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 4.3
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 3.7
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 3.5
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 4.9
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 1.7
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 4.4
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 0
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 0
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 0
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 0
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 0
+    },
+    {
+      "y0": 14500,
+      "y1": 15000,
+      "pct": 0
+    },
+    {
+      "y0": 15000,
+      "y1": 15500,
+      "pct": 0
+    },
+    {
+      "y0": 15500,
+      "y1": 15932,
+      "pct": 0.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 2.56,
+    "differingPixels": 143387,
+    "compared": {
+      "width": 360,
+      "height": 15932,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 4.3,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 2.4,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 12,
+        "unaligned": 12
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.7,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 3,
+        "unaligned": 3
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 8.4,
+        "unaligned": 8.4
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 4.5,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 3.1,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 3.5,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 5.1,
+        "unaligned": 5.1
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 2.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 4.3,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 3.7,
+        "unaligned": 3.7
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 3.5,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 4.9,
+        "unaligned": 4.9
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 4.4,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 15000,
+        "y1": 15500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 15500,
+        "y1": 15932,
+        "pct": 0.2,
+        "unaligned": 0.2
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 2.56,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 1.77%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/es-es-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/es-es-proposed.html",
+      "source": "https://www.cupra.com/es-es/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "28f38283d06e6487",
+      "reference": "d0bfae482b876a50",
+      "archetype": "b6a80b01924df1a8",
+      "captures": "78bdafd0dee42aa5",
+      "instruments": "0c9445ef5d3256e6",
+      "prototype": "e6bcaf6681c5b001",
+      "page content": "947f536d7957d314"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 1,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 10,
+          "offPage": 45,
+          "textNodes": 204,
+          "controls": 92,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.offer-card__text",
+            "path": "div.offer-card > div.offer-card__content > div.offer-card__text > p",
+            "text": "disfruta del rendimiento cupra con las ofertas de híbridos e",
+            "cutMin": 182,
+            "cutMax": 209
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.universe__rail",
+            "path": "div.universe__rail > div.universe__track.is-moving > div.ucard.swiper-slide-prev > a.ucard__link",
+            "text": "beyond rebel, raval",
+            "cutMin": 106,
+            "cutMax": 190
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.hero__cars",
+            "path": "div.hero__cars > div.hero__cars-track > div.hero-car > p.hero-car__text",
+            "text": "born",
+            "cutMin": 33,
+            "cutMax": 33
+          },
+          {
+            "kind": "TEXT CLAMPED",
+            "advisory": true,
+            "n": 1,
+            "clipper": "h2.offers__title",
+            "path": "div.page-grid > section.offers > div.offers__top > h2.offers__title",
+            "text": "las últimas ofertas de coches cupra",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "h3.offer-card__title",
+            "path": "div.offers__track > div.offer-card > div.offer-card__content > h3.offer-card__title",
+            "text": "ofertas de coches eléctricos",
+            "cutMin": 179,
+            "cutMax": 179
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.offers__pin",
+            "path": "div.offer-card > div.offer-card__content > span.btn.btn--primary > a",
+            "text": "descubre la selección",
+            "cutMin": 187,
+            "cutMax": 187
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.offers__pin",
+            "path": "div.offer-card > div.offer-card__content > span.btn.btn--primary > a",
+            "text": "descubre la selección",
+            "cutMin": 187,
+            "cutMax": 187
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.chips",
+            "path": "div.shell > div.chips > div.chips__row > span.chip",
+            "text": "carga doméstica",
+            "cutMin": 120,
+            "cutMax": 120
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.universe__rail",
+            "path": "div.universe__track.is-moving > div.ucard.swiper-slide-next > a.ucard__link > h3.ucard__title",
+            "text": "cupra music",
+            "cutMin": 31,
+            "cutMax": 31
+          }
+        ],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-11T13:24:46.890Z"
+  }
+}

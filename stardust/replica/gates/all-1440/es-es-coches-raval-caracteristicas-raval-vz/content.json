@@ -1,0 +1,4299 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-11T16:59:55.807Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-vz",
+  "at": "2026-12-11T16:59:55.608Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4385,
+  "root": null,
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > button.INDshortcutBtn",
+    "x": 592,
+    "y": -300,
+    "w": 668,
+    "h": 46,
+    "text": "presione enter para accesibilidad para personas ciegas"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > button",
+    "x": 740,
+    "y": -300,
+    "w": 520,
+    "h": 46,
+    "text": "presione enter para navegar por el teclado"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul > li > button",
+    "x": 615,
+    "y": -300,
+    "w": 645,
+    "h": 46,
+    "text": "presione enter para acceder al menú de accesibilidad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "header.cmp-global-top > div.cmp-global-top__container > a.cmp-global-top__logo.false",
+    "x": 40,
+    "y": 24,
+    "w": 284,
+    "h": 48,
+    "text": "cupra",
+    "href": "/es-es/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-global-top__container > a.cmp-global-top__logo.false > img.cmp-global-top__logo-img",
+    "x": 40,
+    "y": 24,
+    "w": 284,
+    "h": 48,
+    "text": "cupra",
+    "file": "logo-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cta > ds-button.ds-cmp.button-JS > a",
+    "x": 762,
+    "y": 36,
+    "w": 139,
+    "h": 24,
+    "text": "encuéntranos",
+    "href": "/es-es/red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cta > ds-button.ds-cmp.button-JS > a",
+    "x": 951,
+    "y": 36,
+    "w": 139,
+    "h": 24,
+    "text": "configurador",
+    "href": "/es-es/carshop/w/model"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-global-top__links > ds-button.ds-cmp.button-JS > button.button.tag-button",
+    "x": 1131,
+    "y": 24,
+    "w": 108,
+    "h": 48,
+    "text": "cookies"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-global-top__actions > ds-icon-button.ds-cmp.accessibility-JS > button.button.tag-button",
+    "x": 1263,
+    "y": 28,
+    "w": 40,
+    "h": 40,
+    "text": "button to open the accessibility menu"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-global-top__actions > div.cmp-global-top__menu > button.cmp-hamburger-button",
+    "x": 1352,
+    "y": 24,
+    "w": 48,
+    "h": 48,
+    "text": "button to open the navigation menu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-header-specs__content > div.cta.cmp-header-specs__back-button > ds-link-button.ds-cmp.button-JS",
+    "x": 40,
+    "y": 136,
+    "w": 95,
+    "h": 24,
+    "text": "Volver"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cta.cmp-header-specs__back-button > ds-link-button.ds-cmp.button-JS > a.link-button.large",
+    "x": 40,
+    "y": 136,
+    "w": 95,
+    "h": 24,
+    "text": "",
+    "href": "/es-es/coches/raval"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-header-specs__container > div.cmp-header-specs__content > h1.cmp-header-specs__seo-block",
+    "x": 40,
+    "y": 223,
+    "w": 560,
+    "h": 44,
+    "level": 1,
+    "text": "cupra raval vz"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-header-specs__content > h1.cmp-header-specs__seo-block > span.ds-typography.ds-typography--variant-headline",
+    "x": 40,
+    "y": 223,
+    "w": 560,
+    "h": 32,
+    "text": "CUPRA RAVAL VZ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.text.cmp-header-specs__text > div#text-52393ee8c1 > p",
+    "x": 40,
+    "y": 267,
+    "w": 460,
+    "h": 24,
+    "text": "El más potente y completo, diseñado para destacar."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-model-stats-item > dt.cmp-model-stats-item__title > div",
+    "x": 115,
+    "y": 331,
+    "w": 96,
+    "h": 20,
+    "text": "Potencia máx:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-model-stats-item > dd.cmp-model-stats-item__display > span.cmp-model-stats-item__display-odometer",
+    "x": 40,
+    "y": 351,
+    "w": 246,
+    "h": 42,
+    "text": "166 kW (226 CV)¹"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-model-stats-item > dt.cmp-model-stats-item__title > div",
+    "x": 367,
+    "y": 331,
+    "w": 45,
+    "h": 20,
+    "text": "Motor:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-model-stats-item > dd.cmp-model-stats-item__display > span.cmp-model-stats-item__display-odometer",
+    "x": 326,
+    "y": 351,
+    "w": 127,
+    "h": 42,
+    "text": "Eléctrico"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-model-stats-item > dt.cmp-model-stats-item__title > div",
+    "x": 97,
+    "y": 433,
+    "w": 79,
+    "h": 20,
+    "text": "Autonomía:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-model-stats-item > dd.cmp-model-stats-item__display > span.cmp-model-stats-item__display-odometer",
+    "x": 40,
+    "y": 453,
+    "w": 160,
+    "h": 42,
+    "text": "Hasta 440⁵"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-model-stats-item > dd.cmp-model-stats-item__display > span.cmp-model-stats-item__display-units",
+    "x": 204,
+    "y": 470,
+    "w": 30,
+    "h": 20,
+    "text": "km²"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-header-specs__container > div.cmp-header-specs__image > img",
+    "x": 650,
+    "y": 136,
+    "w": 790,
+    "h": 444,
+    "text": "versión cupra raval vz en color plasma, combinada con un tec",
+    "file": "cupra-raval-vz-versions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "div.cmp-feature-icons__top > div.title.cmp-feature-icons__title > h2#title-6b3a50020f",
+    "x": 40,
+    "y": 711,
+    "w": 1360,
+    "h": 56,
+    "level": 2,
+    "text": "aspectos destacados"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "article.cmp-feature-icons-item > div.title.cmp-feature-icons-item__title > span#title-39591f0d7a",
+    "x": 58,
+    "y": 873,
+    "w": 173,
+    "h": 43,
+    "text": "Llantas de aleación de 48 cm (19'')"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "article.cmp-feature-icons-item > div.title.cmp-feature-icons-item__title > span#title-d2349372b2",
+    "x": 296,
+    "y": 873,
+    "w": 159,
+    "h": 43,
+    "text": "Asientos Bucket con tapicería Dinamica"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "article.cmp-feature-icons-item > div.title.cmp-feature-icons-item__title > span#title-2b1ac43287",
+    "x": 504,
+    "y": 873,
+    "w": 201,
+    "h": 19,
+    "text": "Pantalla de 32,8 cm (12,9\")"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "article.cmp-feature-icons-item > div.title.cmp-feature-icons-item__title > span#title-5b64f230d8",
+    "x": 745,
+    "y": 873,
+    "w": 180,
+    "h": 43,
+    "text": "Faros Matrix LED con función de ceremonia³"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "article.cmp-feature-icons-item > div.title.cmp-feature-icons-item__title > span#title-22a04dcae3",
+    "x": 995,
+    "y": 873,
+    "w": 140,
+    "h": 19,
+    "text": "DCC Sport y eLSD"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": false,
+    "path": "article.cmp-feature-icons-item > div.title.cmp-feature-icons-item__title > span#title-58e8ef3720",
+    "x": 1210,
+    "y": 873,
+    "w": 171,
+    "h": 43,
+    "text": "Edge Pack incluido de serie"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-lang-options > li.cmp-global-footer-lang-options__item > a.cmp-global-footer-lang-options__link.cmp-global-footer-lang-options__link--flag",
+    "x": 609,
+    "y": 3425,
+    "w": 78,
+    "h": 24,
+    "text": "spain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-lang-options > li.cmp-global-footer-lang-options__item > span.cmp-global-footer-lang-options__link.cmp-global-footer-lang-options__link--text",
+    "x": 767,
+    "y": 3425,
+    "w": 64,
+    "h": 24,
+    "text": "Español"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-global-footer-primary-links.aem-GridColumn > div.title.cmp-global-footer-primary-links__title > h2#title-1fa05a201d",
+    "x": 40,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "modelos"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title.cmp-global-footer-primary-links__title > h2#title-1fa05a201d > a",
+    "x": 40,
+    "y": 3519,
+    "w": 61,
+    "h": 16,
+    "text": "modelos",
+    "href": "/es-es/coches"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 40,
+    "y": 3569,
+    "w": 253,
+    "h": 20,
+    "text": "nuevo cupra raval",
+    "href": "/es-es/coches/raval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 40,
+    "y": 3609,
+    "w": 253,
+    "h": 20,
+    "text": "nuevo cupra born",
+    "href": "/es-es/coches/born"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 40,
+    "y": 3649,
+    "w": 253,
+    "h": 40,
+    "text": "nuevo cupra tavascan - suv eléctrico",
+    "href": "/es-es/coches/tavascan"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 40,
+    "y": 3709,
+    "w": 253,
+    "h": 40,
+    "text": "cupra terramar - suv híbrido enchufable",
+    "href": "/es-es/coches/terramar"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 40,
+    "y": 3769,
+    "w": 253,
+    "h": 20,
+    "text": "cupra formentor e-hybrid",
+    "href": "/es-es/coches/formentor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 40,
+    "y": 3809,
+    "w": 253,
+    "h": 20,
+    "text": "cupra león e-hybrid",
+    "href": "/es-es/coches/leon"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 40,
+    "y": 3849,
+    "w": 253,
+    "h": 20,
+    "text": "cupra león sportstourer",
+    "href": "/es-es/coches/leon-sportstourer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 40,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "cupra ateca - suv compacto",
+    "href": "/es-es/coches/ateca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 40,
+    "y": 3929,
+    "w": 253,
+    "h": 40,
+    "text": "gama cupra e-hybrid - coches híbridos enchufables",
+    "href": "/es-es/hibridos-y-electricos/coches-hibridos-enchufables-cupra"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-global-footer-primary-links.aem-GridColumn > div.title.cmp-global-footer-primary-links__title > h2#title-2cebb8a3db",
+    "x": 317,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "descubre cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3569,
+    "w": 253,
+    "h": 40,
+    "text": "puntos de venta y talleres cupra cerca de ti",
+    "href": "/es-es/red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3629,
+    "w": 253,
+    "h": 20,
+    "text": "beneficios cupra approved",
+    "href": "/es-es/coches/coches-ocasion-certificados"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3669,
+    "w": 253,
+    "h": 20,
+    "text": "coches de ocasión en stock",
+    "href": "/es-es/localizador-stock"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3709,
+    "w": 253,
+    "h": 20,
+    "text": "ofertas de coches nuevos cupra",
+    "href": "/es-es/ofertas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3749,
+    "w": 253,
+    "h": 20,
+    "text": "configura tu próximo cupra",
+    "href": "/es-es/configurador/w/model"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3789,
+    "w": 253,
+    "h": 40,
+    "text": "coches nuevos en stock con entrega inmediata",
+    "href": "/es-es/localizador-stock"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3849,
+    "w": 253,
+    "h": 20,
+    "text": "cupra for business",
+    "href": "/es-es/cupra-for-business"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "financiación cupra",
+    "href": "/es-es/servicios/servicios-financieros"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3929,
+    "w": 253,
+    "h": 20,
+    "text": "cupra shop",
+    "href": "/es-es/pages/cuprashop-landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 317,
+    "y": 3969,
+    "w": 253,
+    "h": 20,
+    "text": "cupra canarias",
+    "href": "/es-es/canarias"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-global-footer-primary-links.aem-GridColumn > div.title.cmp-global-footer-primary-links__title > h2#title-757a5c0052",
+    "x": 594,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "coches eléctricos e híbridos"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title.cmp-global-footer-primary-links__title > h2#title-757a5c0052 > a",
+    "x": 594,
+    "y": 3519,
+    "w": 206,
+    "h": 16,
+    "text": "coches eléctricos e híbridos",
+    "href": "/es-es/hibridos-y-electricos"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 594,
+    "y": 3569,
+    "w": 253,
+    "h": 40,
+    "text": "planifica tu ruta - estaciones de recarga eléctrica",
+    "href": "/es-es/hibridos-y-electricos/carga-publica"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 594,
+    "y": 3629,
+    "w": 253,
+    "h": 40,
+    "text": "tarifas de carga para coches híbridos enchufables y eléctricos",
+    "href": "/es-es/hibridos-y-electricos/tarifas-recarga"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 594,
+    "y": 3689,
+    "w": 253,
+    "h": 20,
+    "text": "carga tu cupra en casa",
+    "href": "/es-es/hibridos-y-electricos/carga-en-casa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 594,
+    "y": 3729,
+    "w": 253,
+    "h": 20,
+    "text": "calculadora ahorro coche eléctrico",
+    "href": "/es-es/hibridos-y-electricos/calculadora-ahorro"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 594,
+    "y": 3769,
+    "w": 253,
+    "h": 40,
+    "text": "calculadora de autonomía y consumo coche eléctrico",
+    "href": "/es-es/hibridos-y-electricos/calculadora-autonomia"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 594,
+    "y": 3829,
+    "w": 253,
+    "h": 40,
+    "text": "calculadora tiempos de carga de eléctricos",
+    "href": "/es-es/hibridos-y-electricos/calculadora-tiempos-carga"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 594,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "incentivos y beneficios",
+    "href": "/es-es/hibridos-y-electricos/incentivos-y-beneficios"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 594,
+    "y": 3929,
+    "w": 253,
+    "h": 20,
+    "text": "programa auto+",
+    "href": "/es-es/hibridos-y-electricos/incentivos-y-beneficios/plan-auto-plus"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-global-footer-primary-links.aem-GridColumn > div.title.cmp-global-footer-primary-links__title > h2#title-11b9bf7970",
+    "x": 870,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "propietarios cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.title.cmp-global-footer-primary-links__title > h2#title-11b9bf7970 > a",
+    "x": 870,
+    "y": 3519,
+    "w": 144,
+    "h": 16,
+    "text": "propietarios cupra",
+    "href": "/es-es/propietarios"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3569,
+    "w": 253,
+    "h": 20,
+    "text": "pide cita taller online para tu cupra",
+    "href": "/es-es/propietarios/red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3609,
+    "w": 253,
+    "h": 40,
+    "text": "calcula el mantenimiento de tu cupra",
+    "href": "/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3669,
+    "w": 253,
+    "h": 20,
+    "text": "ofertas posventa",
+    "href": "/es-es/propietarios/ofertas-posventa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3709,
+    "w": 253,
+    "h": 40,
+    "text": "atención al cliente y asistencia en carretera cupra",
+    "href": "/es-es/propietarios/asistencia-y-atencion-cliente-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3769,
+    "w": 253,
+    "h": 20,
+    "text": "servicos oficiales cupra",
+    "href": "/es-es/propietarios/servicios-oficial-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3809,
+    "w": 253,
+    "h": 20,
+    "text": "manuales cupra",
+    "href": "/es-es/propietarios/manuales-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3849,
+    "w": 253,
+    "h": 20,
+    "text": "conectividad",
+    "href": "/es-es/propietarios/cupra-connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "consejos y guías",
+    "href": "/es-es/propietarios/guias-y-consejos-coche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3929,
+    "w": 253,
+    "h": 40,
+    "text": "plan de mantenimiento cupra long drive",
+    "href": "/es-es/propietarios/long-drive"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 3989,
+    "w": 253,
+    "h": 20,
+    "text": "compatibilidad bluetooth",
+    "href": "/es-es/propietarios/compatibilidad-bluetooth"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 4029,
+    "w": 253,
+    "h": 40,
+    "text": "hoja de rescate en caso de emergencias",
+    "href": "/es-es/propietarios/hojas-de-rescate"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 870,
+    "y": 4089,
+    "w": 253,
+    "h": 20,
+    "text": "vehículos al final de su vida útil",
+    "href": "/es-es/propietarios/soporte-tecnico/vehiculos-fuera-de-uso"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.cmp-global-footer-primary-links.aem-GridColumn > div.title.cmp-global-footer-primary-links__title > h2#title-862af68c41",
+    "x": 1147,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "más información"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3569,
+    "w": 253,
+    "h": 20,
+    "text": "mantenme informado",
+    "href": "/es-es/formulario/mantenme-informado"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3609,
+    "w": 253,
+    "h": 20,
+    "text": "universo cupra",
+    "href": "/es-es/universo-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3649,
+    "w": 253,
+    "h": 20,
+    "text": "concept cars cupra",
+    "href": "/es-es/concept-cars"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3689,
+    "w": 253,
+    "h": 20,
+    "text": "preguntas frecuentes",
+    "href": "/es-es/faqs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3729,
+    "w": 253,
+    "h": 20,
+    "text": "noticias",
+    "href": "/es-es/universo-cupra/noticias"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3769,
+    "w": 253,
+    "h": 20,
+    "text": "trabaja con nosotros",
+    "href": "/es-es/trabaja-con-nosotros"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3809,
+    "w": 253,
+    "h": 20,
+    "text": "sobre cupra",
+    "href": "/es-es/sobre-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3849,
+    "w": 253,
+    "h": 20,
+    "text": "coches cupra",
+    "href": "/es-es/coches-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "accesibilidad",
+    "href": "/es-es/nota-legal/accesibilidad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3929,
+    "w": 253,
+    "h": 20,
+    "text": "ley de datos de la ue",
+    "href": "/es-es/eu-data-act"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 3969,
+    "w": 253,
+    "h": 20,
+    "text": "política medioambiental",
+    "href": "/es-es/nota-legal/politica-ambiental"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 4009,
+    "w": 253,
+    "h": 20,
+    "text": "política de privacidad adas",
+    "href": "/es-es/nota-legal/politica-privacidad-adas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 4049,
+    "w": 253,
+    "h": 20,
+    "text": "canales de denuncia",
+    "href": "/es-es/canales-de-denuncia"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-primary-links__list > li.cmp-global-footer-primary-links__item > a.cmp-global-footer-primary-links__link",
+    "x": 1147,
+    "y": 4089,
+    "w": 253,
+    "h": 20,
+    "text": "charge for good",
+    "href": "/es-es/charge-for-good"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-social-links > li.cmp-global-footer-social-links__item > a.cmp-global-footer-social-links__link.cmp-global-footer-social-links__link--instagram",
+    "x": 668,
+    "y": 4205,
+    "w": 24,
+    "h": 24,
+    "text": "instagram social media button",
+    "href": "/cupra_esp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-social-links > li.cmp-global-footer-social-links__item > a.cmp-global-footer-social-links__link.cmp-global-footer-social-links__link--youtube",
+    "x": 708,
+    "y": 4205,
+    "w": 24,
+    "h": 24,
+    "text": "youtube social media button",
+    "href": "/@cupra_esp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-social-links > li.cmp-global-footer-social-links__item > a.cmp-global-footer-social-links__link.cmp-global-footer-social-links__link--whatsapp",
+    "x": 748,
+    "y": 4205,
+    "w": 24,
+    "h": 24,
+    "text": "whatsapp social media button",
+    "href": "/message/UCVVSJW43EWKL1"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-secondary-links > li.cmp-global-footer-secondary-links__item > a.cmp-global-footer-secondary-links__link",
+    "x": 348,
+    "y": 4265,
+    "w": 105,
+    "h": 16,
+    "text": "sobre nosotros",
+    "href": "/es-es/sobre-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-secondary-links > li.cmp-global-footer-secondary-links__item > a.cmp-global-footer-secondary-links__link",
+    "x": 486,
+    "y": 4265,
+    "w": 166,
+    "h": 16,
+    "text": "integridad y compliance",
+    "href": "/es-es/integridad-compliance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-secondary-links > li.cmp-global-footer-secondary-links__item > a.cmp-global-footer-secondary-links__link",
+    "x": 683,
+    "y": 4265,
+    "w": 144,
+    "h": 16,
+    "text": "política de privacidad",
+    "href": "/es-es/politica-privacidad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-secondary-links > li.cmp-global-footer-secondary-links__item > a.cmp-global-footer-secondary-links__link",
+    "x": 859,
+    "y": 4265,
+    "w": 129,
+    "h": 16,
+    "text": "política de cookies",
+    "href": "/es-es/nota-legal/politica-cookies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "ul.cmp-global-footer-secondary-links > li.cmp-global-footer-secondary-links__item > a.cmp-global-footer-secondary-links__link",
+    "x": 1021,
+    "y": 4265,
+    "w": 71,
+    "h": 16,
+    "text": "nota legal",
+    "href": "/es-es/nota-legal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": null,
+    "inChrome": true,
+    "path": "div.text.cmp-global-footer__copyright > div#text-5f3df9b4df > p",
+    "x": 40,
+    "y": 4317,
+    "w": 1360,
+    "h": 20,
+    "text": "© SEAT, S.A.U 2026 - Todos los derechos reservados"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 89,
+    "controls": 74,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--8535ca2b--aemcoder.aem.live/es-es/coches/raval/caracteristicas-raval-vz",
+  "at": "2026-12-11T16:59:53.446Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4385,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header > div.shell.site-header-bar > a.site-header-logo",
+    "x": 40,
+    "y": 24,
+    "w": 284,
+    "h": 48,
+    "text": "cupra",
+    "href": "/es-es/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.site-header-logo > picture > img",
+    "x": 40,
+    "y": 24,
+    "w": 284,
+    "h": 48,
+    "text": "cupra",
+    "file": "media_18ba1fda0bc49b5091e9e2f1dad9bdc07e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "span.btn.btn-secondary > p.button-wrapper > a",
+    "x": 762,
+    "y": 36,
+    "w": 139,
+    "h": 24,
+    "text": "encuéntranos",
+    "href": "/es-es/red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "span.btn.btn-primary > p.button-wrapper > a",
+    "x": 951,
+    "y": 36,
+    "w": 139,
+    "h": 24,
+    "text": "configurador",
+    "href": "/es-es/carshop/w/model"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-links > span.site-header-cookies.ot-sdk-show-settings > div.b",
+    "x": 1131,
+    "y": 12,
+    "w": 108,
+    "h": 72,
+    "text": ""
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-actions > span.site-header-a11y > button",
+    "x": 1263,
+    "y": 28,
+    "w": 40,
+    "h": 40,
+    "text": "button to open the accessibility menu"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "span.site-header-a11y > button > img",
+    "x": 1273,
+    "y": 38,
+    "w": 20,
+    "h": 20,
+    "text": "",
+    "file": "person-open-arms"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-actions > div.site-header-menu > button.burger",
+    "x": 1352,
+    "y": 24,
+    "w": 48,
+    "h": 48,
+    "text": "button to open the navigation menu"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-actions > div.site-header-menu > button.burger",
+    "x": 1352,
+    "y": 24,
+    "w": 48,
+    "h": 48,
+    "label": "button to open the navigation menu",
+    "value": "button to open the navigation menu",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.hspecs-back > span.hspecs-back-host > a.back-link",
+    "x": 40,
+    "y": 136,
+    "w": 560,
+    "h": 87,
+    "text": "volver",
+    "href": "/es-es/coches/raval"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hspecs-content > div.hspecs-title > h1#cupra-raval-vz",
+    "x": 40,
+    "y": 223,
+    "w": 560,
+    "h": 44,
+    "level": 1,
+    "text": "cupra raval vz"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hspecs-title > h1#cupra-raval-vz > span.hspecs-title-text",
+    "x": 40,
+    "y": 223,
+    "w": 560,
+    "h": 32,
+    "text": "CUPRA RAVAL VZ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hspecs-content > div.hspecs-text > p",
+    "x": 40,
+    "y": 267,
+    "w": 460,
+    "h": 24,
+    "text": "El más potente y completo, diseñado para destacar."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hspecs-item > dt.hspecs-label > p",
+    "x": 115,
+    "y": 331,
+    "w": 96,
+    "h": 20,
+    "text": "Potencia máx:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "dd.hspecs-display > p > strong",
+    "x": 40,
+    "y": 351,
+    "w": 246,
+    "h": 42,
+    "text": "166 kW (226 CV)¹"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hspecs-item > dt.hspecs-label > p",
+    "x": 367,
+    "y": 331,
+    "w": 45,
+    "h": 20,
+    "text": "Motor:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "dd.hspecs-display > p > strong",
+    "x": 326,
+    "y": 351,
+    "w": 127,
+    "h": 42,
+    "text": "Eléctrico"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hspecs-item > dt.hspecs-label > p",
+    "x": 97,
+    "y": 433,
+    "w": 79,
+    "h": 20,
+    "text": "Autonomía:"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "dd.hspecs-display > p > strong",
+    "x": 40,
+    "y": 453,
+    "w": 160,
+    "h": 42,
+    "text": "Hasta 440⁵"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "dd.hspecs-display > p > span.hspecs-unit",
+    "x": 204,
+    "y": 470,
+    "w": 30,
+    "h": 20,
+    "text": "km²"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hspecs-image > picture > img",
+    "x": 650,
+    "y": 136,
+    "w": 790,
+    "h": 444,
+    "text": "versión cupra raval vz en color plasma, combinada con un tec",
+    "file": "media_1eb570d467a2b04fb97800c41ef1f4ce9f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.shell.ficons-container > div.ficons-title > h2#aspectos-destacados",
+    "x": 40,
+    "y": 711,
+    "w": 1360,
+    "h": 56,
+    "level": 2,
+    "text": "aspectos destacados"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > span.icon.icon-wheel > img",
+    "x": 121,
+    "y": 807,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "wheel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span.ficons-label",
+    "x": 40,
+    "y": 871,
+    "w": 210,
+    "h": 48,
+    "text": "Llantas de aleación de 48 cm (19'')"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > span.icon.icon-seat-front > img",
+    "x": 351,
+    "y": 807,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "seat-front"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span.ficons-label",
+    "x": 270,
+    "y": 871,
+    "w": 210,
+    "h": 48,
+    "text": "Asientos Bucket con tapicería Dinamica"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > span.icon.icon-play > img",
+    "x": 581,
+    "y": 807,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "play"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span.ficons-label",
+    "x": 504,
+    "y": 871,
+    "w": 201,
+    "h": 24,
+    "text": "Pantalla de 32,8 cm (12,9\")"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > span.icon.icon-headlight > img",
+    "x": 811,
+    "y": 807,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "headlight"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span.ficons-label",
+    "x": 730,
+    "y": 871,
+    "w": 210,
+    "h": 48,
+    "text": "Faros Matrix LED con función de ceremonia³"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > span.icon.icon-road > img",
+    "x": 1041,
+    "y": 807,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "road"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span.ficons-label",
+    "x": 995,
+    "y": 871,
+    "w": 140,
+    "h": 24,
+    "text": "DCC Sport y eLSD"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > span.icon.icon-car-lateral > img",
+    "x": 1271,
+    "y": 807,
+    "w": 48,
+    "h": 48,
+    "text": "",
+    "file": "car-lateral"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > span.ficons-label",
+    "x": 1190,
+    "y": 871,
+    "w": 210,
+    "h": 48,
+    "text": "Edge Pack incluido de serie"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ft-lang > li.ft-lang-item > a.ft-lang-link",
+    "x": 609,
+    "y": 3425,
+    "w": 78,
+    "h": 24,
+    "text": "spain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ft-lang > li.ft-lang-item > span",
+    "x": 767,
+    "y": 3425,
+    "w": 64,
+    "h": 24,
+    "text": "Español"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ft-group > div.ft-group-title > h2#modelos",
+    "x": 40,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "modelos"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ft-group-title > h2#modelos > a",
+    "x": 40,
+    "y": 3519,
+    "w": 61,
+    "h": 16,
+    "text": "modelos",
+    "href": "/es-es/coches"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 3569,
+    "w": 253,
+    "h": 20,
+    "text": "nuevo cupra raval",
+    "href": "/es-es/coches/raval"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 3609,
+    "w": 253,
+    "h": 20,
+    "text": "nuevo cupra born",
+    "href": "/es-es/coches/born"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 3649,
+    "w": 253,
+    "h": 40,
+    "text": "nuevo cupra tavascan - suv eléctrico",
+    "href": "/es-es/coches/tavascan"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 3709,
+    "w": 253,
+    "h": 40,
+    "text": "cupra terramar - suv híbrido enchufable",
+    "href": "/es-es/coches/terramar"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 3769,
+    "w": 253,
+    "h": 20,
+    "text": "cupra formentor e-hybrid",
+    "href": "/es-es/coches/formentor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 3809,
+    "w": 253,
+    "h": 20,
+    "text": "cupra león e-hybrid",
+    "href": "/es-es/coches/leon"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 3849,
+    "w": 253,
+    "h": 20,
+    "text": "cupra león sportstourer",
+    "href": "/es-es/coches/leon-sportstourer"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "cupra ateca - suv compacto",
+    "href": "/es-es/coches/ateca"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 40,
+    "y": 3929,
+    "w": 253,
+    "h": 40,
+    "text": "gama cupra e-hybrid - coches híbridos enchufables",
+    "href": "/es-es/hibridos-y-electricos/coches-hibridos-enchufables-cupra"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ft-group > div.ft-group-title > h2#descubre-cupra",
+    "x": 317,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "descubre cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3569,
+    "w": 253,
+    "h": 40,
+    "text": "puntos de venta y talleres cupra cerca de ti",
+    "href": "/es-es/red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3629,
+    "w": 253,
+    "h": 20,
+    "text": "beneficios cupra approved",
+    "href": "/es-es/coches/coches-ocasion-certificados"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3669,
+    "w": 253,
+    "h": 20,
+    "text": "coches de ocasión en stock",
+    "href": "/es-es/localizador-stock"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3709,
+    "w": 253,
+    "h": 20,
+    "text": "ofertas de coches nuevos cupra",
+    "href": "/es-es/ofertas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3749,
+    "w": 253,
+    "h": 20,
+    "text": "configura tu próximo cupra",
+    "href": "/es-es/configurador/w/model"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3789,
+    "w": 253,
+    "h": 40,
+    "text": "coches nuevos en stock con entrega inmediata",
+    "href": "/es-es/localizador-stock"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3849,
+    "w": 253,
+    "h": 20,
+    "text": "cupra for business",
+    "href": "/es-es/cupra-for-business"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "financiación cupra",
+    "href": "/es-es/servicios/servicios-financieros"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3929,
+    "w": 253,
+    "h": 20,
+    "text": "cupra shop",
+    "href": "/es-es/pages/cuprashop-landing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 317,
+    "y": 3969,
+    "w": 253,
+    "h": 20,
+    "text": "cupra canarias",
+    "href": "/es-es/canarias"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ft-group > div.ft-group-title > h2#coches-eléctricos-e-híbridos",
+    "x": 594,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "coches eléctricos e híbridos"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ft-group-title > h2#coches-eléctricos-e-híbridos > a",
+    "x": 594,
+    "y": 3519,
+    "w": 206,
+    "h": 16,
+    "text": "coches eléctricos e híbridos",
+    "href": "/es-es/hibridos-y-electricos"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 594,
+    "y": 3569,
+    "w": 253,
+    "h": 40,
+    "text": "planifica tu ruta - estaciones de recarga eléctrica",
+    "href": "/es-es/hibridos-y-electricos/carga-publica"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 594,
+    "y": 3629,
+    "w": 253,
+    "h": 40,
+    "text": "tarifas de carga para coches híbridos enchufables y eléctricos",
+    "href": "/es-es/hibridos-y-electricos/tarifas-recarga"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 594,
+    "y": 3689,
+    "w": 253,
+    "h": 20,
+    "text": "carga tu cupra en casa",
+    "href": "/es-es/hibridos-y-electricos/carga-en-casa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 594,
+    "y": 3729,
+    "w": 253,
+    "h": 20,
+    "text": "calculadora ahorro coche eléctrico",
+    "href": "/es-es/hibridos-y-electricos/calculadora-ahorro"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 594,
+    "y": 3769,
+    "w": 253,
+    "h": 40,
+    "text": "calculadora de autonomía y consumo coche eléctrico",
+    "href": "/es-es/hibridos-y-electricos/calculadora-autonomia"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 594,
+    "y": 3829,
+    "w": 253,
+    "h": 40,
+    "text": "calculadora tiempos de carga de eléctricos",
+    "href": "/es-es/hibridos-y-electricos/calculadora-tiempos-carga"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 594,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "incentivos y beneficios",
+    "href": "/es-es/hibridos-y-electricos/incentivos-y-beneficios"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 594,
+    "y": 3929,
+    "w": 253,
+    "h": 20,
+    "text": "programa auto+",
+    "href": "/es-es/hibridos-y-electricos/incentivos-y-beneficios/plan-auto-plus"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ft-group > div.ft-group-title > h2#propietarios-cupra",
+    "x": 870,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "propietarios cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ft-group-title > h2#propietarios-cupra > a",
+    "x": 870,
+    "y": 3519,
+    "w": 144,
+    "h": 16,
+    "text": "propietarios cupra",
+    "href": "/es-es/propietarios"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3569,
+    "w": 253,
+    "h": 20,
+    "text": "pide cita taller online para tu cupra",
+    "href": "/es-es/propietarios/red"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3609,
+    "w": 253,
+    "h": 40,
+    "text": "calcula el mantenimiento de tu cupra",
+    "href": "/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3669,
+    "w": 253,
+    "h": 20,
+    "text": "ofertas posventa",
+    "href": "/es-es/propietarios/ofertas-posventa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3709,
+    "w": 253,
+    "h": 40,
+    "text": "atención al cliente y asistencia en carretera cupra",
+    "href": "/es-es/propietarios/asistencia-y-atencion-cliente-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3769,
+    "w": 253,
+    "h": 20,
+    "text": "servicos oficiales cupra",
+    "href": "/es-es/propietarios/servicios-oficial-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3809,
+    "w": 253,
+    "h": 20,
+    "text": "manuales cupra",
+    "href": "/es-es/propietarios/manuales-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3849,
+    "w": 253,
+    "h": 20,
+    "text": "conectividad",
+    "href": "/es-es/propietarios/cupra-connect"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "consejos y guías",
+    "href": "/es-es/propietarios/guias-y-consejos-coche"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3929,
+    "w": 253,
+    "h": 40,
+    "text": "plan de mantenimiento cupra long drive",
+    "href": "/es-es/propietarios/long-drive"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 3989,
+    "w": 253,
+    "h": 20,
+    "text": "compatibilidad bluetooth",
+    "href": "/es-es/propietarios/compatibilidad-bluetooth"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 4029,
+    "w": 253,
+    "h": 40,
+    "text": "hoja de rescate en caso de emergencias",
+    "href": "/es-es/propietarios/hojas-de-rescate"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 870,
+    "y": 4089,
+    "w": 253,
+    "h": 20,
+    "text": "vehículos al final de su vida útil",
+    "href": "/es-es/propietarios/soporte-tecnico/vehiculos-fuera-de-uso"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ft-group > div.ft-group-title > h2#más-información",
+    "x": 1147,
+    "y": 3517,
+    "w": 253,
+    "h": 20,
+    "level": 2,
+    "text": "más información"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3569,
+    "w": 253,
+    "h": 20,
+    "text": "mantenme informado",
+    "href": "/es-es/formulario/mantenme-informado"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3609,
+    "w": 253,
+    "h": 20,
+    "text": "universo cupra",
+    "href": "/es-es/universo-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3649,
+    "w": 253,
+    "h": 20,
+    "text": "concept cars cupra",
+    "href": "/es-es/concept-cars"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3689,
+    "w": 253,
+    "h": 20,
+    "text": "preguntas frecuentes",
+    "href": "/es-es/faqs"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3729,
+    "w": 253,
+    "h": 20,
+    "text": "noticias",
+    "href": "/es-es/universo-cupra/noticias"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3769,
+    "w": 253,
+    "h": 20,
+    "text": "trabaja con nosotros",
+    "href": "/es-es/trabaja-con-nosotros"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3809,
+    "w": 253,
+    "h": 20,
+    "text": "sobre cupra",
+    "href": "/es-es/sobre-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3849,
+    "w": 253,
+    "h": 20,
+    "text": "coches cupra",
+    "href": "/es-es/coches-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3889,
+    "w": 253,
+    "h": 20,
+    "text": "accesibilidad",
+    "href": "/es-es/nota-legal/accesibilidad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3929,
+    "w": 253,
+    "h": 20,
+    "text": "ley de datos de la ue",
+    "href": "/es-es/eu-data-act"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 3969,
+    "w": 253,
+    "h": 20,
+    "text": "política medioambiental",
+    "href": "/es-es/nota-legal/politica-ambiental"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 4009,
+    "w": 253,
+    "h": 20,
+    "text": "política de privacidad adas",
+    "href": "/es-es/nota-legal/politica-privacidad-adas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 4049,
+    "w": 253,
+    "h": 20,
+    "text": "canales de denuncia",
+    "href": "/es-es/canales-de-denuncia"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1147,
+    "y": 4089,
+    "w": 253,
+    "h": 20,
+    "text": "charge for good",
+    "href": "/es-es/charge-for-good"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 668,
+    "y": 4205,
+    "w": 24,
+    "h": 24,
+    "text": "instagram social media button",
+    "href": "/cupra_esp/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 708,
+    "y": 4205,
+    "w": 24,
+    "h": 24,
+    "text": "youtube social media button",
+    "href": "/@cupra_esp"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 748,
+    "y": 4205,
+    "w": 24,
+    "h": 24,
+    "text": "whatsapp social media button",
+    "href": "/message/UCVVSJW43EWKL1"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 348,
+    "y": 4265,
+    "w": 105,
+    "h": 16,
+    "text": "sobre nosotros",
+    "href": "/es-es/sobre-cupra"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 486,
+    "y": 4265,
+    "w": 166,
+    "h": 16,
+    "text": "integridad y compliance",
+    "href": "/es-es/integridad-compliance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 683,
+    "y": 4265,
+    "w": 144,
+    "h": 16,
+    "text": "política de privacidad",
+    "href": "/es-es/politica-privacidad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 859,
+    "y": 4265,
+    "w": 129,
+    "h": 16,
+    "text": "política de cookies",
+    "href": "/es-es/nota-legal/politica-cookies"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1021,
+    "y": 4265,
+    "w": 71,
+    "h": 16,
+    "text": "nota legal",
+    "href": "/es-es/nota-legal"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.ft-bottom > div.ft-copy > p",
+    "x": 40,
+    "y": 4317,
+    "w": 1360,
+    "h": 20,
+    "text": "© SEAT, S.A.U 2026 - Todos los derechos reservados"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 86,
+    "controls": 71,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "cupra raval vz",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "aspectos destacados",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 6,
+    "imageHidden": 0
+   },
+   "findings": [
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"volver\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "volver"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"aspectos destacados\": 0 origin → 6 served visible",
+   "band": 2,
+   "origin": 0,
+   "eds": 6,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 1,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 2,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 609,
+    "y": -291,
+    "w": 634,
+    "h": 27
+   },
+   {
+    "x": 757,
+    "y": -291,
+    "w": 486,
+    "h": 27
+   },
+   {
+    "x": 632,
+    "y": -291,
+    "w": 611,
+    "h": 27
+   },
+   {
+    "x": 762,
+    "y": 38,
+    "w": 139,
+    "h": 19
+   },
+   {
+    "x": 951,
+    "y": 38,
+    "w": 139,
+    "h": 19
+   },
+   {
+    "x": 1147,
+    "y": 38,
+    "w": 76,
+    "h": 19
+   },
+   {
+    "x": 72,
+    "y": 138,
+    "w": 63,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 225,
+    "w": 195,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 269,
+    "w": 394,
+    "h": 19
+   },
+   {
+    "x": 115,
+    "y": 333,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 353,
+    "w": 246,
+    "h": 37
+   },
+   {
+    "x": 367,
+    "y": 333,
+    "w": 45,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 353,
+    "w": 127,
+    "h": 37
+   },
+   {
+    "x": 97,
+    "y": 435,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 455,
+    "w": 160,
+    "h": 37
+   },
+   {
+    "x": 208,
+    "y": 472,
+    "w": 26,
+    "h": 16
+   },
+   {
+    "x": 437,
+    "y": 711,
+    "w": 566,
+    "h": 56
+   },
+   {
+    "x": 58,
+    "y": 873,
+    "w": 173,
+    "h": 19
+   },
+   {
+    "x": 101,
+    "y": 897,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 296,
+    "y": 873,
+    "w": 159,
+    "h": 19
+   },
+   {
+    "x": 302,
+    "y": 897,
+    "w": 146,
+    "h": 19
+   },
+   {
+    "x": 504,
+    "y": 873,
+    "w": 201,
+    "h": 19
+   },
+   {
+    "x": 753,
+    "y": 873,
+    "w": 164,
+    "h": 19
+   },
+   {
+    "x": 745,
+    "y": 897,
+    "w": 180,
+    "h": 19
+   },
+   {
+    "x": 995,
+    "y": 873,
+    "w": 140,
+    "h": 19
+   },
+   {
+    "x": 1210,
+    "y": 873,
+    "w": 171,
+    "h": 19
+   },
+   {
+    "x": 1276,
+    "y": 897,
+    "w": 38,
+    "h": 19
+   },
+   {
+    "x": 641,
+    "y": 3427,
+    "w": 46,
+    "h": 19
+   },
+   {
+    "x": 767,
+    "y": 3427,
+    "w": 64,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3519,
+    "w": 61,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3571,
+    "w": 136,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3611,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3651,
+    "w": 205,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3671,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3711,
+    "w": 210,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3731,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3771,
+    "w": 192,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3811,
+    "w": 160,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3851,
+    "w": 179,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3891,
+    "w": 208,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3931,
+    "w": 230,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3951,
+    "w": 144,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3519,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3571,
+    "w": 228,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3591,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3631,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3671,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3711,
+    "w": 232,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3751,
+    "w": 200,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3791,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3811,
+    "w": 126,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3851,
+    "w": 139,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3891,
+    "w": 141,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3931,
+    "w": 93,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3971,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3519,
+    "w": 206,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3571,
+    "w": 217,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3591,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3631,
+    "w": 194,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3651,
+    "w": 227,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3691,
+    "w": 166,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3731,
+    "w": 245,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3771,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3791,
+    "w": 176,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3831,
+    "w": 226,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3851,
+    "w": 68,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3891,
+    "w": 158,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3931,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3519,
+    "w": 144,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3571,
+    "w": 249,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3611,
+    "w": 215,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3631,
+    "w": 49,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3671,
+    "w": 117,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3711,
+    "w": 232,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3731,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3771,
+    "w": 172,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3811,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3851,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3891,
+    "w": 117,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3931,
+    "w": 251,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3951,
+    "w": 36,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3991,
+    "w": 178,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 4031,
+    "w": 185,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 4051,
+    "w": 89,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 4091,
+    "w": 212,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3519,
+    "w": 115,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3571,
+    "w": 150,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3611,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3651,
+    "w": 147,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3691,
+    "w": 150,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3731,
+    "w": 56,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3771,
+    "w": 146,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3811,
+    "w": 93,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3851,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3891,
+    "w": 91,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3931,
+    "w": 145,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3971,
+    "w": 166,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 4011,
+    "w": 189,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 4051,
+    "w": 144,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 4091,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 348,
+    "y": 4265,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 486,
+    "y": 4265,
+    "w": 166,
+    "h": 16
+   },
+   {
+    "x": 683,
+    "y": 4265,
+    "w": 144,
+    "h": 16
+   },
+   {
+    "x": 859,
+    "y": 4265,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 1021,
+    "y": 4265,
+    "w": 71,
+    "h": 16
+   },
+   {
+    "x": 544,
+    "y": 4319,
+    "w": 353,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 762,
+    "y": 38,
+    "w": 139,
+    "h": 19
+   },
+   {
+    "x": 951,
+    "y": 38,
+    "w": 139,
+    "h": 19
+   },
+   {
+    "x": 1147,
+    "y": 38,
+    "w": 76,
+    "h": 19
+   },
+   {
+    "x": 72,
+    "y": 138,
+    "w": 60,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 225,
+    "w": 195,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 269,
+    "w": 394,
+    "h": 19
+   },
+   {
+    "x": 115,
+    "y": 333,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 353,
+    "w": 246,
+    "h": 37
+   },
+   {
+    "x": 367,
+    "y": 333,
+    "w": 45,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 353,
+    "w": 127,
+    "h": 37
+   },
+   {
+    "x": 97,
+    "y": 435,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 455,
+    "w": 160,
+    "h": 37
+   },
+   {
+    "x": 208,
+    "y": 472,
+    "w": 26,
+    "h": 16
+   },
+   {
+    "x": 437,
+    "y": 711,
+    "w": 566,
+    "h": 56
+   },
+   {
+    "x": 58,
+    "y": 873,
+    "w": 173,
+    "h": 19
+   },
+   {
+    "x": 101,
+    "y": 897,
+    "w": 89,
+    "h": 19
+   },
+   {
+    "x": 296,
+    "y": 873,
+    "w": 159,
+    "h": 19
+   },
+   {
+    "x": 302,
+    "y": 897,
+    "w": 146,
+    "h": 19
+   },
+   {
+    "x": 504,
+    "y": 873,
+    "w": 201,
+    "h": 19
+   },
+   {
+    "x": 753,
+    "y": 873,
+    "w": 164,
+    "h": 19
+   },
+   {
+    "x": 745,
+    "y": 897,
+    "w": 180,
+    "h": 19
+   },
+   {
+    "x": 995,
+    "y": 873,
+    "w": 140,
+    "h": 19
+   },
+   {
+    "x": 1210,
+    "y": 873,
+    "w": 171,
+    "h": 19
+   },
+   {
+    "x": 1276,
+    "y": 897,
+    "w": 38,
+    "h": 19
+   },
+   {
+    "x": 641,
+    "y": 3427,
+    "w": 46,
+    "h": 19
+   },
+   {
+    "x": 767,
+    "y": 3427,
+    "w": 64,
+    "h": 19
+   },
+   {
+    "x": 40,
+    "y": 3519,
+    "w": 61,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3571,
+    "w": 136,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3611,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3651,
+    "w": 205,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3671,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3711,
+    "w": 210,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3731,
+    "w": 78,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3771,
+    "w": 192,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3811,
+    "w": 160,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3851,
+    "w": 179,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3891,
+    "w": 208,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3931,
+    "w": 230,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 3951,
+    "w": 144,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3519,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3571,
+    "w": 228,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3591,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3631,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3671,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3711,
+    "w": 232,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3751,
+    "w": 200,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3791,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3811,
+    "w": 126,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3851,
+    "w": 139,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3891,
+    "w": 141,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3931,
+    "w": 93,
+    "h": 16
+   },
+   {
+    "x": 317,
+    "y": 3971,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3519,
+    "w": 206,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3571,
+    "w": 217,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3591,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3631,
+    "w": 194,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3651,
+    "w": 227,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3691,
+    "w": 166,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3731,
+    "w": 245,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3771,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3791,
+    "w": 176,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3831,
+    "w": 226,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3851,
+    "w": 68,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3891,
+    "w": 158,
+    "h": 16
+   },
+   {
+    "x": 594,
+    "y": 3931,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3519,
+    "w": 144,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3571,
+    "w": 249,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3611,
+    "w": 215,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3631,
+    "w": 49,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3671,
+    "w": 117,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3711,
+    "w": 232,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3731,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3771,
+    "w": 172,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3811,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3851,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3891,
+    "w": 117,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3931,
+    "w": 251,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3951,
+    "w": 36,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 3991,
+    "w": 178,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 4031,
+    "w": 185,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 4051,
+    "w": 89,
+    "h": 16
+   },
+   {
+    "x": 870,
+    "y": 4091,
+    "w": 212,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3519,
+    "w": 115,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3571,
+    "w": 150,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3611,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3651,
+    "w": 147,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3691,
+    "w": 150,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3731,
+    "w": 56,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3771,
+    "w": 146,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3811,
+    "w": 93,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3851,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3891,
+    "w": 91,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3931,
+    "w": 145,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 3971,
+    "w": 166,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 4011,
+    "w": 189,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 4051,
+    "w": 144,
+    "h": 16
+   },
+   {
+    "x": 1147,
+    "y": 4091,
+    "w": 116,
+    "h": 16
+   },
+   {
+    "x": 348,
+    "y": 4265,
+    "w": 105,
+    "h": 16
+   },
+   {
+    "x": 486,
+    "y": 4265,
+    "w": 166,
+    "h": 16
+   },
+   {
+    "x": 683,
+    "y": 4265,
+    "w": 144,
+    "h": 16
+   },
+   {
+    "x": 859,
+    "y": 4265,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 1021,
+    "y": 4265,
+    "w": 71,
+    "h": 16
+   },
+   {
+    "x": 544,
+    "y": 4319,
+    "w": 353,
+    "h": 16
+   }
+  ]
+ }
+}

@@ -1,0 +1,255 @@
+/* specs — centred cards carousel (specs-cards) */
+.specs {
+  --hl-xl: 40px;
+  --hl-xl-lh: 40px;
+  --hxs: 18px;
+  --hxs-lh: 26px;
+  --spec-w: 300px;
+  --spec-gap: 16px;
+  --spec-k: 0.9;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 100vw;
+  margin: 48px auto;
+  padding: 40px 0;
+  overflow: hidden;
+}
+
+.specs [data-reveal] {
+  will-change: opacity, transform;
+}
+
+.specs .specs-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.specs .specs-title {
+  font-size: var(--hl-xl);
+  line-height: var(--hl-xl-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.specs .specs-subtitle {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+}
+
+.specs .specs-viewport {
+  position: relative;
+  width: 100%;
+  padding: 16px 0 56px;
+}
+
+.specs .specs-track {
+  position: relative;
+  height: var(--spec-h, 560px);
+}
+
+.specs .spec {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: var(--spec-w);
+  padding: 16px;
+  border-radius: 20px;
+  background: #1f2228;
+  transform-origin: 50% 0;
+  transition: transform 0.3s ease;
+}
+
+.specs .spec-p1 {
+  transform: translateX(-50%);
+}
+
+.specs .spec-n1 {
+  transform: translateX(calc(50% + var(--spec-gap))) scale(var(--spec-k));
+}
+
+.specs .spec-p2 {
+  transform: translateX(calc(-150% - var(--spec-gap))) scale(var(--spec-k));
+}
+
+.specs .spec-p3,
+.specs .spec-n2,
+.specs .spec-n3,
+.specs .spec-n4,
+.specs .spec-n5 {
+  visibility: hidden;
+}
+
+.specs .spec-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  aspect-ratio: 16 / 9;
+}
+
+.specs .spec-media img,
+.specs .spec-media video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.specs .spec-poster {
+  visibility: hidden;
+}
+
+.specs .spec-src {
+  display: none;
+}
+
+.specs .spec-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.specs .spec-title {
+  font-size: var(--hxs);
+  line-height: var(--hxs-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+  color: var(--c-text-subtle);
+}
+
+.specs .spec-text {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  color: var(--c-text);
+}
+
+.specs .spec-cta {
+  --cta-gap: 4px;
+  --cta-icon: 16px;
+
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.specs .specs-nav {
+  display: none;
+}
+
+.specs .specs-dots {
+  position: absolute;
+  left: 0;
+  bottom: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
+.specs .specs-dots span {
+  width: 40px;
+  height: 4px;
+  border-radius: 100000px;
+  background: rgb(195 195 203 / 25%);
+}
+
+.specs .specs-dots span.is-active {
+  width: 64px;
+  background: var(--copper);
+}
+
+@media (width < 480px) {
+  .specs {
+    --spec-w: 254px;
+    --spec-gap: 28px;
+    --spec-k: 1;
+    --spec-h: 507px;
+  }
+
+  .specs .specs-viewport {
+    padding-top: 24px;
+  }
+}
+
+@media (width >= 480px) {
+  .specs {
+    --hl-xl-lh: 48px;
+  }
+}
+
+@media (width >= 1024px) {
+  .specs {
+    gap: 32px;
+  }
+
+  .specs .specs-dots {
+    padding-top: 32px;
+  }
+
+  .specs .specs-nav {
+    position: absolute;
+    top: 0;
+    z-index: 2;
+    display: block;
+    width: 26%;
+    height: 95%;
+    cursor: pointer;
+  }
+
+  .specs .specs-nav-prev {
+    left: 0;
+  }
+
+  .specs .specs-nav-next {
+    right: 0;
+  }
+}
+
+@media (width >= 1440px) {
+  .specs {
+    --hl-xl: 48px;
+    --hl-xl-lh: 56px;
+    --hxs: 24px;
+    --hxs-lh: 32px;
+    --spec-w: 684px;
+    --spec-gap: 56px;
+    --spec-h: 600px;
+
+    padding-bottom: 69px;
+  }
+
+  .specs .specs-viewport {
+    padding: 0 0 28px;
+  }
+
+  .specs .spec-n1,
+  .specs .spec-p2 {
+    transform-origin: 50% 71%;
+  }
+
+  .specs .spec-n1 {
+    transform: translateX(345.5px) scale(0.846);
+  }
+
+  .specs .spec-p2 {
+    transform: translateX(-1029.5px) scale(0.846);
+  }
+}

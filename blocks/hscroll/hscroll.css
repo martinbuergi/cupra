@@ -1,0 +1,267 @@
+/* hscroll — horizontal-scroll cards (pinned, scroll-driven track on desktop) */
+.hscroll {
+  --hm: 32px;
+  --hm-lh: 40px;
+  --hxs: 18px;
+  --hxs-lh: 26px;
+  --sp-xxxl: 40px;
+  --sp-m: 20px;
+  --gutter: 16px;
+
+  position: relative;
+}
+
+.hscroll [data-reveal] {
+  will-change: opacity, transform;
+}
+
+.hscroll .hscroll-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  overflow: hidden;
+  padding: var(--sp-xxxl) 0;
+}
+
+.hscroll .hscroll-stage.is-pinned {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+}
+
+.hscroll .hscroll-stage.is-pinned-end {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.hscroll .hscroll-top {
+  margin-bottom: var(--sp-m);
+}
+
+.hscroll .hscroll-title {
+  padding-bottom: 4px;
+  font-size: var(--hm);
+  line-height: var(--hm-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.hscroll .hscroll-text {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+}
+
+.hscroll .hscroll-list {
+  position: relative;
+}
+
+.hscroll .hscroll-track {
+  display: flex;
+  gap: var(--gutter);
+  width: calc(100% + 2 * var(--margin));
+  margin-left: calc(-1 * var(--margin));
+  padding: 0 var(--margin);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.hscroll .hcard {
+  position: relative;
+  flex: none;
+  width: 80vw;
+}
+
+.hscroll .hcard-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  margin-bottom: var(--sp-m);
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.hscroll .hcard-media img,
+.hscroll .hcard-media video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hscroll .hcard-src {
+  display: none;
+}
+
+.hscroll .hcard-video {
+  opacity: 0;
+}
+
+.hscroll .hcard-title {
+  margin-bottom: 4px;
+  font-size: var(--hxs);
+  line-height: var(--hxs-lh);
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.hscroll .hcard-text {
+  display: -webkit-box;
+  margin-bottom: var(--sp-m);
+  overflow: hidden;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  color: var(--c-text-subtlest);
+}
+
+.hscroll .hcard-cta {
+  --cta-gap: 4px;
+  --cta-icon: 16px;
+
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.hscroll .hcard-content:not(.is-in) {
+  visibility: hidden;
+}
+
+@media (width >= 480px) {
+  .hscroll {
+    --sp-xxxl: 56px;
+  }
+
+  .hscroll .hcard-media {
+    border-radius: 12px;
+  }
+
+  .hscroll .hcard-title,
+  .hscroll .hcard-text {
+    margin-bottom: 16px;
+  }
+
+  .hscroll .hcard-text {
+    -webkit-line-clamp: 4;
+  }
+}
+
+@media (width >= 768px) {
+  .hscroll {
+    --sp-xxxl: 72px;
+    --gutter: 24px;
+  }
+
+  .hscroll .hcard {
+    width: 580px;
+  }
+
+  .hscroll .hcard-text {
+    -webkit-line-clamp: 3;
+  }
+}
+
+@media (width < 1024px) {
+  .hscroll .hcard-text {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--c-text);
+  }
+
+  .hscroll .hcard-cta {
+    --cta-gap: 8px;
+    --cta-icon: 24px;
+
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .hscroll .hscroll-text {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (width >= 1024px) {
+  .hscroll .hcard-video {
+    opacity: 1;
+  }
+
+  .hscroll .hcard-poster {
+    visibility: hidden;
+  }
+
+  .hscroll .hscroll-stage {
+    height: 100vh;
+  }
+
+  .hscroll .hscroll-track {
+    width: max-content;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    will-change: transform;
+  }
+
+  .hscroll .hcard {
+    width: 380px;
+  }
+
+  .hscroll .hcard-text {
+    -webkit-line-clamp: 5;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .hscroll .hcard-cta {
+    --cta-icon: 20px;
+
+    font-size: 14px;
+  }
+
+  .hscroll .hscroll-stage:not(.is-revealed) .hcard-text,
+  .hscroll .hscroll-stage:not(.is-revealed) .hcard-cta {
+    visibility: hidden;
+  }
+}
+
+@media (width >= 1440px) {
+  .hscroll {
+    --hm: 40px;
+    --hm-lh: 48px;
+    --hxs: 24px;
+    --hxs-lh: 32px;
+    --sp-xxxl: 88px;
+    --sp-m: 24px;
+    --gutter: 32px;
+  }
+
+  .hscroll .hscroll-top {
+    margin-bottom: 40px;
+  }
+
+  .hscroll .hcard {
+    width: 548px;
+  }
+
+  .hscroll .hcard-media {
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+
+  .hscroll .hcard-text {
+    -webkit-line-clamp: 3;
+  }
+}

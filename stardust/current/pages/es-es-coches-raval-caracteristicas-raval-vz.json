@@ -1,0 +1,1669 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-11T09:03:47.394Z",
+    "waitMode": "slow",
+    "waitMs": 5000,
+    "httpStatus": 200
+  },
+  "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+  "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-vz",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-11T09:03:47.394Z",
+  "finalUrl": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-vz",
+  "title": "Especificaciones del CUPRA Raval VZ: Edge Pack, DCC Sport, eLSD y Matrix LED | CUPRA",
+  "description": "Conoce al VZ: descubre las características de la versión más potente y \ncompleta del CUPRA Raval.",
+  "og": {
+    "title": "Raval VZ Specs",
+    "description": "Conoce al VZ: descubre las características de la versión más potente y \ncompleta del CUPRA Raval.",
+    "image": "/etc.clientlibs/cupra-website/components/clientlibs/resources/images/logo-cupra.png",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "CUPRA RAVAL VZ"
+    },
+    {
+      "tag": "h2",
+      "text": "ASPECTOS DESTACADOS"
+    },
+    {
+      "tag": "h2",
+      "text": "ELÉCTRICO"
+    },
+    {
+      "tag": "h3",
+      "text": "Batería de 52 kWh (166 kW) - 226 CV¹ (automático)"
+    },
+    {
+      "tag": "h4",
+      "text": "Propulsión"
+    },
+    {
+      "tag": "h2",
+      "text": "DIMENSIONES"
+    },
+    {
+      "tag": "h3",
+      "text": "DIMENSIONES"
+    },
+    {
+      "tag": "h2",
+      "text": "¿Y AHORA QUÉ?"
+    },
+    {
+      "tag": "h2",
+      "text": "Modelos"
+    },
+    {
+      "tag": "h2",
+      "text": "Descubre CUPRA"
+    },
+    {
+      "tag": "h2",
+      "text": "Coches Eléctricos e Híbridos"
+    },
+    {
+      "tag": "h2",
+      "text": "Propietarios CUPRA"
+    },
+    {
+      "tag": "h2",
+      "text": "Más información"
+    }
+  ],
+  "body": [
+    "El más potente y completo, diseñado para destacar.",
+    "Descubre las dimensiones del CUPRA Raval.",
+    "Proporciones perfectas, con un espacio generoso.",
+    "CONCESIONARIOS",
+    "VER OFERTAS",
+    "CONFIGÚRALO",
+    "ASISTENCIA",
+    "Los datos técnicos que se muestran son meramente orientativos y pueden variar. La potencia disponible (kW) y la aceleración del vehículo dependen siempre del nivel de carga de la batería y de su temperatura. Las imágenes se utilizan únicamente con fines ilustrativos e informativos y pueden no coincidir con el modelo de serie.",
+    "Las especificaciones del motor varían por país. Consulta la etiqueta de eficiencia energética de cada motor según la normativa local.",
+    "Los valores indicados provienen de la homologación del modelo seleccionado, de conformidad con el Reglamento(UE) 2018/858.",
+    "¹ Potencia máxima conforme a UN GTR n.º 21, disponible durante máx. 30 segundos.",
+    "² La autonomía de tu vehículo variará en función de una serie de factores, como la ruta, las condiciones meteorológicas, la carga (ocupantes+equipaje), la antigüedad y el estado de la batería, el equipamiento opcional (llantas, neumáticos, etc.), el uso de sistemas periféricos que consumen energía, como calefacción, aire acondicionado y asientos calefactados, así como tu estilo de conducción. La autonomía indicada se ha calculado de conformidad con las normas WLTP, que establecen las condiciones de ensayo aplicables a todos los fabricantes de automóviles para garantizar la capacidad de comparación de estos ensayos para todos los vehículos.",
+    "³ Disponible solo como paquete opcional.",
+    "⁴ Valor estimado considerando una carga de entre el 10 y el 80 % utilizando una corriente continua de 105 kW para la batería de 52 kWh. El tiempo de carga de tu vehículo puede variar en función de varios factores, entre los que se incluyen las condiciones meteorológicas, la antigüedad y el estado de la batería. En consecuencia, el tiempo de carga indicado no debe interpretarse como una medida exacta, sino como una estimación general. Esta información tiene un carácter meramente orientativo y no constituye una garantía del rendimiento de la carga.",
+    "⁵ Autonomía eléctrica de hasta 440 km disponible solo con neumáticos con etiqueta A.",
+    "Spain",
+    "Español",
+    "Nuevo CUPRA Raval",
+    "Nuevo CUPRA Born",
+    "Nuevo CUPRA Tavascan - SUV eléctrico",
+    "CUPRA Terramar - SUV híbrido enchufable",
+    "CUPRA Formentor e-Hybrid",
+    "CUPRA León e-HYBRID",
+    "CUPRA León Sportstourer",
+    "CUPRA Ateca - SUV compacto",
+    "Gama CUPRA e-HYBRID - coches híbridos enchufables",
+    "Puntos de venta y talleres CUPRA cerca de ti",
+    "Beneficios CUPRA Approved",
+    "Coches de ocasión en stock",
+    "Ofertas de coches nuevos CUPRA",
+    "Configura tu próximo CUPRA",
+    "Coches nuevos en stock con entrega inmediata",
+    "CUPRA For Business",
+    "Financiación CUPRA",
+    "CUPRA SHOP",
+    "CUPRA Canarias",
+    "Planifica tu ruta - Estaciones de recarga eléctrica",
+    "Tarifas de carga para coches híbridos enchufables y eléctricos",
+    "Carga tu CUPRA en casa",
+    "Calculadora ahorro coche eléctrico",
+    "Calculadora de autonomía y consumo coche eléctrico",
+    "Calculadora tiempos de carga de eléctricos",
+    "Incentivos y beneficios",
+    "Programa Auto+",
+    "Pide cita taller online para tu CUPRA",
+    "Calcula el mantenimiento de tu CUPRA",
+    "Ofertas Posventa",
+    "Atención al cliente y asistencia en carretera CUPRA",
+    "Servicos oficiales CUPRA",
+    "Manuales CUPRA",
+    "Conectividad",
+    "Consejos y Guías",
+    "Plan de mantenimiento CUPRA Long Drive",
+    "Compatibilidad Bluetooth",
+    "Hoja de rescate en caso de emergencias",
+    "Vehículos al final de su vida útil",
+    "Mantenme informado",
+    "Universo CUPRA",
+    "Concept Cars CUPRA",
+    "Preguntas Frecuentes",
+    "Noticias",
+    "Trabaja con Nosotros",
+    "Sobre CUPRA",
+    "Coches CUPRA",
+    "Accesibilidad",
+    "Ley de datos de la UE",
+    "Política Medioambiental",
+    "Política de Privacidad ADAS",
+    "Canales de denuncia",
+    "Charge for Good",
+    "Sobre Nosotros",
+    "Integridad y Compliance",
+    "Política de Privacidad",
+    "Política de Cookies",
+    "Nota Legal",
+    "© SEAT, S.A.U 2026 - Todos los derechos reservados"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Encuéntranos",
+      "href": "https://www.cupra.com/es-es/red"
+    },
+    {
+      "label": "Configurador",
+      "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es"
+    },
+    {
+      "label": "CONFIGÚRALO",
+      "href": "https://www.cupra.com/es-es/carshop/w/trim?id=ePl9IIpVw_Cws2OQj6efq653sKEziucdfXzAgpau-ob67pHOkUAEi2YsoeJmaKJg4WLgCpR1MzVTAAF3PyDH3U_Xz9hFN9DQBcQJMHYEIqXYWgBiViSC&carline=CARLINE-GROUP-KS1"
+    },
+    {
+      "label": "CONCESIONARIOS",
+      "href": "https://www.cupra.com/es-es/red"
+    },
+    {
+      "label": "VER OFERTAS",
+      "href": "https://www.cupra.com/es-es/ofertas?model=raval"
+    },
+    {
+      "label": "CONFIGÚRALO",
+      "href": "https://www.cupra.com/es-es/carshop/w/trim?id=ePl9IIpVw_Cws2OQj6efq653sKEziucdfXzAgpau-ob67pHOkUAEi2YsoeJmaKJg4WLgCpR1MzVTAAF3PyDH3U_Xz9hFN9DQBcQJMHYEIqXYWgBiViSC&carline=CARLINE-GROUP-KS1"
+    },
+    {
+      "label": "ASISTENCIA",
+      "href": "https://www.cupra.com/es-es/contacto"
+    },
+    {
+      "label": "Spain",
+      "href": null
+    },
+    {
+      "label": "Modelos",
+      "href": "https://www.cupra.com/es-es/coches"
+    },
+    {
+      "label": "Nuevo CUPRA Raval",
+      "href": "https://www.cupra.com/es-es/coches/raval"
+    },
+    {
+      "label": "Nuevo CUPRA Born",
+      "href": "https://www.cupra.com/es-es/coches/born"
+    },
+    {
+      "label": "Nuevo CUPRA Tavascan - SUV eléctrico",
+      "href": "https://www.cupra.com/es-es/coches/tavascan"
+    },
+    {
+      "label": "CUPRA Terramar - SUV híbrido enchufable",
+      "href": "https://www.cupra.com/es-es/coches/terramar"
+    },
+    {
+      "label": "CUPRA Formentor e-Hybrid",
+      "href": "https://www.cupra.com/es-es/coches/formentor"
+    },
+    {
+      "label": "CUPRA León e-HYBRID",
+      "href": "https://www.cupra.com/es-es/coches/leon"
+    },
+    {
+      "label": "CUPRA León Sportstourer",
+      "href": "https://www.cupra.com/es-es/coches/leon-sportstourer"
+    },
+    {
+      "label": "CUPRA Ateca - SUV compacto",
+      "href": "https://www.cupra.com/es-es/coches/ateca"
+    },
+    {
+      "label": "Gama CUPRA e-HYBRID - coches híbridos enchufables",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/coches-hibridos-enchufables-cupra"
+    },
+    {
+      "label": "Puntos de venta y talleres CUPRA cerca de ti",
+      "href": "https://www.cupra.com/es-es/red"
+    },
+    {
+      "label": "Beneficios CUPRA Approved",
+      "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+    },
+    {
+      "label": "Coches de ocasión en stock",
+      "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+    },
+    {
+      "label": "Ofertas de coches nuevos CUPRA",
+      "href": "https://www.cupra.com/es-es/ofertas"
+    },
+    {
+      "label": "Configura tu próximo CUPRA",
+      "href": "https://www.cupra.com/es-es/configurador/w/model?wf=cupra-es"
+    },
+    {
+      "label": "Coches nuevos en stock con entrega inmediata",
+      "href": "https://www.cupra.com/es-es/localizador-stock"
+    },
+    {
+      "label": "CUPRA For Business",
+      "href": "https://www.cupra.com/es-es/cupra-for-business"
+    },
+    {
+      "label": "Financiación CUPRA",
+      "href": "https://www.cupra.com/es-es/servicios/servicios-financieros"
+    },
+    {
+      "label": "CUPRA SHOP",
+      "href": "http://shop.cupraofficial.com/es-es/pages/cuprashop-landing"
+    },
+    {
+      "label": "CUPRA Canarias",
+      "href": "https://www.cupra.com/es-es/canarias"
+    },
+    {
+      "label": "Coches Eléctricos e Híbridos",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos"
+    },
+    {
+      "label": "Planifica tu ruta - Estaciones de recarga eléctrica",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica"
+    },
+    {
+      "label": "Tarifas de carga para coches híbridos enchufables y eléctricos",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/tarifas-recarga"
+    },
+    {
+      "label": "Carga tu CUPRA en casa",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa"
+    },
+    {
+      "label": "Calculadora ahorro coche eléctrico",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-ahorro"
+    },
+    {
+      "label": "Calculadora de autonomía y consumo coche eléctrico",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-autonomia"
+    },
+    {
+      "label": "Calculadora tiempos de carga de eléctricos",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-tiempos-carga"
+    },
+    {
+      "label": "Incentivos y beneficios",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios"
+    },
+    {
+      "label": "Programa Auto+",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios/plan-auto-plus"
+    },
+    {
+      "label": "Propietarios CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios"
+    },
+    {
+      "label": "Pide cita taller online para tu CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios/red"
+    },
+    {
+      "label": "Calcula el mantenimiento de tu CUPRA",
+      "href": "https://calculadoramantenimiento.cupraofficial.es/home"
+    },
+    {
+      "label": "Ofertas Posventa",
+      "href": "https://www.cupra.com/es-es/propietarios/ofertas-posventa"
+    },
+    {
+      "label": "Atención al cliente y asistencia en carretera CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra"
+    },
+    {
+      "label": "Servicos oficiales CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra"
+    },
+    {
+      "label": "Manuales CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios/manuales-cupra"
+    },
+    {
+      "label": "Conectividad",
+      "href": "https://www.cupra.com/es-es/propietarios/cupra-connect"
+    },
+    {
+      "label": "Consejos y Guías",
+      "href": "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche"
+    },
+    {
+      "label": "Plan de mantenimiento CUPRA Long Drive",
+      "href": "https://www.cupra.com/es-es/propietarios/long-drive"
+    },
+    {
+      "label": "Compatibilidad Bluetooth",
+      "href": "https://www.cupra.com/es-es/propietarios/compatibilidad-bluetooth"
+    },
+    {
+      "label": "Hoja de rescate en caso de emergencias",
+      "href": "https://www.cupra.com/es-es/propietarios/hojas-de-rescate"
+    },
+    {
+      "label": "Vehículos al final de su vida útil",
+      "href": "https://www.cupra.com/es-es/propietarios/soporte-tecnico/vehiculos-fuera-de-uso"
+    },
+    {
+      "label": "Mantenme informado",
+      "href": "https://www.cupra.com/es-es/formulario/mantenme-informado"
+    },
+    {
+      "label": "Universo CUPRA",
+      "href": "https://www.cupra.com/es-es/universo-cupra"
+    },
+    {
+      "label": "Concept Cars CUPRA",
+      "href": "https://www.cupra.com/es-es/concept-cars"
+    },
+    {
+      "label": "Preguntas Frecuentes",
+      "href": "https://www.cupra.com/es-es/faqs"
+    },
+    {
+      "label": "Noticias",
+      "href": "https://www.cupra.com/es-es/universo-cupra/noticias"
+    },
+    {
+      "label": "Trabaja con Nosotros",
+      "href": "https://www.cupra.com/es-es/trabaja-con-nosotros"
+    },
+    {
+      "label": "Sobre CUPRA",
+      "href": "https://www.cupra.com/es-es/sobre-cupra"
+    },
+    {
+      "label": "Coches CUPRA",
+      "href": "https://www.cupra.com/es-es/coches-cupra"
+    },
+    {
+      "label": "Accesibilidad",
+      "href": "https://www.cupra.com/es-es/nota-legal/accesibilidad"
+    },
+    {
+      "label": "Ley de datos de la UE",
+      "href": "https://www.cupra.com/es-es/eu-data-act"
+    },
+    {
+      "label": "Política Medioambiental",
+      "href": "https://www.cupra.com/es-es/nota-legal/politica-ambiental"
+    },
+    {
+      "label": "Política de Privacidad ADAS",
+      "href": "https://www.cupra.com/es-es/nota-legal/politica-privacidad-adas"
+    },
+    {
+      "label": "Canales de denuncia",
+      "href": "https://www.cupra.com/es-es/canales-de-denuncia"
+    },
+    {
+      "label": "Charge for Good",
+      "href": "https://www.cupra.com/es-es/charge-for-good"
+    },
+    {
+      "label": "Sobre Nosotros",
+      "href": "https://www.cupra.com/es-es/sobre-cupra"
+    },
+    {
+      "label": "Integridad y Compliance",
+      "href": "https://www.cupra.com/es-es/integridad-compliance"
+    },
+    {
+      "label": "Política de Privacidad",
+      "href": "https://www.cupra.com/es-es/politica-privacidad"
+    },
+    {
+      "label": "Política de Cookies",
+      "href": "https://www.cupra.com/es-es/nota-legal/politica-cookies"
+    },
+    {
+      "label": "Nota Legal",
+      "href": "https://www.cupra.com/es-es/nota-legal"
+    }
+  ],
+  "links": [
+    "https://www.google.com/intl/en_en/chrome/",
+    "https://support.apple.com/en_US/downloads/safari",
+    "https://www.microsoft.com/en-us/edge",
+    "https://www.mozilla.org/en-US/firefox/new/",
+    "https://www.opera.com/download",
+    "https://www.cupra.com/es-es/",
+    "https://www.cupra.com/es-es/red",
+    "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es",
+    "https://www.cupra.com/es-es/coches/raval",
+    "https://www.cupra.com/es-es/coches/born",
+    "https://www.cupra.com/es-es/coches/terramar",
+    "https://www.cupra.com/es-es/coches/formentor",
+    "https://www.cupra.com/es-es/coches/leon",
+    "https://www.cupra.com/es-es/coches/leon-sportstourer",
+    "https://www.cupra.com/es-es/coches/tavascan",
+    "https://www.cupra.com/es-es/ofertas-formentor?model=formentor",
+    "https://www.cupra.com/es-es/ofertas-terramar?model=terramar",
+    "https://www.cupra.com/es-es/ofertas-leon?model=le%C3%B3n",
+    "https://www.cupra.com/es-es/ofertas-leon-sportstourer?model=le%C3%B3n-sportstourer",
+    "https://www.cupra.com/es-es/ofertas-tavascan?model=tavascan",
+    "https://www.cupra.com/es-es/ofertas-born?model=born",
+    "https://www.cupra.com/es-es/ofertas-raval?model=raval",
+    "https://www.cupra.com/es-es/ofertas",
+    "https://www.cupra.com/es-es/localizador-stock",
+    "https://www.cupra.com/es-es/servicios-financieros",
+    "https://www.cupra.com/es-es/localizador-stock?t_cartype=used",
+    "https://www.cupraofficial.es/localizador-stock?t_cartype=used",
+    "https://www.cupra.com/es-es/coches/coches-ocasion-certificados",
+    "https://www.cupra.com/es-es/propietarios",
+    "https://www.cupra.com/es-es/propietarios/informacion-del-coche",
+    "https://www.cupra.com/es-es/propietarios/manuales-cupra",
+    "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
+    "https://www.cupra.com/es-es/propietarios/asistencia-carretera-cupra",
+    "https://www.cupra.com/es-es/propietarios/seguro-coche-cupra",
+    "https://www.cupra.com/es-es/propietarios/accesorios-de-coche",
+    "https://www.cupra.com/es-es/propietarios/actualizaciones-ota",
+    "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra",
+    "https://www.cupra.com/es-es/propietarios/cupra-connect",
+    "https://www.cupra.com/es-es/propietarios/membresia-tribu-cupra",
+    "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche",
+    "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra",
+    "https://www.cupra.com/es-es/propietarios/ofertas-posventa",
+    "https://calculadoramantenimiento.cupraofficial.es/home",
+    "https://www.cupra.com/es-es/propietarios/red",
+    "https://www.cupra.com/es-es/universo-cupra",
+    "https://www.cupra.com/es-es/universo-cupra/tribu-cupra",
+    "https://www.cupra.com/es-es/universo-cupra/padel",
+    "https://www.cupra.com/es-es/universo-cupra/next-gen",
+    "https://www.cupra.com/es-es/universo-cupra/musica",
+    "https://www.cupra.com/es-es/universo-cupra/patrocinios-y-colaboraciones/fc-barcelona",
+    "https://www.cupra.com/es-es/universo-cupra/noticias/coches/cupra-tindaya-showcar-iaa-mobility-2025",
+    "https://www.cupra.com/es-es/universo-cupra/noticias/coches/el-cupra-darkrebel-desvelado-como-concept-car-en-la-volkswagen-group-night-durante-el-salon-iaa-de-munich",
+    "https://www.cupra.com/es-es/concept-cars/urbanrebel-racing",
+    "https://www.cupra.com/es-es/concept-cars/tavascan-extrem-e",
+    "https://www.cupra.com/es-es/coches/leon-vz-tcr",
+    "https://www.cupra.com/es-es/coches/leon-e-racer",
+    "https://www.cupra.com/es-es/universo-cupra/racing/formula-e",
+    "https://www.cupra.com/es-es/universo-cupra/sobre-cupra/sobre-nosotros",
+    "https://www.cupra.com/es-es/faqs",
+    "https://www.cupra.com/es-es/universo-cupra/noticias",
+    "https://www.cupra.com/es-es/trabaja-con-nosotros",
+    "https://www.cupra.com/es-es/integridad-compliance",
+    "https://www.cupra.com/es-es/cupra-design-house",
+    "http://shop.cupraofficial.com/es-es/pages/cuprashop-landing",
+    "https://www.cupra.com/es-es/hibridos-y-electricos",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/tips",
+    "https://www.cupra.com/es-es/cupra-for-business",
+    "https://www.cupra.com/es-es/canarias",
+    "https://www.cupra.com/es-es/contacto",
+    "https://www.cupra.com/es-es/carshop/w/trim?id=ePl9IIpVw_Cws2OQj6efq653sKEziucdfXzAgpau-ob67pHOkUAEi2YsoeJmaKJg4WLgCpR1MzVTAAF3PyDH3U_Xz9hFN9DQBcQJMHYEIqXYWgBiViSC&carline=CARLINE-GROUP-KS1",
+    "https://www.cupra.com/es-es/ofertas?model=raval",
+    "https://www.cupra.com/es-es/formulario/mantenme-informado",
+    "https://www.cupra.com/es-es/coches",
+    "https://www.cupra.com/es-es/coches/ateca",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/coches-hibridos-enchufables-cupra",
+    "https://www.cupra.com/es-es/configurador/w/model?wf=cupra-es",
+    "https://www.cupra.com/es-es/servicios/servicios-financieros",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/tarifas-recarga",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-ahorro",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-autonomia",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-tiempos-carga",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios/plan-auto-plus",
+    "https://www.cupra.com/es-es/propietarios/long-drive",
+    "https://www.cupra.com/es-es/propietarios/compatibilidad-bluetooth",
+    "https://www.cupra.com/es-es/propietarios/hojas-de-rescate",
+    "https://www.cupra.com/es-es/propietarios/soporte-tecnico/vehiculos-fuera-de-uso",
+    "https://www.cupra.com/es-es/concept-cars",
+    "https://www.cupra.com/es-es/sobre-cupra",
+    "https://www.cupra.com/es-es/coches-cupra",
+    "https://www.cupra.com/es-es/nota-legal/accesibilidad",
+    "https://www.cupra.com/es-es/eu-data-act",
+    "https://www.cupra.com/es-es/nota-legal/politica-ambiental",
+    "https://www.cupra.com/es-es/nota-legal/politica-privacidad-adas",
+    "https://www.cupra.com/es-es/canales-de-denuncia",
+    "https://www.cupra.com/es-es/charge-for-good",
+    "https://www.instagram.com/cupra_esp/",
+    "https://youtube.com/@cupra_esp",
+    "https://wa.me/message/UCVVSJW43EWKL1",
+    "https://www.cupra.com/es-es/politica-privacidad",
+    "https://www.cupra.com/es-es/nota-legal/politica-cookies",
+    "https://www.cupra.com/es-es/nota-legal"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.cupra.com/etc.clientlibs/cupra-website/components/clientlibs/resources/cupra-diagonal/icons/logo-cupra.svg",
+        "alt": "Cupra",
+        "w": 284,
+        "h": 48
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/trim-table/cupra-raval-vz-versions.png",
+        "alt": "Versión CUPRA Raval VZ en color plasma, combinada con un techo en gris Manhattan y llantas de 19 pulgadas de aleación de cobre Vandal.",
+        "w": 953,
+        "h": 536
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/dimensions/cupra-raval-vz-dimensions.png",
+        "alt": "Detalles de las dimensiones del CUPRA Raval.",
+        "w": 780,
+        "h": 552
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/flags/europe/spain.png",
+        "alt": "Bandera de España",
+        "w": 33,
+        "h": 19
+      }
+    ],
+    "allImgCount": 23,
+    "cssBackgrounds": [
+      "https://ds-assets.cupra.com/backgrounds/cupra-diagonal/raval-xl.svg"
+    ],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {},
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 12,
+    "mainTextLen": 49727,
+    "realImageCount": 4,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 4385
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/person-open-arms.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 696,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/person-open-arms.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-left-line.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 312,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-left-line.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/wheel.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 1008,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/wheel.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/seat-front.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 1069,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/seat-front.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/road.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 248,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/road.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-right-line.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 312,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-right-line.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/headlight.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 582,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/headlight.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/play.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 347,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/play.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/car-lateral.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 1506,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/car-lateral.svg",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "seatsa.tt.omtrdc.net",
+        "path": "/rest/v1/delivery",
+        "query": [
+          "client",
+          "sessionId",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://seatsa.tt.omtrdc.net/rest/v1/delivery",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/019d66d7-b110-73d1-8647-4a262184faee/019d66d7-b110-73d1-8647-4a262184faee.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/data/methods.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/data/methods.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/es-es.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/019d66d7-b110-73d1-8647-4a262184faee/019e967b-d70d-7d7f-9690-3c34d149ab26/es-es.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/data/lang.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/data/lang.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202605.1.0/assets/otCenterRounded.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2706,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202605.1.0/assets/otCenterRounded.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202605.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202605.1.0/assets/otCommonStyles.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202605.1.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 13925,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202605.1.0/assets/v2/otPcTab.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/style/shadow_style.src.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": 4624,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/style/shadow_style.src.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/style/btncolor.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/style/btncolor.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/locale/es.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/locale/es.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/scripts/classManager.src.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/javascript",
+        "status": 200,
+        "bytes": 1400,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/scripts/classManager.src.js",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/images/11.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/images/11.svg",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "_tu",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft",
+          "tid",
+          "tids"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 6,
+        "example": "https://www.google.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "l.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 4,
+        "example": "https://l.clarity.ms/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "did",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gdid",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url",
+          "userId"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 4,
+        "example": "https://www.google.com/rmkt/collect/814513056/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_ee",
+          "_eu",
+          "_p",
+          "_s",
+          "_tu",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "ec_mode",
+          "ecid",
+          "en",
+          "ep.ads_data_redaction",
+          "ep.eVar108_dealer_name",
+          "ep.eVar10_brand",
+          "ep.eVar135_cta_label",
+          "ep.eVar150_eventName",
+          "ep.eVar188_transactionID",
+          "ep.eVar21_car_name",
+          "ep.eVar22_car_code",
+          "ep.eVar24_currency",
+          "ep.eVar27_market",
+          "ep.eVar47_car_wheels_code",
+          "ep.eVar48_car_fuel",
+          "ep.eVar54_car_exterior_color_code",
+          "ep.eVar55_car_interior_design_code",
+          "ep.eVar59_car_engine",
+          "ep.eVar5_full_url",
+          "ep.eVar82_linkURL",
+          "ep.eVar85_applicationType",
+          "ep.eVar86_applicationName",
+          "ep.eVar87_applicationStep",
+          "ep.eVar90_genericItemListOne",
+          "ep.eVar99_generic",
+          "ep.eVar9_page_name",
+          "ep.page_channel",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "uid",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://analytics.google.com/g/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=4505273;rcb=2;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115616986~115938466~115938469~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979787_3_JjtCPZ6orjnLkKQRhg8pQ_ydHafw66PQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-vz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 42,
+        "hits": 1,
+        "example": "https://ad.doubleclick.net/activity;src=4505273;rcb=2;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115616986~115938466~115938469~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979787_3_JjtCPZ6orjnLkKQRhg8pQ_ydHafw66PQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-vz",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.googleadservices.com",
+        "path": "/pagead/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "category",
+          "cv",
+          "data",
+          "did",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "ga_uid",
+          "gap.last_label",
+          "gap.last_random",
+          "gcd",
+          "gcl_ctr",
+          "gcs",
+          "gdid",
+          "gtm",
+          "gtm_ee",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url",
+          "userId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1281,
+        "hits": 1,
+        "example": "https://www.googleadservices.com/pagead/conversion/10992323325/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "alb.reddit.com",
+        "path": "/rp",
+        "query": [
+          "event",
+          "id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://alb.reddit.com/rp",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "c.amazon-adsystem.com",
+        "path": "/aat/amzn.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://c.amazon-adsystem.com/aat/amzn.js",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "smetrics.cupra.com",
+        "path": "/b/ss/seatglobalprod/{n}/JS-2.27.0-LGU4/s74167419007249",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 43,
+        "hits": 1,
+        "example": "https://smetrics.cupra.com/b/ss/seatglobalprod/1/JS-2.27.0-LGU4/s74167419007249",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "tr.outbrain.com",
+        "path": "/unifiedPixel",
+        "query": [
+          "au",
+          "bust",
+          "dl",
+          "g",
+          "marketerId",
+          "name",
+          "obApiVersion",
+          "obtpVersion",
+          "pRef",
+          "pld",
+          "referrer",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 54,
+        "hits": 4,
+        "example": "https://tr.outbrain.com/unifiedPixel",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cm.teads.tv",
+        "path": "/v2/advertiser",
+        "query": [
+          "buyer_pixel_id",
+          "consent_checked",
+          "referer",
+          "tag_version",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 361,
+        "hits": 1,
+        "example": "https://cm.teads.tv/v2/advertiser",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "c.amazon-adsystem.com",
+        "path": "/aat/allowlist/allowlist.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 251,
+        "hits": 1,
+        "example": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "pixels.spotify.com",
+        "path": "/v1/config/{hash}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://pixels.spotify.com/v1/config/6649366f17c54751a44590fe44f5e435",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "pixels.spotify.com",
+        "path": "/v1/ingest",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://pixels.spotify.com/v1/ingest",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "events.newsroom.bi",
+        "path": "/ingest.php",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 108,
+        "hits": 4,
+        "example": "https://events.newsroom.bi/ingest.php",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "aax-eu.amazon-adsystem.com",
+        "path": "/s/iu3",
+        "query": [
+          "URL",
+          "carName",
+          "event",
+          "eventSource",
+          "pid",
+          "ts",
+          "uuid"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://aax-eu.amazon-adsystem.com/s/iu3",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "p.teads.tv",
+        "path": "/obtr/unifiedPixel",
+        "query": [
+          "au",
+          "bust",
+          "cht",
+          "dl",
+          "marketerId",
+          "name",
+          "obApiVersion",
+          "pld",
+          "referrer",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 63,
+        "hits": 3,
+        "example": "https://p.teads.tv/obtr/unifiedPixel",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "t.teads.tv",
+        "path": "/track",
+        "query": [
+          "action",
+          "buyer_pixel_id",
+          "cht",
+          "env",
+          "hasConsent",
+          "provider",
+          "referer",
+          "tag_version",
+          "user_session_id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 23,
+        "hits": 1,
+        "example": "https://t.teads.tv/track",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "events.newsroom.bi",
+        "path": "/data/rfv.php",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 27,
+        "hits": 1,
+        "example": "https://events.newsroom.bi/data/rfv.php",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "mpc2-prod-23-is5qnl632q-ue.a.run.app",
+        "path": "/events",
+        "query": [
+          "cee"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://mpc2-prod-23-is5qnl632q-ue.a.run.app/events",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "pips.taboola.com",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 200,
+        "bytes": 64,
+        "hits": 1,
+        "example": "https://pips.taboola.com/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cds.taboola.com",
+        "path": "/",
+        "query": [
+          "bnd",
+          "bndv",
+          "dc",
+          "mbl",
+          "ptf",
+          "uad",
+          "uid"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cds.taboola.com/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "c.az.contentsquare.net",
+        "path": "/pageview",
+        "query": [
+          "ct",
+          "cvarp",
+          "cvars",
+          "dh",
+          "dr",
+          "dw",
+          "ex",
+          "hd",
+          "la",
+          "pid",
+          "pn",
+          "pvt",
+          "sh",
+          "sn",
+          "sw",
+          "uc",
+          "url",
+          "uu",
+          "v",
+          "wh",
+          "ww"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://c.az.contentsquare.net/pageview",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "p1.outbrain.com",
+        "path": "/v2/p/js/{n}/PAGE_VIEW/",
+        "query": [
+          "au",
+          "bust",
+          "dl",
+          "g",
+          "pRef",
+          "referrer",
+          "url_referer",
+          "zcptVersion",
+          "zemApiVersion",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 26,
+        "hits": 1,
+        "example": "https://p1.outbrain.com/v2/p/js/59128/PAGE_VIEW/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "insight.adsrvr.org",
+        "path": "/track/realtimeconversion",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://insight.adsrvr.org/track/realtimeconversion",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "count": 15
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 5
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "count": 4
+      },
+      {
+        "host": "cdn.taboola.com",
+        "count": 3
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "count": 2
+      },
+      {
+        "host": "js.adsrvr.org",
+        "count": 2
+      },
+      {
+        "host": "p.teads.tv",
+        "count": 2
+      },
+      {
+        "host": "bat.bing.com",
+        "count": 2
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "t.contentsquare.net",
+        "count": 2
+      },
+      {
+        "host": "cdn.equalweb.com",
+        "count": 1
+      },
+      {
+        "host": "www.clarity.ms",
+        "count": 1
+      },
+      {
+        "host": "scripts.clarity.ms",
+        "count": 1
+      },
+      {
+        "host": "static.hotjar.com",
+        "count": 1
+      },
+      {
+        "host": "script.hotjar.com",
+        "count": 1
+      },
+      {
+        "host": "js-tag.zemanta.com",
+        "count": 1
+      },
+      {
+        "host": "www.redditstatic.com",
+        "count": 1
+      },
+      {
+        "host": "c.amazon-adsystem.com",
+        "count": 1
+      },
+      {
+        "host": "amplify.outbrain.com",
+        "count": 1
+      },
+      {
+        "host": "pixel.byspotify.com",
+        "count": 1
+      },
+      {
+        "host": "snap.licdn.com",
+        "count": 1
+      },
+      {
+        "host": "sdk.mrf.io",
+        "count": 1
+      },
+      {
+        "host": "trc.taboola.com",
+        "count": 1
+      },
+      {
+        "host": "wave.outbrain.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "aem-sites"
+    ],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 10,
+      "thirdPartyEndpoints": 40,
+      "thirdPartyScriptHosts": 25,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/es-es-coches-raval-caracteristicas-raval-vz.png",
+  "renderedHtml": "pages/es-es-coches-raval-caracteristicas-raval-vz.html",
+  "type": "program",
+  "slots": {
+    "program-headline": "CUPRA RAVAL VZ",
+    "summary": "El más potente y completo, diseñado para destacar.",
+    "feature-grid": "feature-icons (ASPECTOS DESTACADOS)",
+    "specs": [
+      "engine-data",
+      "engine-dimensions"
+    ],
+    "cta-band": "shortcuts-links (¿Y AHORA QUÉ?)",
+    "modules": [
+      "prefooter",
+      "disclaimer",
+      "engine-dimensions",
+      "shortcuts-links",
+      "header-specs",
+      "feature-icons",
+      "engine-data"
+    ]
+  }
+}

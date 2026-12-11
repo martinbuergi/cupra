@@ -1,0 +1,218 @@
+/* short — shortcut links (shortcuts-links) */
+
+/* Raval diagonal body background (ds-bg--raval), opted in by the page's Theme metadata */
+body.bg-raval {
+  background-image: url('bg-raval/raval-xs.svg');
+}
+
+body.bg-raval main {
+  padding-bottom: 80px;
+}
+
+@media (width >= 480px) {
+  body.bg-raval {
+    background-image: url('bg-raval/raval-s.svg');
+  }
+}
+
+@media (width >= 768px) {
+  body.bg-raval {
+    background-image: url('bg-raval/raval-m.svg');
+  }
+}
+
+@media (width >= 1024px) {
+  body.bg-raval {
+    background-image: url('bg-raval/raval-l.svg');
+  }
+}
+
+@media (width >= 1440px) {
+  body.bg-raval {
+    background-image: url('bg-raval/raval-xl.svg');
+  }
+}
+
+@media (width >= 1920px) {
+  body.bg-raval {
+    background-image: url('bg-raval/raval-xxl.svg');
+  }
+}
+
+/* section style `rgrid-end`: the spacer that closes the source's responsive grid */
+main .section.short-container.rgrid-end {
+  padding-bottom: 140px;
+}
+
+@media (width < 1024px) {
+  main .section.short-container.rgrid-end {
+    padding-bottom: 69px;
+  }
+}
+
+.short {
+  --hm: 32px;
+  --hm-lh: 40px;
+  --hs: 24px;
+  --hs-lh: 32px;
+  --sp-xxxl: 40px;
+  --sp-xl: 32px;
+  --sp-l: 24px;
+  --sp-m: 20px;
+  --gutter: 16px;
+  --short-divider: linear-gradient(90deg, rgb(250 250 250 / 30%) 40%, rgb(250 250 250 / 0%) 100%);
+
+  padding: var(--sp-xxxl) 0;
+}
+
+.short [data-reveal] {
+  will-change: opacity, transform;
+}
+
+.short .short-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.short .short-title {
+  width: 100%;
+  padding-bottom: var(--sp-xl);
+  font-size: var(--hm);
+  line-height: var(--hm-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+  text-shadow: 0 0 3px #000;
+}
+
+.short .short-list {
+  width: 100%;
+}
+
+.short .short-list ul {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.short .short-list li {
+  padding-bottom: var(--sp-m);
+  margin-bottom: var(--sp-m);
+  border-bottom: 1px solid transparent;
+  border-image: var(--short-divider) 1;
+  transition: border-bottom 0.3s ease;
+}
+
+.short .short-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--hs);
+  line-height: var(--hs-lh);
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  color: var(--c-text-subtle);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.short .short-icon {
+  display: flex;
+  color: var(--c-text-subtle);
+  transition: color 0.3s;
+}
+
+.short .short-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+@media (width >= 480px) {
+  .short {
+    --sp-xxxl: 56px;
+  }
+}
+
+@media (width >= 768px) {
+  .short {
+    --sp-xxxl: 72px;
+    --sp-xl: 40px;
+    --sp-l: 32px;
+    --gutter: 24px;
+  }
+}
+
+@media (width >= 1024px) {
+  .short .short-inner {
+    flex-direction: row;
+    gap: var(--gutter);
+  }
+
+  .short .short-title {
+    width: 30%;
+    padding-bottom: 0;
+  }
+
+  .short .short-list {
+    width: 70%;
+  }
+
+  .short .short-list li {
+    padding-bottom: var(--sp-l);
+    margin-bottom: var(--sp-l);
+  }
+
+  .short .short-list a {
+    font-size: var(--hm);
+    line-height: var(--hm-lh);
+  }
+
+  .short .short-icon {
+    padding-right: var(--margin);
+  }
+
+  .short .short-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (width >= 1440px) {
+  .short {
+    --hm: 40px;
+    --hm-lh: 48px;
+    --hs: 32px;
+    --hs-lh: 40px;
+    --sp-xxxl: 88px;
+    --sp-xl: 56px;
+    --sp-l: 40px;
+    --sp-m: 24px;
+    --gutter: 32px;
+  }
+}
+
+/* variant `specs` — the model-specs page instance */
+.short.specs .short-list a {
+  text-shadow: 0 0 3px #000;
+}
+
+@media (width < 1024px) {
+  .short.specs .short-list a {
+    font-weight: 300;
+    color: var(--c-text);
+  }
+
+  .short.specs .short-icon {
+    color: var(--c-text);
+  }
+}
+
+.short .short-list li:hover a,
+.short .short-list li:hover .short-icon {
+  color: var(--c-text);
+}

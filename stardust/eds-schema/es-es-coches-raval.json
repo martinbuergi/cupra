@@ -1,0 +1,1387 @@
+{
+ "source": "http://localhost:3000/stardust/prototypes/es-es-coches-raval-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "cwhero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Your browser does not support HTML5 Video."
+    },
+    {
+     "role": "eyebrow",
+     "order": 1,
+     "text": "NUEVO CUPRA"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "RAVAL"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Hay un nuevo rebelde en la ciudad: un coche eléctrico 100 % urbano con un diseño dinámico."
+    },
+    {
+     "role": "eyebrow",
+     "order": 4,
+     "text": "Desde"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "200"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "€/mes"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Entrada: 11.350,89 € | 48 meses | Cuota final en mes 48: 17.167,28 €*"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/trim?wf=cupra-es-es&id=FczBDcMwCADAZfJFwgZsMw4GLPWXzpAFoo7QTJVtmv5Pd3xfcW_JuJyqgdFkEJUCWopAVRu1cnZreOV7_9ybDLdJs0LrYiDJDpodoYf5UsVgfsLg5s-FUBIHCDX8qwDCmIVZZBFf4fv5Aw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "VER OFERTA",
+     "href": "https://www.cupra.com/es-es/ofertas/cupra-raval-endurance-155kw-210cv-51-5kwh"
+    },
+    {
+     "role": "eyebrow",
+     "order": 11,
+     "text": "Desliza"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "DIV.cwhero__cta",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "scrolly",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "EMOCIONANTE, REBELDE, ICÓNICO"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Creado con un ADN urbano y un diseño eléctrico revolucionario."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "DISEÑO INTERIOR ENVOLVENTE DEL CUPRA RAVAL"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Disfruta de una experiencia de conducción envolvente, emocionante y reconfortante, con un diseño interior personalizado."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "DISEÑO DE ILUMINACIÓN EXTERIOR"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Las luces traseras 3D y las manillas iluminadas realzan cada movimiento e interacción."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Las luces traseras 3D y las manillas iluminadas realzan cada movimiento e interacción."
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "INNOVACIÓN AL ALCANCE DE TU MANO"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Las manillas enrasadas de las puertas se iluminan y se despliegan cuando te acercas o las tocas. Adelante, haz una entrada triunfal."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Las manillas enrasadas de las puertas se iluminan y se despliegan cuando te acercas o las tocas. Adelante, haz una entrada triunfal."
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "LLANTAS DE ALEACIÓN VANDAL DE 48 CM (19\")"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Diseñado para ofrecer un alto rendimiento y un estilo atrevido e inconfundible."
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Diseñado para ofrecer un alto rendimiento y un estilo atrevido e inconfundible."
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "ILUMINACIÓN AMBIENTAL Y SONIDO SENNHEISER™"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "La luz y el sonido inmersivos ofrecen una experiencia sensorial potente."
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "La luz y el sonido inmersivos ofrecen una experiencia sensorial potente."
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "INTERIOR CON VISTA"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Todos los detalles, desde los materiales sostenibles hasta los asientos Bucket y el techo solar panorámico, están diseñados para que el conductor sea el protagonista de cada viaje."
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Todos los detalles, desde los materiales sostenibles hasta los asientos Bucket y el techo solar panorámico, están diseñados para que el conductor sea el protagonista de cada viaje."
+    },
+    {
+     "role": "heading",
+     "order": 19,
+     "text": "PROYECCIONES DE LAS PUERTAS"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Crea una bienvenida única con formas, colores y patrones personalizables."
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Crea una bienvenida única con formas, colores y patrones personalizables."
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "06"
+    },
+    {
+     "role": "eyebrow",
+     "order": 23,
+     "text": "PROYECCIONES"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "SALTAR"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 16,
+   "repeats": [
+    {
+     "unitSelector": "DIV.scrolly-sec",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.scrolly-hl",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "cclite",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "PERSONALIZA TU CUPRA RAVAL"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "PARA TI, POR TI"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Encuentra tu estilo: personaliza los colores y las llantas."
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "COLORES²"
+    },
+    {
+     "role": "eyebrow",
+     "order": 4,
+     "text": "Plasma"
+    },
+    {
+     "role": "eyebrow",
+     "order": 5,
+     "text": "Especial"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "LLANTAS²"
+    },
+    {
+     "role": "eyebrow",
+     "order": 7,
+     "text": "VANDAL de 48 cm (19\")"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/trim?wf=cupra-es-es&id=FczBDcMwCADAZfJFwgZsMw4GLPWXzpAFoo7QTJVtmv5Pd3xfcW_JuJyqgdFkEJUCWopAVRu1cnZreOV7_9ybDLdJs0LrYiDJDpodoYf5UsVgfsLg5s-FUBIHCDX8qwDCmIVZZBFf4fv5Aw&carline=CARLINE-GROUP-KS1"
+    }
+   ],
+   "imgCount": 14,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.pick",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 7,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "trims",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "VERSIONES"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Tenemos una versión del CUPRA Raval perfecta para ti."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "CUPRA RAVAL PLUS",
+     "href": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "La libertad urbana"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Eléctrico"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Hasta 328 km de autonomía – 99 kW (135 CV)"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Llantas de aleación DEFIER de 46 cm (18'')"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Asientos Pulse Sport"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Faros LED"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "VER MÁS",
+     "href": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDcMwCADAZfJFwgZsMw4GLPWXzpAFoo7QTJVtmv5Pd3xfcW_JuJyqgdFkEJUCWopAVRu1cnZreOV7_9ybDLdJs0LrYiDJDpodoYf5UsVgfsLg5s-FUBIHCDX8qwDCmIVZZBFf4fv5Aw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "CUPRA RAVAL ENDURANCE",
+     "href": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-endurance"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Lejos es solo el principio"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Eléctrico"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Hasta 446 km de autonomía – 155 kW (210 CV)"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Llantas de aleación DEFIER de 46 cm (18'')"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Asientos Pulse Sport"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Faros LED"
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "VER MÁS",
+     "href": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-endurance"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=DcyxDQMxCEDRZa5Fwj4wMA4YLKW7zJAFImWDZKrbJu5-8fRf30feB03S0MbQhRC4uUCs7FCOI1jVquavntdnU6voOAXcFwGL7hpooK6Rw6Q88T4sqJUuA47JwMsSYm5Ko1BGr7O03YdnqkucUJRrv7AgmAqoNR-nU3fuv5zX-w8&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "CUPRA RAVAL VZ",
+     "href": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-vz"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Diseñado para emocionar"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Eléctrico"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Hasta 440 km⁷ de autonomía - 166 kW (226 CV)"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Llantas de aleación REBEL de 48 cm (19”) en Cobre"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Asientos Bucket con tapicería Dinamica"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "LED Matrix⁶"
+    },
+    {
+     "role": "cta",
+     "order": 27,
+     "text": "VER MÁS",
+     "href": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-vz"
+    },
+    {
+     "role": "cta",
+     "order": 28,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=HczLCQMxDADRZnwVrCXLtsrRz5DbpoY0EEgH2arcTZZch8e8vo_Y5UDWJuHAeCzgTgvmlARvPKU3sjXtyuf52YWTqqgTTDMBHhwguhCOihhrDFOhXVT6GE4GzH_lCkKIIAcGDb9jw11yhrhkg9k5gSshqN3DSqqLpGskXuHn-wc&carline=CARLINE-GROUP-KS1"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 11,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.trim",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 3,
+      "imgs": 1,
+      "textRuns": 9
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "abt",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "CUSTOM CUPRA BY ABT"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "ESTILO VANGUARDISTA DE ALTA GAMA"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Desarrollado en colaboración con ABT, nuestro completo pack de diseño realza la identidad distintiva del coche con un toque atrevido, lo que le confiere una presencia absolutamente imponente."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "DETALLES QUE MARCAN LA DIFERENCIA"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "El logotipo ABT y los detalles de diseño aerodinámico, como el agresivo alerón de techo y el faldón lateral, realzan el diseño y la personalidad del coche."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "LLANTAS DE ALEACIÓN DE 48 CM (19'')"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Este exclusivo diseño multirradio en Negro Sport mate añade una estética realmente atrevida a un coche ya de por sí llamativo. Revolución pura, lista para todo."
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "ESTILO VANGUARDISTA DE ALTA GAMA"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Desarrollado en colaboración con ABT, nuestro completo pack de diseño realza la identidad distintiva del coche con un toque atrevido, lo que le confiere una presencia absolutamente imponente."
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "DETALLES QUE MARCAN LA DIFERENCIA"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "El logotipo ABT y los detalles de diseño aerodinámico, como el agresivo alerón de techo y el faldón lateral, realzan el diseño y la personalidad del coche."
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "LLANTAS DE ALEACIÓN DE 48 CM (19'')"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Este exclusivo diseño multirradio en Negro Sport mate añade una estética realmente atrevida a un coche ya de por sí llamativo. Revolución pura, lista para todo."
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 19,
+     "text": "ESTILO VANGUARDISTA DE ALTA GAMA"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Desarrollado en colaboración con ABT, nuestro completo pack de diseño realza la identidad distintiva del coche con un toque atrevido, lo que le confiere una presencia absolutamente imponente."
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 22,
+     "text": "DETALLES QUE MARCAN LA DIFERENCIA"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "El logotipo ABT y los detalles de diseño aerodinámico, como el agresivo alerón de techo y el faldón lateral, realzan el diseño y la personalidad del coche."
+    },
+    {
+     "role": "cta",
+     "order": 24,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 25,
+     "text": "LLANTAS DE ALEACIÓN DE 48 CM (19'')"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Este exclusivo diseño multirradio en Negro Sport mate añade una estética realmente atrevida a un coche ya de por sí llamativo. Revolución pura, lista para todo."
+    },
+    {
+     "role": "cta",
+     "order": 27,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 28,
+     "text": "ESTILO VANGUARDISTA DE ALTA GAMA"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Desarrollado en colaboración con ABT, nuestro completo pack de diseño realza la identidad distintiva del coche con un toque atrevido, lo que le confiere una presencia absolutamente imponente."
+    },
+    {
+     "role": "cta",
+     "order": 30,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 31,
+     "text": "DETALLES QUE MARCAN LA DIFERENCIA"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "El logotipo ABT y los detalles de diseño aerodinámico, como el agresivo alerón de techo y el faldón lateral, realzan el diseño y la personalidad del coche."
+    },
+    {
+     "role": "cta",
+     "order": 33,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 34,
+     "text": "LLANTAS DE ALEACIÓN DE 48 CM (19'')"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Este exclusivo diseño multirradio en Negro Sport mate añade una estética realmente atrevida a un coche ya de por sí llamativo. Revolución pura, lista para todo."
+    },
+    {
+     "role": "cta",
+     "order": 36,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/configuration?wf=cupra-es-es&id=FczBDQIxDATAZu67kmPHdlJOHCcSv6MGGkCiA6jqugH-o3m8b3kdWyVIuiD2WlDzxKiUaMPcTVhd_LPu5-s6rA-uNDoy3aGtbAzrDCaL2BzmPK9jVWYpaVBvAqXVfmFOzDmm7SzC868iqlMskGWH1mxopIkySnbrmj_7yXk-vw&carline=CARLINE-GROUP-KS1"
+    }
+   ],
+   "imgCount": 12,
+   "editableTexts": 25,
+   "repeats": [
+    {
+     "unitSelector": "DIV.abt-card",
+     "count": 12,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "hscroll",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "EQUIPAMIENTO Y EXTRAS"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Elige tus extras y dale a tu Raval el toque especial que se merece."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "LLAVE DIGITAL"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Descubre el sistema de llave digital, el siguiente paso en la evolución de Kessy Advanced. Te permite bloquear, desbloquear y arrancar tu coche de forma segura con tu smartphone."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "VER MÁS"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "CONDUCE INTELIGENTE"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "El Drive Pack incluye funciones avanzadas de seguridad y asistencia, como el Remote Park Assist, la cámara de visión superior y mucho más: elige la tecnología inteligente para disfrutar de una conducción segura."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "VER MÁS"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "SIENTE EL IMPULSO"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Experimenta la potencia desde el primer segundo con el Launch Control. Libera todo su potencial y disfruta de una respuesta inmediata cuando quieras llevar el rendimiento al siguiente nivel."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "VER MÁS"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "CONEXIÓN PERFECTA CON LA CARRETERA"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Da rienda suelta a tu lado más rebelde con las mejores prestaciones, como DCC, amortiguadores deportivos y e-VAQ, para ofrecerte más dinamismo, precisión y seguridad al volante."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "VER MÁS"
+    },
+    {
+     "role": "heading",
+     "order": 14,
+     "text": "ACCESORIOS DE TRANSPORTE"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Llévate todo lo que necesites: bicis, maletas... Descubre la gama de accesorios de transporte y encuentra el complemento perfecto para cada aventura, con una capacidad de remolque de hasta 1.200 kg."
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "ACCESORIOS DE PROTECCIÓN"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Concédele a tu CUPRA Raval el cuidado que se merece. Mantén tu vehículo limpio y protégelo de las inclemencias atmosféricas, los arañazos o el ajetreo del día a día cuando no estés al volante."
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 14,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.hcard",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "dims",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "DIMENSIONES"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Estilo y funcionalidad definidos por estas dimensiones:"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "AJUSTE PERFECTO"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Proporciones ideales que ofrecen un espacio y una funcionalidad sorprendentes."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Longitud"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "4.046"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "mm"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Anchura"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "1.784"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "mm"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Altura"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "1.514"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "mm"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Capacidad del maletero"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "441"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "L"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Asientos"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "5"
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/trim?id=FczBDcMwCADAZfJFwgZsMw4GLPWXzpAFoo7QTJVtmv5Pd3xfcW_JuJyqgdFkEJUCWopAVRu1cnZreOV7_9ybDLdJs0LrYiDJDpodoYf5UsVgfsLg5s-FUBIHCDX8qwDCmIVZZBFf4fv5Aw&carline=CARLINE-GROUP-KS1"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DL.dims__item",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "esum",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "URBANO, REBELDE, 100 % ELÉCTRICO"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "New CUPRA Raval: Potente. 100 % eléctrico."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "POTENTE, EFICIENTE"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Hasta 446 km⁵ de autonomía eléctrica³, carga sin problemas en casa o en más de 1.000.000 estaciones de carga públicas con My CUPRA App, y disfruta de una aceleración instantánea que convierte cada viaje en pura potencia."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Motor"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Potencia de hasta"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "226"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "CV"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Autonomía eléctrica de hasta³"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "446"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "km⁵"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "0-100 km/h en"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "6.8"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "s"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Tiempo de carga desde⁴"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "24"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "min"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Potencia de carga"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "105"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "kW"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "TEST DRIVE",
+     "href": "https://www.cupra.com/es-es/coches/raval/test-drive"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "DIV.stat",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "specs",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "TECNOLOGÍA Y TRANQUILIDAD"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Tecnología inteligente sincronizada que mejora la conducción"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "MÁS SEGURIDAD"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Emergency Assist está ahí para ayudarte con avisos y alertas visuales, acústicas y por vibración, para garantizar tu seguridad y la de los demás si tienes algún problema en la carretera."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "LUCES CON PROPÓSITO"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Las luces Matrix LED iluminan tu camino con una tecnología avanzada y dinámica que hace que cada viaje sea más seguro."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "VER MÁS"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "CALIFICACIÓN DE 5 ESTRELLAS EURO NCAP"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Cuando está equipado con el Safety Pack, el CUPRA Raval alcanza la clasificación de seguridad máxima de 5 estrellas Euro NCAP según los criterios de 2026, lo que te da tranquilidad antes, durante y después de una colisión."
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "CONDUCCIÓN DE ÚLTIMA GENERACIÓN"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Integración tecnológica perfecta para una conducción más inteligente y semiautónoma: asistente de viaje 3.0 (Travel Assist 3.0), asistente de crucero adaptativo y predictivo (ACC) y alerta de tráfico delantero."
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "VER MÁS"
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "MÁS SEGURIDAD"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Emergency Assist está ahí para ayudarte con avisos y alertas visuales, acústicas y por vibración, para garantizar tu seguridad y la de los demás si tienes algún problema en la carretera."
+    },
+    {
+     "role": "heading",
+     "order": 14,
+     "text": "LUCES CON PROPÓSITO"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Las luces Matrix LED iluminan tu camino con una tecnología avanzada y dinámica que hace que cada viaje sea más seguro."
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "VER MÁS"
+    },
+    {
+     "role": "heading",
+     "order": 17,
+     "text": "CALIFICACIÓN DE 5 ESTRELLAS EURO NCAP"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Cuando está equipado con el Safety Pack, el CUPRA Raval alcanza la clasificación de seguridad máxima de 5 estrellas Euro NCAP según los criterios de 2026, lo que te da tranquilidad antes, durante y después de una colisión."
+    },
+    {
+     "role": "heading",
+     "order": 19,
+     "text": "CONDUCCIÓN DE ÚLTIMA GENERACIÓN"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Integración tecnológica perfecta para una conducción más inteligente y semiautónoma: asistente de viaje 3.0 (Travel Assist 3.0), asistente de crucero adaptativo y predictivo (ACC) y alerta de tráfico delantero."
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "VER MÁS"
+    }
+   ],
+   "imgCount": 8,
+   "editableTexts": 18,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.spec",
+     "count": 8,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "mca",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "My Cupra App"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Descarga la My CUPRA App y descubre un sinfín de opciones para estar siempre conectado con tu coche, tanto de forma remota como a bordo."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Descargar aplicación"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Gestiona el control de la climatización"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Controla la carga del vehículo"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Revisa toda la información"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.mca-card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "cmedia",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "SOLUCIONES CUPRA E-CARE"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Soluciones e-CARE flexibles para mantener el rendimiento y el valor de tu CUPRA eléctrico, para que disfrutes de la máxima tranquilidad mientras lo tengas."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Mantenimiento, garantía, seguro y asistencia en carretera: una única cobertura completa."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Más información",
+     "href": "https://www.cupra.com/es-es/cupra-care"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "short",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "¿Y AHORA QUÉ?"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "CONCESIONARIOS",
+     "href": "https://www.cupra.com/es-es/red"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "VER OFERTAS",
+     "href": "https://www.cupra.com/es-es/ofertas?model=raval"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "CONFIGÚRALO",
+     "href": "https://www.cupra.com/es-es/carshop/w/trim?id=FczBDcMwCADAZfJFwgZsMw4GLPWXzpAFoo7QTJVtmv5Pd3xfcW_JuJyqgdFkEJUCWopAVRu1cnZreOV7_9ybDLdJs0LrYiDJDpodoYf5UsVgfsLg5s-FUBIHCDX8qwDCmIVZZBFf4fv5Aw&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "ASISTENCIA",
+     "href": "https://www.cupra.com/es-es/contacto"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.short__item",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "rdisc",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Oferta para un CUPRA Raval Endurance 155kW (210CV) 51,5kWh con un Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 13,6 a 16,2 kWh/100km Emisiones ponderadas de CO2 de 0 g/km (Valores WLTP). Imagen acabado Cupra Raval con opcionales."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "PVP recomendado financiando en Península y Baleares de 32.029,23€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos)."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Ejemplo: 48 cuotas de 200,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 17.167,28€ (calculada con 10.000 km anuales). . Entrada: 11.350,89€. Importe total financiado: 20.678,35€. Comisión de apertura CONTADO: 2,99% (618,28€). TIN: 7,99%. Importe de los intereses: 6.088,93€. Coste total del crédito: 6.707,21€. Importe total adeudado: 27.385,56€. Precio total a plazos: 38.736,45€. Precio al contado: 32.800,48€. Precio financiando 32.029,23€."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "TAE: 9,33%"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Los datos técnicos que se muestran son meramente orientativos y pueden variar. La potencia disponible (kW) y la aceleración del vehículo dependen en todo momento del nivel de carga de la batería y de su temperatura. Las imágenes se utilizan únicamente con fines ilustrativos e informativos y pueden no coincidir con el modelo de serie."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "² La disponibilidad de algunas combinaciones de colores, llantas y tapicerías puede variar según el mercado."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "³ La autonomía exacta de tu vehículo variará en función de una serie de factores, entre los que se incluyen la ruta, las condiciones meteorológicas, la carga del vehículo (ocupantes + equipaje), la antigüedad y el estado de la batería, el equipamiento opcional (llantas, neumáticos, etc.), el uso de sistemas periféricos que consumen energía, como la calefacción, el aire acondicionado y los asientos calefactados, así como tu estilo de conducción. La autonomía indicada se ha calculado de conformidad con las normas WLTP, que establecen las condiciones de ensayo aplicables a todos los fabricantes de automóviles para garantizar la capacidad de comparación de estos ensayos para todos los vehículos."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "⁴ Valor estimado considerando una carga de entre el 10 y el 80 % utilizando una corriente continua de 105 kW para la batería de 52 kWh. El tiempo de carga de tu vehículo puede variar en función de varios factores, entre los que se incluyen las condiciones meteorológicas, la antigüedad y el estado de la batería. En consecuencia, el tiempo de carga indicado no debe interpretarse como una medida exacta, sino como una estimación general. Esta información tiene un carácter meramente orientativo y no constituye una garantía del rendimiento de la carga."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "⁵ Autonomía disponible solo con neumáticos con etiqueta A."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "⁶ Disponible solo como paquete opcional."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.rdisc__item",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 5
+     },
+     "uniform": false
+    }
+   ]
+  }
+ ]
+}

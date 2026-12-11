@@ -1,0 +1,14 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.cupra.com/es-es/ (live side from cache stardust/replica/gates/es-es-1440/chrome-live.json, probed 2026-12-11T09:21:08.447Z — delete the file to re-probe)
+  build: http://localhost:8791/es-es-proposed.html
+
+■ header: ✓ parity — 3 paired of 3/3 texts, 1/1 icons
+  region live:  header.cmp-global-top — outermost <header>, box 0,0 1440×96; selector body > div:nth-of-type(3) > div > div:nth-of-type(6) > div > header
+  region build: header.site-header — outermost <header>, box 0,0 1440×96; selector body > div:nth-of-type(1) > header
+
+■ footer: ✓ parity — 66 paired of 66/66 texts, 1/1 icons
+  region live:  footer.cmp-global-footer.section — outermost <footer>, box 0,8174 1440×1020; selector body > div:nth-of-type(6) > div > footer
+  region build: footer.site-footer — outermost <footer>, box 0,8134 1440×1020; selector body > footer
+  advisory     REGION OFFSET: page Δy -40px (8174→8134) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

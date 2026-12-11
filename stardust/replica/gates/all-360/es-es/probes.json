@@ -1,0 +1,162 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-11T17:01:18.659Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 3,
+   "hiddenHeadings": 0,
+   "extraHeadings": 3,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 3,
+   "missingButtons": 3,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 16,
+   "structural": 3,
+   "missing": 3,
+   "hidden": 0
+  },
+  "variable": [
+   ".cmp-campaigns-notifications=.cmp-campaigns-notifications",
+   ".cmp-image-title-cards__slider-container=.universe-rail"
+  ],
+  "reason": "session-variable on the source: the timed campaign notification pop-up (hidden in the C0 chrome gate) and the universe rail continuous marquee (swiper autoplay delay 0, speed 5000 — its phase differs per capture)",
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 1,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 11,
+   "offPage": 46,
+   "textNodes": 206,
+   "controls": 97,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.offer-card-text",
+    "path": "div.offer-card > div.offer-card-content > div.offer-card-text > p",
+    "text": "disfruta del rendimiento cupra con las ofertas de híbridos e",
+    "cutMin": 182,
+    "cutMax": 209
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.universe-rail",
+    "path": "div.universe-rail > div.universe-track.is-moving > div.ucard.swiper-slide-prev > a.ucard-link",
+    "text": "cupra music",
+    "cutMin": 127,
+    "cutMax": 169
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hero-cars",
+    "path": "div.hero-cars-track > div.hero-car > div.hero-car-text > p",
+    "text": "born",
+    "cutMin": 33,
+    "cutMax": 33
+   },
+   {
+    "kind": "TEXT CLAMPED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offers-title",
+    "path": "div.offers.block > div.offers-top > div.offers-title > h2#las-últimas-ofertas-de-coches-cupra",
+    "text": "las últimas ofertas de coches cupra",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offer-card-title",
+    "path": "div.offer-card > div.offer-card-content > div.offer-card-title > h3#ofertas-de-coches-eléctricos",
+    "text": "ofertas de coches eléctricos",
+    "cutMin": 179,
+    "cutMax": 179
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offers-pin",
+    "path": "div.offer-card-content > div.offer-card-btn > p.button-wrapper > a.button.primary",
+    "text": "descubre la selección",
+    "cutMin": 199,
+    "cutMax": 199
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offers-pin",
+    "path": "div.offer-card-content > div.offer-card-btn > p.button-wrapper > a.button.primary",
+    "text": "descubre la selección",
+    "cutMin": 187,
+    "cutMax": 187
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.chips",
+    "path": "div.chips > div.chips-row > ul > li",
+    "text": "carga doméstica",
+    "cutMin": 120,
+    "cutMax": 120
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.universe-rail",
+    "path": "div.ucard.swiper-slide-prev > a.ucard-link > div.ucard-title > h3#cupra-music",
+    "text": "cupra music",
+    "cutMin": 119,
+    "cutMax": 119
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.universe-rail",
+    "path": "div.ucard.swiper-slide-next > a.ucard-link > div.ucard-title > h3#cupra-shop",
+    "text": "cupra shop",
+    "cutMin": 87,
+    "cutMax": 87
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 1,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 9,
+   "offPage": 46,
+   "textNodes": 220,
+   "controls": 103,
+   "total": 0
+  },
+  "source": "content-presence"
+ }
+}

@@ -1,0 +1,29 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://main--8535ca2b--aemcoder.aem.live/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+  "width": 360,
+  "vh": 900,
+  "height": 5313,
+  "chunks": 6,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 1
+  },
+  "heightChange": {
+    "initial": 5337,
+    "final": 5313
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 0,
+    "intervals": 0,
+    "chains": 0,
+    "delays": []
+  },
+  "at": "2026-12-11T17:02:30.864Z"
+}

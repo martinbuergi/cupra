@@ -1,0 +1,90 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "dims",
+  "title": "Dimensions",
+  "anatomy": [
+    {
+      "part": "top",
+      "selector": ".dims-top",
+      "description": "Title and subtitle."
+    },
+    {
+      "part": "image",
+      "selector": ".dims-image",
+      "description": "Dimension drawing."
+    },
+    {
+      "part": "box",
+      "selector": ".dims-box",
+      "description": "Glass box: head, figures, CTA."
+    },
+    {
+      "part": "figure",
+      "selector": ".dims-item",
+      "description": "Label over number + unit.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "top"
+    },
+    {
+      "name": "subtitle",
+      "type": "richtext",
+      "part": "top"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "image"
+    },
+    {
+      "name": "box-title",
+      "type": "richtext",
+      "part": "box"
+    },
+    {
+      "name": "box-text",
+      "type": "richtext",
+      "part": "box"
+    },
+    {
+      "name": "figures",
+      "type": "list",
+      "required": true,
+      "part": "figure",
+      "description": "Two-cell rows: label | strong number + unit.",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "value",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "box"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "specs",
+      "class": "specs"
+    }
+  ]
+}

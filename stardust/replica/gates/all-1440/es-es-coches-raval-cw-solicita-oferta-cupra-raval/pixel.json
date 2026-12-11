@@ -1,0 +1,206 @@
+{
+  "a": "stardust/replica/gates/all-1440/es-es-coches-raval-cw-solicita-oferta-cupra-raval/origin.png",
+  "b": "stardust/replica/gates/all-1440/es-es-coches-raval-cw-solicita-oferta-cupra-raval/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2939,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 1246,
+  "pct": 0.03,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/es-es-coches-raval-cw-solicita-oferta-cupra-raval/diff.png",
+  "masks": [
+    {
+      "yA": 632,
+      "h": 76,
+      "yB": 632
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": 0.01,
+  "textBoxes": 106,
+  "textPixels": 373653,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 2939,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.03,
+    "differingPixels": 1246,
+    "compared": {
+      "width": 1440,
+      "height": 2939,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 2939,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.03,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.03%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--8535ca2b--aemcoder.aem.live/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+    "key": {
+      "v": 3,
+      "build": "https://main--8535ca2b--aemcoder.aem.live/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "source": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "7de365d72762493b",
+      "reference": "baebdba57bdf4de4",
+      "archetype": "7b224083262ecd48",
+      "captures": "dd5f094ac2bf1321",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "fc6ed2f42acf2012",
+      "shared code": "198be6973f01d740",
+      "block dform": "4ab0110028940d6f",
+      "block fhero": "0eddbd0c71fbdd9d"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 84,
+          "controls": 72,
+          "total": 0
+        },
+        "groups": [],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 87,
+          "controls": 75,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-11T17:00:09.859Z"
+  }
+}

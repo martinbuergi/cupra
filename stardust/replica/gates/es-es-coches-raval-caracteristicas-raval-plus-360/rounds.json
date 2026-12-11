@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-11T12:45:03.985Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-11T12:47:03.066Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-11T12:47:48.362Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "360 aligned 1.11% (iter2; final build = iter2 state), 0 red/0 yellow, Clipped 0, source-spec 0 section deltas in main; offsets fail only on: (1) footer -35px = live capture state (frozen origin footer accordion groups 7px taller each, reference noise-floor mask 13 self-varying footer regions; chrome-parity live probes read 3599/3574 vs canon 3544 across captures; same residual as es-es-coches-raval 360), footer crop 3.17%; (2) +/-3px scrub-progress step in the disclaimer reveal (toggle variant iter3 gave -/+4, reverted).",
+          "at": "2026-12-11T12:50:10.801Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-11T15-20-12-133Z",
+          "at": "2026-12-11T15:20:58.101Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-11T15-22-39-495Z",
+          "at": "2026-12-11T15:23:27.179Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T15-25-27-089Z",
+          "at": "2026-12-11T15:26:28.008Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T16-04-16-932Z",
+          "at": "2026-12-11T16:06:27.800Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T17-00-13-693Z",
+          "at": "2026-12-11T17:02:42.859Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

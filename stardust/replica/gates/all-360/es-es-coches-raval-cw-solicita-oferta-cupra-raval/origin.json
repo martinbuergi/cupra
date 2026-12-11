@@ -1,0 +1,11 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+  "log": [
+    "timers held: 14 of ≥ 2000 ms (10 interval(s), 4 timeout chain link(s); delays 2000, 5000, 5500, 10000, 30000, 86400000 ms) — a timeout chain is held after its first tick: that region shows the state after one advance",
+    "stitched stardust/replica/gates/all-360/es-es-coches-raval-cw-solicita-oferta-cupra-raval/origin.png: 360x5313 from 6 chunks"
+  ],
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-11T17:02:28.939Z"
+}

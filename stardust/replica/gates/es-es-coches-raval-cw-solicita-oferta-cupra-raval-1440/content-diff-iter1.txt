@@ -1,0 +1,234 @@
+
+Content diff @ 1440px (profile "generic", roots: .container-body, header, footer)
+root ".container-body"
+  source: 514 text nodes — 4 headings, 141 eyebrows, 10 CTAs, 359 body; 4 img
+  build: 479 text nodes — 2 headings, 7 eyebrows, 4 CTAs, 466 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 38 / build 28
+  attributes (placeholder/aria-label/title): source 17 / build 10; icons: source 17 / build 1
+root "header"
+  source: 3 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 1 body; 1 img
+  build: 3 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 1 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 0 / build 0
+root "footer"
+  source: 66 text nodes — 2 headings, 0 eyebrows, 62 CTAs, 2 body; 1 img
+  build: 66 text nodes — 2 headings, 0 eyebrows, 62 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 13 / build 13
+  attributes (placeholder/aria-label/title): source 8 / build 8; icons: source 1 / build 1
+
+Findings: 214 (143 structural 🔴)
+Tiers: looks-same 🔴 143 · nothing-lost 🟡 4 · accepted 🟢 0 (owner 0, auto 0) · advisory 67
+  🔴 ROLE SWAP [.container-body]: "Elige un punto de venta" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "Tus datos" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING CTA [.container-body]: source cta "{{it.whatsapp}}" → https://wa.me/{{it.whatsapp}} has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.container-body]: source cta "{{it.url}}" → https://{{it.url}} has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 ROLE SWAP [.container-body]: "DALMAU MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "COPERSA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOTOR 7 ISLAS" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "NAVARRO SEGURA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MIFERAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MARTORELL MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOTOR ILLES" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOS JUANJO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "REGIO MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "ORVECAME" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOCION TERRY" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "CASTELLANA MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "LEVANTE MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "VAROCAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOTOR DYE" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SURMOCION" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SEALCO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "HERCOS EXPERIENCE" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SERRAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "OSONA AUTOMOCIO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MARESME LESSEPS" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOTOR PALMA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "BLAU MOTORS" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "PROAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "BAYCAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "M-AUTOMOCION" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SEARE" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOTOR J. R. VALLE" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "TALLERES RUBENS" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "JOSE JORRO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOM. SALA RODRIGUEZ" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "M-AUTOMOCION" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GINES HUERTAS CERVANTES" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "CAYSA MOVIL" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "TURIAL" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MIFERAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "BAIX MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "COPERVI" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "INDALO MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "COMATUR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "BAIX MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "HUGO MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOCION TERRY" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "LEVANTE MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOTOR 7 ISLAS" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOCION TERRY" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "BLAU MOTORS" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOTOR 7 ISLAS" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GIL AUTOMOCION" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "ONDINAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "BAIX MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SALA MARINA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GINES HUERTAS CERVANTES" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "PRIM TORRECILLAS" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTO ESTELLER" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "BAIX MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GINES HUERTAS CERVANTES" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOVILES RUEDA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GRAN CENTRO GETAFE" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "VAROCAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "COPAUTO MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GEDAUTO CAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOS BELLAMAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "BAYCAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GEDAUTO CAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GIL AUTOMOCION" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GALDAKAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GINES HUERTAS CERVANTES" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "LUGARITZ" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOTOR J. R. VALLE" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "PROAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOVENTO SARSA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SEAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "COMPOSTELA MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "LETAMENDI MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "BAIX MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MIFERAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "ONDINAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "COPERVI" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "CATALUNYA MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "NOBLEJAS MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "CASA SEAT" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "CUPRA CITY GARAGE MADRID" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GIL AUTOMOCION" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOTOR J. R. VALLE" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOVILES SERRABLO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "ARLANZON MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "TALLERES MANCHEGOS" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOVENTO SARSA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SAVOY" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "TROPIAUTO MOTRIL" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "VIAN AUTOMOBILE" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "COPERVI" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "HERCOS EXPERIENCE" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "FECOSAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "VAROCAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "CATALUNYA MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "VALLADOLID MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "LUGARITZ" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOCION TERRY" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AVISA MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "HUELVA MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "UNTORIA CAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOVILES GALINDO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GALDAKAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTO MORIZ" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "ARAGON CAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "LENDIZ MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "ARLANZON MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SEAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MARINEDA MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "COPERSA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOVILES SERRABLO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTO TALLERES TORRES" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOVILES SANCHEZ" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "VIGILSA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "CORMOSA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOMOVILES RUEDA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GEDAUTO CAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "INDALO MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AUTOS BELLAMAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "ORVECAME" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "ONDINAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "COMATUR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "GIL AUTOMOCION" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "AMARCO CAR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "NOAUTO SEGOVIA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "MOVENTO SARSA" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SERRAUTO" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "ABADALONA LM" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 ROLE SWAP [.container-body]: "SEVILLA MOTOR" is a eyebrow in the source but a body in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING EYEBROW [.container-body]: source eyebrow "{{item.name}}" has no build match. A small label present in the source is absent in the build — often a component that classifies its nodes by position rather than content.
+  🔴 MISSING CTA [.container-body]: source cta "{{it.whatsapp}}" → https://wa.me/{{it.whatsapp}} has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.container-body]: source cta "{{it.url}}" → https://{{it.url}} has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING HEADING [.container-body]: source heading "¡Gracias, ph{{customer.firstName}}!" has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING CTA [.container-body]: source cta "Saltar" → https://www.cupra.com/es-es/ has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [.container-body]: source cta "Ir a la home" → https://www.cupra.com/es-es/ has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING HEADING [.container-body]: source heading "Vaya..." has no build heading of the same text. A source heading has no build equivalent — a dropped or renamed section.
+  🔴 MISSING PLACEHOLDER [.container-body]: source <input> placeholder="Ciudad o código postal" has no build <input> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING BODY [.container-body]: source body "Si aceptas los cambios se perderán."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Cancelar"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Aceptar"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{it.name}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{it.name}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{@if(it.distance)}}{{it.distance}} km{{/if}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{@if(it.latitude && it.longitude)}} {{/if}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{@if(it.phone1)}} {{/if}} {{@if(it.whatsapp)}} "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{it.street}}, {{ it.postalCode}} {{it.city}} {{"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Ahora"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{@if(it && it.length !== 0)}} {{@each(it) => it"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{@if(item.distance)}} {{/if}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{item.distance}} km"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{item.street}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{item.postalCode}}, {{item.city}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{it.name}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{it.name}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{@if(it.distance)}}{{it.distance}} km{{/if}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{@if(it.latitude && it.longitude)}} {{/if}}"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{@if(it.phone1)}} {{/if}} {{@if(it.whatsapp)}} "… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "{{it.street}}, {{ it.postalCode}} {{it.city}} {{"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Ahora"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Tus datos se han enviado al punto de venta. En f"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "¿Como valorarías tu experiencia en la web de CUP"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Mejorable"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Excelente"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Enviar"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "¡Muchas gracias! Tus comentarios nos ayudan a me"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Ha habido un error, por favor vuelve a enviar tu"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Reportar error"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Volver a intentarlo"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [.container-body]: build body "Detalles del coche" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.container-body]: build body "1/3" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.container-body]: build body "99kW (135CV) | Batería 37kWh" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.container-body]: build body "Endurance 155kW (210CV) | Batería 51,5kWh" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [.container-body]: build body "VZ 166kW (226CV) | Batería 51,5kWh" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EDITABLE COUNT [.container-body]: build has 28 outermost editable element(s) vs 38 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING TITLE [.container-body]: source <a> title="Pide tu oferta" has no build <a> with that title (build <a> titles: "https://www.seat.es/legal/politica-priva"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.container-body]: source <img> title="Image" has no build <img> with that title (build <img> titles: "Image"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.container-body]: source <button> aria-label="close" has no build <button> with that aria-label (build <button> aria-labels: "Siguiente opción", "Siguiente"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.container-body]: source <ds-dialog-header> title="¿Estás seguro de que quieres cambiar de modelo?" has no build <ds-dialog-header> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.container-body]: source <button> aria-label="close" has no build <button> with that aria-label (build <button> aria-labels: "Siguiente opción", "Siguiente"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.container-body]: source <ds-dialog-header> title="Información del punto de venta" has no build <ds-dialog-header> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.container-body]: source <a> aria-label="Saltar" has no build <a> with that aria-label (build <a> aria-labels: "Pide tu oferta"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.container-body]: source <a> title="Saltar" has no build <a> with that title (build <a> titles: "https://www.seat.es/legal/politica-priva"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [.container-body]: source <a> aria-label="Ir a la home" has no build <a> with that aria-label (build <a> aria-labels: "Pide tu oferta"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.container-body]: source <a> title="Ir a la home" has no build <a> with that title (build <a> titles: "https://www.seat.es/legal/politica-priva"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.container-body]: source <img> title="Image" has no build <img> with that title (build <img> titles: "Image"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [.container-body]: build <div> aria-label="Steps" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.container-body]: build <select> aria-label="Elige un motor" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.container-body]: build <button> aria-label="Siguiente opción" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.container-body]: build <button> aria-label="Siguiente" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.container-body]: build <input> aria-label="Ciudad o código postal" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "automático manual" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "automático manual" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "gasolina diésel híbrido enchufable (phev" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "gasolina diésel híbrido enchufable (phev" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "al contado financiado renting" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "al contado financiado renting" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg no viewBox / 0 shape(s) (0×0) at "nombre *" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg no viewBox / 0 shape(s) (0×0) at "apellidos *" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg no viewBox / 0 shape(s) (0×0) at "teléfono *" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg no viewBox / 0 shape(s) (0×0) at "e-mail *" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "whatsapp teléfono" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "whatsapp teléfono" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "inmediatamente 0-3 meses 3-6 meses 6-9 m" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (48×48) at "inmediatamente 0-3 meses 3-6 meses 6-9 m" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "sí no" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "sí no" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg 0 0 36 36 / 2 shape(s) (0×0) at "¡muchas gracias! tus comentarios nos ayu" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA ICON [.container-body]: build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "siguiente opción" has no source source. Build-only icon — confirm it is intended.

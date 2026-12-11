@@ -1,0 +1,95 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-11T17:07:19.876Z",
+  "origin": "https://main--8535ca2b--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "every delivered page loads without uncaught exceptions",
+   "id": "pages-no-errors",
+   "class": "R",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 7 page(s)",
+   "thirdParty": "",
+   "ms": 17481,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Lead form Solicita oferta CUPRA Raval (multi-step)",
+   "id": "f-request-an-offer",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "8 × .dform .dform-field (min 8)",
+   "thirdParty": "",
+   "ms": 2336,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Background and inline videos",
+   "id": "v-video",
+   "class": "V",
+   "status": "done",
+   "type": "video-plays",
+   "pass": true,
+   "detail": "iframe/video: false · video playing (Δt 0.81s)",
+   "thirdParty": "",
+   "ms": 7757,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Universe rail / horizontal scroll cards",
+   "id": "m-carousels",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "6 × .universe .ucard (min 6)",
+   "thirdParty": "",
+   "ms": 2086,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Header menus and mobile drawer",
+   "id": "m-chrome-popups",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "69 × header nav a (min 10)",
+   "thirdParty": "",
+   "ms": 2239,
+   "environmentLimit": null
+  },
+  {
+   "feature": "No tag request before consent (all contract parts disabled)",
+   "id": "t-consent-gate",
+   "class": "T",
+   "status": "scaffolded-awaiting-owner",
+   "type": "consent-gate",
+   "pass": true,
+   "detail": "no request to 4 gated host pattern(s) before consent",
+   "thirdParty": "",
+   "ms": 6272,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (3 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6337,
+   "environmentLimit": null
+  }
+ ]
+}

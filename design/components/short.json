@@ -1,0 +1,48 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "short",
+  "title": "Shortcut links",
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".short-title",
+      "description": "Heading (30 % column on desktop)."
+    },
+    {
+      "part": "list",
+      "selector": ".short-list",
+      "description": "Large links with arrows, divider-separated."
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "required": true,
+      "part": "list",
+      "description": "A list of links.",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "specs",
+      "class": "specs"
+    }
+  ]
+}

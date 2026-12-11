@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.cupra.com/es-es/",
+  "width": 1440,
+  "at": "2026-12-11T09:50:19.358Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-11T09:50:19.358Z",
+    "height": 9154
+  }
+}

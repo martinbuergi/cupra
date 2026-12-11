@@ -1,0 +1,167 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-11T15:50:47.929Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.cupra.com",
+    "eds": "https://main--8535ca2b--aemcoder.aem.page",
+    "edsHostOverride": "https://main--8535ca2b--aemcoder.aem.page",
+    "only": [
+      "en"
+    ]
+  },
+  "totals": {
+    "pages": 1,
+    "pass": 0,
+    "pixelOnlyPass": 0,
+    "overridePass": 0,
+    "fail": 1,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 1,
+    "unitsRecordedNotDeclared": 1,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "en",
+      "path": "/en/",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.97,
+      "textPct": 15.86,
+      "heightDelta": 32,
+      "originH": 6488,
+      "edsH": 6456,
+      "alignedPct": 10.84,
+      "alignedUsed": true,
+      "totalShift": 32,
+      "steps": [
+        {
+          "y": 1037,
+          "shift": -10,
+          "cumulative": -10
+        },
+        {
+          "y": 3288,
+          "shift": -22,
+          "cumulative": -32
+        }
+      ],
+      "offsetBound": 65,
+      "offsetTolerance": 324,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 1,
+      "clipPass": true,
+      "clipAllowance": 1,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel",
+        "content"
+      ],
+      "unwaived": [
+        "pixel"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 10.84% (unaligned 12.97%) > 10%",
+        "content MISSING 1 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run (5 repeated module(s) recorded for this page in stardust/eds-schema/en.json, 0 unit families declared in stardust/replica/units.json)"
+      ],
+      "clipGroups": [
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 1,
+          "clipper": "div.hero-desc",
+          "path": "div.shell.hero-content > div.hero-info > div.hero-desc > p",
+          "text": "born from pure impulse, a new force is charging. witness the",
+          "cutMin": 16,
+          "cutMax": 16
+        }
+      ],
+      "clipAllowReason": "source parity: the hero lede is clipped on the source too — cupra.com/en/ at 360 .cmp-car-range-hero-item__description max-height 40px overflow hidden, scrollHeight 60 vs clientHeight 40 (3rd line hidden; stardust/.work/rollout/landing/source-hero-desc-360.json, probes/landing/css-probe.mjs). The frozen origin session rendered it 401px wide (country top-bar overflow), so its line fit in two lines there.",
+      "content": {
+        "missing": 1,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 2,
+        "hiddenButtons": 0,
+        "findings": 8,
+        "variable": [
+          ".cmp-image-title-cards__slider-container=.universe-rail"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": 5,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "waives": [
+          "content"
+        ],
+        "reason": "Content residue is session-variable on the SOURCE, not a delivery miss: the en universe rail (.cmp-image-title-cards, 6 cards) is the same continuous marquee as es-es (swiper autoplay delay 0, speed 5000; the universe block ports it) — which cards are on-page differs per capture. Published 1440 run 15:33 (stardust/.work/rollout/landing/g1440-published-1.log, gates/all-1440/en/content.json): origin froze CUPRA DESIGN HOUSE + Movistar (alt-text link), served showed other cards; 360 local runs 15:40/15:42 the same h3. All 6 card headings + hrefs are authored (content/en/index.html). en has no campaign pop-up. Pixel, height and clip are measured and judged without this entry."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:44.1%",
+        "500-1000:19.3%",
+        "1000-1500:24.6%",
+        "2000-2500:34.6%"
+      ],
+      "error": null
+    }
+  ]
+}

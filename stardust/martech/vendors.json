@@ -1,0 +1,33 @@
+{
+ "pages": 4,
+ "vendors": [
+  {
+   "host": "www.cupra.com",
+   "pages": 4,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "ds-assets.cupra.com",
+   "pages": 4,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "assets.adobedtm.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": "tag manager: Adobe Launch",
+   "class": "T",
+   "inCsp": false
+  }
+ ],
+ "inline": {},
+ "cspHosts": [
+  "calculadoramantenimiento.cupraofficial.es"
+ ]
+}

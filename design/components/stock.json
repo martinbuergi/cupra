@@ -1,0 +1,94 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "stock",
+  "title": "Stock",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".stock-top",
+      "description": "Title + lede."
+    },
+    {
+      "part": "card",
+      "selector": ".stock-content",
+      "description": "Glass card: cover car, filters, count, button."
+    },
+    {
+      "part": "image",
+      "selector": ".stock-image",
+      "description": "Cover car overlapping the card top."
+    },
+    {
+      "part": "filters",
+      "selector": ".stock-filters",
+      "description": "Closed ds-selects (label + selected option) and the desktop button."
+    },
+    {
+      "part": "select",
+      "selector": ".select",
+      "description": "Label + option list; first option selected.",
+      "repeats": true
+    },
+    {
+      "part": "count",
+      "selector": ".stock-available",
+      "description": "Stock count line (snapshot)."
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "head"
+    },
+    {
+      "name": "lede",
+      "type": "richtext",
+      "part": "head"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "part": "image"
+    },
+    {
+      "name": "filters",
+      "type": "list",
+      "part": "filters",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "options",
+          "type": "list",
+          "of": [
+            {
+              "name": "option",
+              "type": "text",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "filters"
+    },
+    {
+      "name": "count",
+      "type": "text",
+      "part": "count"
+    }
+  ]
+}

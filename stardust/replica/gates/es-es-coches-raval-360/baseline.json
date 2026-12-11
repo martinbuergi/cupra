@@ -1,0 +1,75 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-11T10:56:26.230Z",
+  "url": "https://www.cupra.com/es-es/coches/raval",
+  "width": 360,
+  "vh": 900,
+  "height": 25772,
+  "settle": true,
+  "chunks": 29,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 18,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 24,
+    "intervals": 12,
+    "chains": 12,
+    "delays": [
+      2000,
+      5000,
+      10000,
+      15000,
+      30000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 25782,
+    "pct": 0.4,
+    "heightDelta": 10
+  },
+  "captures": 2,
+  "heights": [
+    25772,
+    25772
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 14792,
+      "h": 56,
+      "pct": 0.9
+    }
+  ],
+  "variableShare": 0.22,
+  "maskArg": "14792:56",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-11T10:57:37.334Z",
+  "flags": {
+    "consent": "#onetrust-accept-btn-handler",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "es-ES",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

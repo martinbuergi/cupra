@@ -1,0 +1,227 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [],
+      "pages": 0,
+      "startedAt": "2026-12-11T13:32:23.206Z",
+      "endedAt": "2026-12-11T14:25:21.361Z",
+      "blocks": 2,
+      "gates": {
+        "360": {
+          "header": "0.00%",
+          "footer": "0.03%"
+        },
+        "1440": {
+          "header": "0.00%",
+          "footer": "0.00%"
+        },
+        "crop": "header/footer bands crop-compare on published /es-es/nav shell",
+        "chrome": "chrome-parity: icon file-name deltas only (DA media rename); header contract 2 instrument errors (AI-assistant widget) open for owner sign-off"
+      },
+      "verdict": "foundation: chrome live, header 0.00%/0.00%, footer 0.00%/0.03%, lint clean, frozen"
+    },
+    "archetype-es-es": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "es-es"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-11T14:26:20.265Z",
+      "endedAt": "2026-12-11T15:11:13.250Z",
+      "verdict": "archetype-es-es: pages 1/1 live, blocks 7, gate 1440 1.37% / 360 2.86%, requests 1 (content criterion waived by documented override: source campaign pop-up + continuously scrolling universe rail)",
+      "gates": {
+        "360": {
+          "pixel": 2.86,
+          "dh": 0,
+          "clipped": 0,
+          "content": "MISSING 2 waived by override",
+          "verdict": "PASS (override)"
+        },
+        "1440": {
+          "pixel": 1.37,
+          "dh": 0,
+          "clipped": 0,
+          "content": "MISSING 4 waived by override",
+          "verdict": "PASS (override)"
+        },
+        "host": "main--8535ca2b--aemcoder.aem.page",
+        "gateEvidence": 0,
+        "foundationFreeze": 0
+      },
+      "blocks": 7
+    },
+    "archetype-es-es-coches-raval": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "es-es-coches-raval"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-11T14:26:20.308Z",
+      "endedAt": "2026-12-11T15:09:38.768Z",
+      "verdict": "archetype-es-es-coches-raval: pages 1/1 live, blocks 14, gate 1440 2.06% PASS / 360 2.5% PASS, requests 0",
+      "gates": {
+        "360": {
+          "pixel": "1.94% aligned (2.5%)",
+          "dh": 9,
+          "clipped": 0,
+          "content": "MISSING 0 / HIDDEN 0",
+          "verdict": "PASS"
+        },
+        "1440": {
+          "pixel": "1.88% aligned (2.06%)",
+          "dh": 1,
+          "clipped": 0,
+          "content": "MISSING 0 / HIDDEN 0",
+          "verdict": "PASS"
+        },
+        "host": "main--8535ca2b--aemcoder.aem.page",
+        "gateEvidence": 0,
+        "foundationFreeze": 0
+      },
+      "blocks": 14
+    },
+    "archetype-es-es-coches-raval-caracteristicas-raval-plus": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-11T15:09:46.151Z",
+      "endedAt": "2026-12-11T15:26:44.348Z",
+      "verdict": "archetype-es-es-coches-raval-caracteristicas-raval-plus: pages 1/1 live, blocks 6 (4 new + 2 reused), gate 1440 0.35% / 360 1.08%, requests 0",
+      "gates": {
+        "360": {
+          "pixel": 1.08,
+          "unaligned": 2.02,
+          "dh": 35,
+          "clipped": 0,
+          "content": "MISSING 0 / HIDDEN 0",
+          "verdict": "PASS"
+        },
+        "1440": {
+          "pixel": 0.35,
+          "dh": 0,
+          "clipped": 0,
+          "content": "MISSING 0 / HIDDEN 0",
+          "verdict": "PASS"
+        },
+        "host": "main--8535ca2b--aemcoder.aem.page",
+        "gateEvidence": 0
+      },
+      "blocks": 6
+    },
+    "archetype-es-es-coches-raval-cw-solicita-oferta-cupra-raval": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-11T15:09:46.199Z",
+      "endedAt": "2026-12-11T15:35:16.626Z",
+      "verdict": "archetype-es-es-coches-raval-cw-solicita-oferta-cupra-raval: pages 1/1 live, blocks 2, gate 1440 0.03% / 360 0.45%, requests 0",
+      "gates": {
+        "360": {
+          "pixel": 0.45,
+          "dh": 55,
+          "clipped": 0,
+          "content": "MISSING 0 / HIDDEN 0",
+          "verdict": "PASS"
+        },
+        "1440": {
+          "pixel": 0.03,
+          "dh": 0,
+          "clipped": 0,
+          "content": "MISSING 0 / HIDDEN 0",
+          "verdict": "PASS"
+        },
+        "host": "main--8535ca2b--aemcoder.aem.page",
+        "gateEvidence": 0
+      },
+      "blocks": 2
+    },
+    "cluster-landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "es-es"
+      ],
+      "pages": 1,
+      "startedAt": "2026-12-11T15:11:29.906Z",
+      "endedAt": "2026-12-11T15:51:25.164Z",
+      "gates": {
+        "360": {
+          "pixel": "10.84% aligned (12.97%)",
+          "dh": 32,
+          "clipped": "1 (source-parity allowance)",
+          "verdict": "PASS (override: source stitch renders ~400px wide; rounds decision accept-residual)"
+        },
+        "1440": {
+          "pixel": 4.86,
+          "verdict": "PASS (content override: session-variable universe rail)"
+        },
+        "host": "main--8535ca2b--aemcoder.aem.page"
+      },
+      "verdict": "cluster-landing: en 1/1 live, gate 1440 4.86% PASS / 360 10.84% accept-residual override, gate-evidence --unit en 1/1 gated"
+    },
+    "cluster-program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "pages": 2,
+      "startedAt": "2026-12-11T15:26:50.737Z",
+      "endedAt": "2026-12-11T15:53:24.909Z",
+      "gates": {
+        "360": {
+          "endurance": "0.67% aligned (2.58%) dh 10",
+          "vz": "1% aligned (2.85%) dh 30",
+          "content": "MISSING 0 / HIDDEN 0",
+          "verdict": "PASS (live-origin stitch; frozen reference unstable ±70px)"
+        },
+        "1440": {
+          "endurance": 0.35,
+          "vz": 0.65,
+          "verdict": "PASS"
+        },
+        "host": "main--8535ca2b--aemcoder.aem.page"
+      },
+      "verdict": "cluster-program: endurance+vz 2/2 live, gate 1440 0.35%/0.65% PASS, 360 2.58%/2.85% PASS, gate-evidence --unit 2/2 gated"
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "gate-all",
+      "templates": [],
+      "pages": 7,
+      "startedAt": "2026-12-11T15:54:13.578Z",
+      "endedAt": "2026-12-11T16:20:13.492Z",
+      "gates": {
+        "360": "7/7 delivered (5 PASS + 2 overrides: es-es content, en pixel+content accept-residual)",
+        "1440": "7/7 delivered (5 PASS + 2 documented overrides: es-es, en content — session-variable rail/pop-up); en 4.86%",
+        "host": "main--8535ca2b--aemcoder.aem.page (aem.live re-gate in final: egress cache held 6 block-CSS 404s from before deploy, expiry ~16:55Z; admin cache purge 200)",
+        "wide": "wide 2560px: report — 6 page(s) over 10% or off in height (es-es 22.03%, en 18.42%, offer 13.85%, trims 6.6% Δh 417-441px), raval reference unstable"
+      },
+      "verdict": "gate-all: 1440 7/7 delivered, 360 7/7 delivered (published-origin table on preview host); update-coverage --gate both widths 7/7 matched; wide 2560 report 6 over"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [],
+      "pages": 7,
+      "startedAt": "2026-12-11T16:20:22.098Z",
+      "endedAt": "2026-12-11T17:03:18.367Z",
+      "gates": {
+        "360": "7/7 delivered on aem.live (5 PASS + es-es content, en pixel/content overrides)",
+        "1440": "7/7 delivered on aem.live (6 PASS + en content override)",
+        "foundation": "requests: 1 applied (footer list padding), 1 declined (geo country top-bar); refrozen 25 files; check unchanged"
+      },
+      "verdict": "final: foundation requests applied once + refrozen; published-origin table on main--8535ca2b--aemcoder.aem.live 1440 7/7, 360 7/7; update-coverage --gate both widths"
+    }
+  }
+}

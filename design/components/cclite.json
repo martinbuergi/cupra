@@ -1,0 +1,106 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cclite",
+  "title": "Colour / wheel picker",
+  "anatomy": [
+    {
+      "part": "stage",
+      "selector": ".cclite-stage",
+      "description": "Pinned stage with decorative backdrop."
+    },
+    {
+      "part": "texts",
+      "selector": ".cclite-texts",
+      "description": "Eyebrow, title, text."
+    },
+    {
+      "part": "image",
+      "selector": ".cclite-image",
+      "description": "Car render, desktop and small-screen images."
+    },
+    {
+      "part": "picker",
+      "selector": ".pick",
+      "description": "Heading, swatch list, selected label.",
+      "repeats": true
+    },
+    {
+      "part": "cta",
+      "selector": ".cclite-bottom",
+      "description": "Full-width primary CTA."
+    }
+  ],
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "richtext",
+      "part": "texts"
+    },
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "texts"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "texts"
+    },
+    {
+      "name": "images",
+      "type": "list",
+      "part": "image",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "pickers",
+      "type": "list",
+      "required": true,
+      "part": "picker",
+      "description": "h3 + list of swatch image, name, optional em type.",
+      "of": [
+        {
+          "name": "title",
+          "type": "richtext"
+        },
+        {
+          "name": "options",
+          "type": "list",
+          "of": [
+            {
+              "name": "swatch",
+              "type": "image",
+              "required": true
+            },
+            {
+              "name": "name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": "type",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "cta"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

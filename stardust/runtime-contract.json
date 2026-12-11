@@ -1,0 +1,15 @@
+{
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "chrome": {
+    "header": "overlay: header reserves --nav-height (= --header-h 72/88/96 px), main slides under it (margin-top: -header-h)",
+    "navPath": "nav metadata, else /<locale>/nav (first path segment xx or xx-yy), else /nav",
+    "footerPath": "footer metadata, else /<locale>/footer, else /footer"
+  },
+  "sectionScaffold": "main max-width 1920px; sections and block wrappers unpadded (blocks own their .shell); .default-content-wrapper gets padding 0 var(--margin)",
+  "htmlLang": "from the first path segment xx-yy (es-es → es-ES), else en"
+}

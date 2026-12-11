@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.cupra.com/es-es/coches/raval",
+  "width": 360,
+  "at": "2026-12-11T10:56:26.230Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-11T10:56:26.230Z",
+    "height": 25772
+  }
+}

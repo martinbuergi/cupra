@@ -1,0 +1,424 @@
+/* cclite — pinned colour / wheel picker (cc-lite) */
+.cclite {
+  --hs: 24px;
+  --hs-lh: 32px;
+  --hm: 32px;
+  --hm-lh: 40px;
+  --sp-xxxl: 40px;
+  --sp-l: 24px;
+  --cclite-divider: linear-gradient(90deg, rgb(250 250 250 / 30%) 40%, rgb(250 250 250 / 0%) 100%);
+
+  position: relative;
+  margin-bottom: var(--sp-xxxl);
+}
+
+.cclite .cclite-stage {
+  position: relative;
+  z-index: 0;
+  min-height: 100vh;
+  padding: 56px 0;
+  background: url('bg-raval_xs-m.jpg') center / cover no-repeat;
+}
+
+.cclite .cclite-stage.is-pinned {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+}
+
+.cclite .cclite-stage.is-pinned-end {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+.cclite .cclite-inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 80vh;
+}
+
+.cclite .cclite-info {
+  z-index: 2;
+}
+
+.cclite .cclite-pretitle {
+  margin-bottom: 4px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+  text-shadow: 0 0 3px #000;
+}
+
+.cclite .cclite-title {
+  margin-bottom: 4px;
+  font-size: var(--hs);
+  line-height: var(--hs-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+  text-shadow: 0 0 3px #000;
+}
+
+.cclite .cclite-text {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  text-shadow: 0 0 3px #000;
+}
+
+.cclite .cclite-image {
+  padding: 12px 0;
+}
+
+.cclite .cclite-image p {
+  line-height: 0;
+}
+
+.cclite .cclite-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cclite .cclite-img-desktop {
+  display: none;
+}
+
+.cclite .cclite-pickers {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  height: fit-content;
+  max-width: calc(100vw - 32px);
+  padding: 8px 12px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.cclite .cclite-pickers::before,
+.cclite .cclite-pickers::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.cclite .cclite-pickers::before {
+  backdrop-filter: blur(60px);
+}
+
+.cclite .cclite-pickers::after {
+  background: var(--card-bg);
+}
+
+.cclite .pick {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.cclite .pick + .pick {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid transparent;
+  border-image: var(--cclite-divider) 1;
+}
+
+.cclite .pick-title {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.cclite .pick-fs {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.cclite .pick-options ul {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  margin: 0 -12px;
+  padding: 8px 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  list-style: none;
+}
+
+.cclite .pick-btn {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.cclite .pick-btn img {
+  display: block;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.cclite .pick-options li[aria-selected] .pick-btn::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border: 1px solid var(--c-text);
+  border-radius: 8px;
+}
+
+.cclite .pick-selected {
+  min-height: 20px;
+}
+
+.cclite .pick-label {
+  display: none;
+}
+
+.cclite .pick-options li[aria-selected] .pick-label {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 20px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+  color: var(--c-text-subtlest);
+}
+
+.cclite .pick-label em {
+  font-style: normal;
+  color: var(--c-text);
+}
+
+.cclite .cclite-bottom {
+  width: 100%;
+  padding-top: 8px;
+}
+
+.cclite .cclite-bottom .btn {
+  height: 40px;
+  padding: 8px 12px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.cclite .cclite-bottom p {
+  display: contents;
+}
+
+.cclite .cclite-bottom :is(strong, em) {
+  font-weight: inherit;
+  font-style: normal;
+}
+
+.cclite .cclite-bottom a {
+  flex: 1;
+  text-align: center;
+}
+
+@media (width >= 480px) {
+  .cclite {
+    --sp-xxxl: 56px;
+  }
+
+  .cclite .cclite-pickers {
+    padding: 20px;
+  }
+
+  .cclite .pick + .pick {
+    margin-top: 12px;
+    padding-top: 12px;
+  }
+
+  .cclite .pick-options ul {
+    margin: 0 -24px;
+    padding: 8px 32px;
+  }
+
+  .cclite .pick-selected,
+  .cclite .pick-options li[aria-selected] .pick-label {
+    min-height: 40px;
+  }
+
+  .cclite .cclite-bottom {
+    padding-top: 12px;
+  }
+
+  .cclite .cclite-image {
+    padding: 16px 0;
+  }
+}
+
+@media (width >= 768px) {
+  .cclite {
+    --sp-xxxl: 72px;
+    --sp-l: 32px;
+
+    min-height: 175vh;
+  }
+
+  .cclite .cclite-stage {
+    padding: 96px 0 var(--sp-xxxl);
+  }
+
+  .cclite .cclite-inner {
+    justify-content: flex-end;
+  }
+
+  .cclite .cclite-image {
+    padding: 56px 0 0;
+  }
+
+  .cclite .cclite-pickers {
+    max-width: 100%;
+    border-radius: 20px;
+  }
+
+  .cclite .pick,
+  .cclite .pick-options ul {
+    gap: 12px;
+  }
+}
+
+@media (width >= 1016px) {
+  .cclite .cclite-img-desktop {
+    display: block;
+  }
+
+  .cclite .cclite-img-mobile {
+    display: none;
+  }
+}
+
+@media (width >= 1024px) {
+  .cclite {
+    height: 1582px;
+  }
+
+  .cclite .cclite-stage {
+    background-image: url('bg-raval_l-xxl.jpg');
+  }
+
+  .cclite .cclite-inner {
+    flex-flow: row wrap;
+    place-content: center space-between;
+    align-items: flex-start;
+    gap: var(--sp-l);
+    height: max-content;
+  }
+
+  .cclite .cclite-info {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .cclite .cclite-texts {
+    max-width: 600px;
+  }
+
+  .cclite .cclite-image {
+    padding-top: 0;
+  }
+
+  .cclite .cclite-pickers {
+    flex: none;
+    width: 300px;
+    padding: 16px;
+  }
+
+  .cclite .pick-options ul {
+    height: auto;
+    overflow: visible;
+    flex-wrap: wrap;
+  }
+
+  .cclite .pick-selected,
+  .cclite .pick-options li[aria-selected] .pick-label {
+    min-height: 48px;
+  }
+
+  .cclite .pick-options li[aria-selected] .pick-label {
+    flex-direction: column;
+    gap: 0;
+    align-items: baseline;
+    justify-content: center;
+  }
+
+  .cclite .cclite-bottom {
+    padding-top: 20px;
+  }
+
+  .cclite .cclite-bottom .btn {
+    height: 48px;
+    padding: 12px 16px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (width >= 1440px) {
+  .cclite {
+    --sp-xxxl: 88px;
+    --sp-l: 40px;
+    --hm: 40px;
+    --hm-lh: 48px;
+  }
+
+  .cclite .cclite-title {
+    margin-bottom: 16px;
+    font-size: var(--hm);
+    line-height: var(--hm-lh);
+  }
+
+  .cclite .cclite-texts {
+    max-width: 650px;
+  }
+
+  .cclite .cclite-text {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .cclite .cclite-pickers {
+    width: 346px;
+    padding: 20px;
+  }
+
+  .cclite .pick + .pick {
+    margin-top: 16px;
+    padding-top: 16px;
+  }
+
+  .cclite .cclite-bottom {
+    padding-top: 16px;
+  }
+}

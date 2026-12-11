@@ -1,0 +1,113 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "anatomy": [
+    {
+      "part": "lang",
+      "selector": ".ft-lang",
+      "description": "Country (flag or globe) and language row."
+    },
+    {
+      "part": "menu",
+      "selector": ".ft-menu-grid",
+      "description": "Link groups: 5 columns >= 1024px, accordions below."
+    },
+    {
+      "part": "group",
+      "selector": ".ft-group",
+      "repeats": true,
+      "description": "Heading (optionally linked) + link list; collapsible on mobile."
+    },
+    {
+      "part": "social",
+      "selector": ".ft-social",
+      "description": "Social icon links (network read from the href)."
+    },
+    {
+      "part": "legal",
+      "selector": ".ft-legal",
+      "description": "Legal and corporate links, divider-separated."
+    },
+    {
+      "part": "copyright",
+      "selector": ".ft-copy",
+      "description": "Copyright line."
+    }
+  ],
+  "properties": [
+    {
+      "name": "lang",
+      "type": "list",
+      "part": "lang",
+      "description": "First section: paragraphs; the first (with an optional flag image) is the country trigger.",
+      "of": [
+        {
+          "name": "label",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "groups",
+      "type": "list",
+      "required": true,
+      "part": "menu",
+      "description": "Heading + list pairs in one section.",
+      "of": [
+        {
+          "name": "title",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "links",
+          "type": "list",
+          "of": [
+            {
+              "name": "link",
+              "type": "link",
+              "required": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "social",
+      "type": "list",
+      "part": "social",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true,
+          "description": "Link text is the network name (screen-reader only)."
+        }
+      ]
+    },
+    {
+      "name": "legal",
+      "type": "list",
+      "part": "legal",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "copyright",
+      "type": "richtext",
+      "part": "copyright"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

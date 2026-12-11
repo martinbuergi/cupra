@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+  "width": 1440,
+  "at": "2026-12-11T12:41:05.007Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-11T12:41:05.007Z",
+    "height": 4345
+  }
+}

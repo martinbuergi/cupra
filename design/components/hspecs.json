@@ -1,0 +1,81 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hspecs",
+  "title": "Trim header",
+  "anatomy": [
+    {
+      "part": "back",
+      "selector": ".hspecs-back",
+      "description": "Back link (ds link host: shadow link over the authored label)."
+    },
+    {
+      "part": "title",
+      "selector": ".hspecs-title",
+      "description": "Trim name heading, eyebrow-sized."
+    },
+    {
+      "part": "text",
+      "selector": ".hspecs-text",
+      "description": "Intro paragraph."
+    },
+    {
+      "part": "figure",
+      "selector": ".hspecs-item",
+      "description": "Key figure: label over value + unit.",
+      "repeats": true
+    },
+    {
+      "part": "image",
+      "selector": ".hspecs-image",
+      "description": "Trim picture; top-right on desktop."
+    }
+  ],
+  "properties": [
+    {
+      "name": "back",
+      "type": "link",
+      "part": "back",
+      "description": "Paragraph with the back link."
+    },
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "text"
+    },
+    {
+      "name": "figures",
+      "type": "list",
+      "part": "figure",
+      "description": "Rows: label | value.",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "value",
+          "type": "richtext",
+          "required": true,
+          "description": "strong = value, rest = unit"
+        }
+      ]
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "part": "image"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

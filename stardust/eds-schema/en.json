@@ -1,0 +1,542 @@
+{
+ "source": "http://localhost:3000/stardust/prototypes/en-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Your browser does not support HTML5 Video."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "New CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "RAVAL"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Born from pure impulse, a new force is charging. Witness the rebellious power of the CUPRA Raval."
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Discover the thrill",
+     "href": "https://www.cupra.com/en/cars/raval"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "DOWNLOAD CATALOGUE",
+     "href": "https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/pdf/cupra-raval-catalogue-october-2026.pdf"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "New CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "BORN"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "The 100% electric hatchback. Defined by its striking design and electrifying emotion."
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Discover the thrill",
+     "href": "https://www.cupra.com/en/cars/born"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Download Catalogue",
+     "href": "https://www.cupra.com/content/dam/public/cupra-website/cars/born-2026/pdf/new-cupra-born-catalogue-december2026.pdf"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "TERRAMAR"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "A new iteration from the intimidating yet sporty SUV designed to boost every driver’s emotion."
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "Discover the thrill",
+     "href": "https://www.cupra.com/en/cars/terramar"
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "DOWNLOAD CATALOGUE",
+     "href": "https://www.cupra.com/content/dam/public/cupra-website/cars/terramar-new/pdf/cupra-terramar-catalogue-november-2026.pdf"
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 17,
+     "text": "FORMENTOR"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "The compact CUV that sets an unprecedented magnificence for a new era."
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "Discover the thrill",
+     "href": "https://www.cupra.com/en/cars/formentor"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "DOWNLOAD CATALOGUE",
+     "href": "https://www.cupra.com/content/dam/public/cupra-website/cars/formentor-new/brochure/CUPRA_FORMENTOR_CATALOGUE_NOVEMBER_2026.pdf"
+    },
+    {
+     "role": "heading",
+     "order": 21,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 22,
+     "text": "LEON"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "The e-HYBRID hatchback crafted with an audacious touch, ready to break boundaries in each adventure."
+    },
+    {
+     "role": "cta",
+     "order": 24,
+     "text": "Discover the thrill",
+     "href": "https://www.cupra.com/en/cars/leon"
+    },
+    {
+     "role": "cta",
+     "order": 25,
+     "text": "DOWNLOAD CATALOGUE",
+     "href": "https://www.cupra.com/content/dam/public/cupra-website/cars/leon-new/pdf/cupra-leon-catalogue-november-2026.pdf"
+    },
+    {
+     "role": "heading",
+     "order": 26,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 27,
+     "text": "LEON SPORTSTOURER"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Challenge every norm with the dynamic and commanding e-HYBRID estate car."
+    },
+    {
+     "role": "cta",
+     "order": 29,
+     "text": "Discover the thrill",
+     "href": "https://www.cupra.com/en/cars/leon-sportstourer"
+    },
+    {
+     "role": "cta",
+     "order": 30,
+     "text": "DOWNLOAD CATALOGUE",
+     "href": "https://www.cupra.com/content/dam/public/cupra-website/cars/leon-sportstourer-new/pdf/cupra-leon-catalogue-november-2026.pdf"
+    },
+    {
+     "role": "heading",
+     "order": 31,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 32,
+     "text": "TAVASCAN"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "The 100% electric SUV coupé. A masterpiece of self-expression."
+    },
+    {
+     "role": "cta",
+     "order": 34,
+     "text": "Discover the thrill",
+     "href": "https://www.cupra.com/en/cars/tavascan"
+    },
+    {
+     "role": "cta",
+     "order": 35,
+     "text": "DOWNLOAD CATALOGUE",
+     "href": "https://www.cupra.com/content/dam/public/cupra-website/cars/tavascan-new/pdf/cupra-tavascan-catalogue-august-2026.pdf"
+    },
+    {
+     "role": "eyebrow",
+     "order": 36,
+     "text": "RAVAL"
+    },
+    {
+     "role": "cta",
+     "order": 37,
+     "text": "RAVAL",
+     "href": "https://www.cupra.com/en/cars/raval"
+    },
+    {
+     "role": "eyebrow",
+     "order": 38,
+     "text": "BORN"
+    },
+    {
+     "role": "cta",
+     "order": 39,
+     "text": "BORN",
+     "href": "https://www.cupra.com/en/cars/born"
+    },
+    {
+     "role": "eyebrow",
+     "order": 40,
+     "text": "TERRAMAR"
+    },
+    {
+     "role": "cta",
+     "order": 41,
+     "text": "TERRAMAR",
+     "href": "https://www.cupra.com/en/cars/terramar"
+    },
+    {
+     "role": "eyebrow",
+     "order": 42,
+     "text": "FORMENTOR"
+    },
+    {
+     "role": "cta",
+     "order": 43,
+     "text": "FORMENTOR",
+     "href": "https://www.cupra.com/en/cars/formentor"
+    },
+    {
+     "role": "eyebrow",
+     "order": 44,
+     "text": "LEON"
+    },
+    {
+     "role": "cta",
+     "order": 45,
+     "text": "LEON",
+     "href": "https://www.cupra.com/en/cars/leon"
+    },
+    {
+     "role": "eyebrow",
+     "order": 46,
+     "text": "LEON SPORTSTOURER"
+    },
+    {
+     "role": "cta",
+     "order": 47,
+     "text": "LEON SPORTSTOURER",
+     "href": "https://www.cupra.com/en/cars/leon-sportstourer"
+    },
+    {
+     "role": "eyebrow",
+     "order": 48,
+     "text": "TAVASCAN"
+    },
+    {
+     "role": "cta",
+     "order": 49,
+     "text": "TAVASCAN",
+     "href": "https://www.cupra.com/en/cars/tavascan"
+    }
+   ],
+   "imgCount": 8,
+   "editableTexts": 28,
+   "repeats": [
+    {
+     "unitSelector": "DIV.hero__item",
+     "count": 7,
+     "unit": {
+      "headings": 2,
+      "ctas": 2,
+      "imgs": 0,
+      "textRuns": 6
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.hero-car",
+     "count": 7,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "discover",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Discover Cupra"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "CUPRA CONNECT"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Connect your CUPRA to the world. Access online services like remote control, safety alerts, and driving analysis right from your phone."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Discover more",
+     "href": "https://www.cupra.com/en/owners/cupra-connect"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Cupra for business"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Discover business car fleet solutions tailored to your needs."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Discover more",
+     "href": "https://www.cupra.com/en/cupra-for-business"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Owners"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Enjoy exclusive access to accessories, owners’ guides, technical support, and more."
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Discover more",
+     "href": "https://www.cupra.com/en/owners"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.dcard",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "mosaic",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Discover Our E-Hybrid and Electric Car Range"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Electrification meets sportiness. Explore CUPRA's full range of e-hybrid and electric cars, designed to challenge the conventional."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "EV Savings"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Home Charging"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Route Planner"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "FAQs"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Incentives"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Calculate your EV savings"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Calculate now"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "Plug in and power up"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Charge at home"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Discover public charging"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Charge on the go"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "Questions about going electric?"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Read FAQs"
+    },
+    {
+     "role": "heading",
+     "order": 15,
+     "text": "Electric car incentives"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Find yours"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.mcard",
+     "count": 5,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "universe",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "EXPLORE THE CUPRA UNIVERSE"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "The university of the Streets"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "CUPRA for FCB"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "CUPRA x Movistar"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "CUPRA Raval VZ CUSTOM CUPRA by ABT"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "CUPRA Racing"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "CUPRA DESIGN HOUSE"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.ucard",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

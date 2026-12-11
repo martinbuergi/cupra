@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {
+      "finding": "state-missing@1440 Go to Homepage [hover]",
+      "class": "instrument",
+      "reason": "The recorded source 'state' is the third-party CUPRA AI Assistant chat launcher (piramide.svg, fixed bottom-right) appearing during the at-rest/hover window, not a header behaviour: stardust/.work/chrome/header-contract/1440-001-Go-to-Homepage-hover.png shows only the assistant pill. The live logo is a plain link to /es-es/, as on the build. Chat widget is not page content (archetype brief; dynamic-features plan)."
+    },
+    {
+      "finding": "panel-visual@360 Button to open the navigation menu [click]",
+      "class": "instrument",
+      "reason": "Source panel crop rect (17,399,314×416) is the union of the drawer links/CTAs AND the third-party AI-assistant launcher icon (piramide.svg at 293,833 — the source panel's '1 image', see panel-content warning); the build crop (326×408) has no third-party widget, so the two crops cover different regions. Drawer geometry measured live (live-drawer-360.png, livenav probe): container 8,84 344×804, items pitch 48, links pitch 40, CTAs 17,775 326×96 — mirrored on the build."
+    }
+  ]
+}

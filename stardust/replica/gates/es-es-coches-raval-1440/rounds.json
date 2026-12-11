@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-11T12:02:53.220Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-11T12:10:32.812Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-11T12:22:08.026Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-11T14-49-37-425Z",
+          "at": "2026-12-11T14:50:43.095Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-11T14-51-33-044Z",
+          "at": "2026-12-11T14:53:35.573Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T14-55-32-899Z",
+          "at": "2026-12-11T14:57:40.659Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T14-58-29-531Z",
+          "at": "2026-12-11T15:00:51.294Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T15-04-59-855Z",
+          "at": "2026-12-11T15:07:19.546Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T15-54-13-893Z",
+          "at": "2026-12-11T15:56:34.004Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T15-56-47-640Z",
+          "at": "2026-12-11T15:59:08.730Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T16-06-56-818Z",
+          "at": "2026-12-11T16:09:07.263Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T16-57-41-382Z",
+          "at": "2026-12-11T16:59:57.774Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

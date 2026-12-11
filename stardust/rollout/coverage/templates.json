@@ -1,0 +1,138 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-11T13:28:31.752Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-11T17:08:48.714Z",
+  "templates": [
+    {
+      "id": "es-es",
+      "representativeSlug": "es-es",
+      "pages": [
+        "es-es"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "disc",
+        "discover",
+        "hero",
+        "mosaic",
+        "offers",
+        "stock",
+        "universe"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "es-es-coches-raval",
+      "representativeSlug": "es-es-coches-raval",
+      "pages": [
+        "es-es-coches-raval"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "abt",
+        "anav",
+        "cclite",
+        "cmedia",
+        "cwhero",
+        "dims",
+        "esum",
+        "hscroll",
+        "mca",
+        "rdisc",
+        "scrolly",
+        "short",
+        "specs",
+        "trims"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "es-es-coches-raval-caracteristicas-raval-plus",
+      "representativeSlug": "es-es-coches-raval-caracteristicas-raval-plus",
+      "pages": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "dims",
+        "edata",
+        "ficons",
+        "hspecs",
+        "pdisc",
+        "short"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "representativeSlug": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "pages": [
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "dform",
+        "fhero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "landing",
+      "representativeSlug": "en",
+      "pages": [
+        "en"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "program",
+      "representativeSlug": "es-es-coches-raval-caracteristicas-raval-endurance",
+      "pages": [
+        "es-es-coches-raval-caracteristicas-raval-endurance",
+        "es-es-coches-raval-caracteristicas-raval-vz"
+      ],
+      "pageCount": 2,
+      "blocks": [],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

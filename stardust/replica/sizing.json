@@ -1,0 +1,249 @@
+{
+  "containerMaxWidth": "1920px",
+  "probeWidth": 2560,
+  "shellMaxWidth": null,
+  "caps": [
+    {
+      "kind": "module",
+      "px": 1920,
+      "via": "max-width",
+      "selector": "div.container-body > div.car-range-hero.base-container > section.cmp-car-range-hero > div.swiper.swiper-backface-hidden",
+      "pages": [
+        "https://www.cupra.com/es-es/",
+        "https://www.cupra.com/es-es/coches/raval",
+        "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+        "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1824,
+      "via": "other",
+      "selector": "#RAVAL",
+      "pages": [
+        "https://www.cupra.com/es-es/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1306,
+      "via": "max-width",
+      "selector": "div.aem-Grid.aem-Grid--12 > div.slide-cards-center-click.aem-GridColumn > section.cmp-slide-cards-center-click > div",
+      "pages": [
+        "https://www.cupra.com/es-es/",
+        "https://www.cupra.com/es-es/coches/raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 949,
+      "via": "fixed",
+      "selector": "div.aem-Grid.aem-Grid--12 > div.scroll-collapse-cards.base-container > div.cmp-scroll-collapse-cards__top > div.text.cmp-scroll-collapse-cards__text",
+      "pages": [
+        "https://www.cupra.com/es-es/",
+        "https://www.cupra.com/es-es/coches/raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 650,
+      "via": "max-width",
+      "selector": "div.cmp-cc-lite__wrapper > div.cmp-cc-lite__container.cmp-cc-lite__v2-container > div.cmp-cc-lite__info > div.cmp-cc-lite__v2-texts",
+      "pages": [
+        "https://www.cupra.com/es-es/coches/raval",
+        "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 608,
+      "via": "other",
+      "selector": "#swiper-wrapper-6fa85c57dff89a87 > article.cmp-specs-cards-card.aem-GridColumn > div.videoBackground-v2.video-v2",
+      "pages": [
+        "https://www.cupra.com/es-es/coches/raval",
+        "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 575,
+      "via": "max-width",
+      "selector": "section.cmp-cw-hero.cmp-cw-hero--type-video > div.cmp-cw-hero__curtain > div.cmp-cw-hero__container > div.cmp-cw-hero__wrapper",
+      "pages": [
+        "https://www.cupra.com/es-es/coches/raval",
+        "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+        "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 543,
+      "via": "fixed",
+      "selector": "div.cmp-cw-hero__buttons > div.cta.cmp-cw-hero__cta > ds-button.ds-cmp.button-JS > a",
+      "pages": [
+        "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 511,
+      "via": "other",
+      "selector": "#swiper-wrapper-6fa85c57dff89a87 > article.cmp-specs-cards-card.aem-GridColumn > div.videoBackground-v2.video-v2",
+      "pages": [
+        "https://www.cupra.com/es-es/coches/raval",
+        "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 460,
+      "via": "max-width",
+      "selector": "section.cmp-header-specs > div.cmp-header-specs__container > div.cmp-header-specs__content > div.text.cmp-header-specs__text",
+      "pages": [
+        "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 418,
+      "via": "fixed",
+      "selector": "#RAVAL > div > div > div.text",
+      "pages": [
+        "https://www.cupra.com/es-es/",
+        "https://www.cupra.com/es-es/coches/raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 394,
+      "via": "fixed",
+      "selector": "div > div > div > div",
+      "pages": [
+        "https://www.cupra.com/es-es/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 331,
+      "via": "fixed",
+      "selector": "div.cmp-cw-hero__wrapper > div.cmp-cw-hero__top > h1.cmp-cw-hero__seo-block > span.ds-typography.ds-typography--variant-display",
+      "pages": [
+        "https://www.cupra.com/es-es/coches/raval",
+        "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 295,
+      "via": "fixed",
+      "selector": "div.swiper-wrapper > div.swiper-slide.swiper-slide-visible > div > div.title",
+      "pages": [
+        "https://www.cupra.com/es-es/",
+        "https://www.cupra.com/es-es/coches/raval"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 249,
+      "via": "fixed",
+      "selector": "#chatbot-icon",
+      "pages": [
+        "https://www.cupra.com/es-es/",
+        "https://www.cupra.com/es-es/coches/raval",
+        "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.cupra.com/es-es/",
+      "section": 0,
+      "selector": "body.aem-site.home > div.iparys_inherited",
+      "px": null
+    },
+    {
+      "url": "https://www.cupra.com/es-es/",
+      "section": 1,
+      "selector": "body.aem-site.home > div.container-body",
+      "px": 1920
+    },
+    {
+      "url": "https://www.cupra.com/es-es/",
+      "section": 2,
+      "selector": "body.aem-site.home > div.iparys_inherited",
+      "px": null
+    },
+    {
+      "url": "https://www.cupra.com/es-es/",
+      "section": 3,
+      "selector": "#chatbot-icon",
+      "px": 249
+    },
+    {
+      "url": "https://www.cupra.com/es-es/coches/raval",
+      "section": 0,
+      "selector": "body.aem-site.cw > div.iparys_inherited",
+      "px": null
+    },
+    {
+      "url": "https://www.cupra.com/es-es/coches/raval",
+      "section": 1,
+      "selector": "body.aem-site.cw > div.container-body.smooth-scroll-JS",
+      "px": 1920
+    },
+    {
+      "url": "https://www.cupra.com/es-es/coches/raval",
+      "section": 2,
+      "selector": "body.aem-site.cw > div.iparys_inherited",
+      "px": null
+    },
+    {
+      "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+      "section": 0,
+      "selector": "body.aem-site.specs-landing > div.iparys_inherited",
+      "px": null
+    },
+    {
+      "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+      "section": 1,
+      "selector": "body.aem-site.specs-landing > div.container-body.smooth-scroll-JS",
+      "px": 1920
+    },
+    {
+      "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+      "section": 2,
+      "selector": "body.aem-site.specs-landing > div.iparys_inherited",
+      "px": null
+    },
+    {
+      "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "section": 0,
+      "selector": "body.aem-site.standard > div.iparys_inherited",
+      "px": null
+    },
+    {
+      "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "section": 1,
+      "selector": "body.aem-site.standard > div.container-body",
+      "px": 1920
+    },
+    {
+      "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "section": 2,
+      "selector": "body.aem-site.standard > div.iparys_inherited",
+      "px": null
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-11T09:08:29.454Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.cupra.com/es-es/",
+      "https://www.cupra.com/es-es/coches/raval",
+      "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+      "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+    ]
+  }
+}

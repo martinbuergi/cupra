@@ -1,0 +1,1 @@
+header contract: CAPPED at this stage — 3 counted rounds, closed by accept-residual: 2 header-contract error(s) classed (2 instrument) in stardust/chrome/header-decisions.json

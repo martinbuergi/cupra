@@ -1,0 +1,10 @@
+<svg viewBox="0 0 24 24" fill="#fafafa" xmlns="http://www.w3.org/2000/svg">
+    <g clip-path="url(#clip0_4130_2083)">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M20.9054 11.3649C21.3905 11.6493 21.3905 12.3506 20.9054 12.635L7.10838 20.7229C6.61765 21.0106 6 20.6567 6 20.0879L6 3.91209C6 3.34327 6.61765 2.98938 7.10838 3.27705L20.9054 11.3649ZM20.0113 12L7 4.37267L7 19.6273L20.0113 12Z" class="ds-icon-color"/>
+    </g>
+    <defs>
+        <clipPath id="clip0_4130_2083">
+            <rect width="24" height="24" class="ds-icon-color"/>
+        </clipPath>
+    </defs>
+</svg>

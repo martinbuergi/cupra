@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.cupra.com/es-es/coches/raval (live side from cache stardust/replica/gates/es-es-coches-raval-1440/chrome-live.json, probed 2026-12-11T10:39:44.567Z — delete the file to re-probe)
+  build: http://localhost:8791/es-es-coches-raval-proposed.html
+
+■ header: ✓ parity — 3 paired of 3/3 texts, 1/1 icons
+  region live:  header.cmp-global-top — outermost <header>, box 0,0 1440×96; selector body > div:nth-of-type(3) > div > div:nth-of-type(6) > div > header
+  region build: header.site-header — outermost <header>, box 0,0 1440×96; selector body > div:nth-of-type(1) > header
+
+■ footer: ✓ parity — 66 paired of 66/66 texts, 1/1 icons
+  region live:  footer.cmp-global-footer.section — outermost <footer>, box 0,25265 1440×1020; selector body > div:nth-of-type(6) > div > footer
+  region build: footer.site-footer — outermost <footer>, box 0,25265 1440×1020; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

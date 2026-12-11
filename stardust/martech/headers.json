@@ -1,0 +1,13 @@
+{
+ "cache-control": "max-age=86400",
+ "content-security-policy": "frame-ancestors https://calculadoramantenimiento.cupraofficial.es 'self'",
+ "strict-transport-security": "max-age=31536000; includeSubdomains;",
+ "x-content-type-options": "nosniff",
+ "x-frame-options": "SAMEORIGIN",
+ "x-req-uri": "/es-es/",
+ "x-rewrite": "/es-es/",
+ "x-served-by": "cache-bur-kbur8200050-BUR",
+ "x-timer": "S1796928681.933227,VS0,VS0,VE1898",
+ "x-vhost": "publish",
+ "x-xss-protection": "1; mode=block"
+}

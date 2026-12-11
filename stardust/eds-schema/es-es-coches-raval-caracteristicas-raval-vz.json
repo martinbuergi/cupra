@@ -1,0 +1,443 @@
+{
+ "source": "http://localhost:3000/stardust/migrated/es-es/coches/raval/caracteristicas-raval-vz/index.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Volver"
+    },
+    {
+     "role": "eyebrow",
+     "order": 1,
+     "text": "CUPRA RAVAL VZ"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "El más potente y completo, diseñado para destacar."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Potencia máx:"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "166 kW (226 CV)¹"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Motor:"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Eléctrico"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Autonomía:"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Hasta 440⁵"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "km²"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.mstats__item",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "2",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "ASPECTOS DESTACADOS"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Llantas de aleación de 48 cm (19'')"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Asientos Bucket con tapicería Dinamica"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Pantalla de 32,8 cm (12,9\")"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Faros Matrix LED con función de ceremonia³"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "DCC Sport y eLSD"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Edge Pack incluido de serie"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "ELÉCTRICO"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Batería de 52 kWh (166 kW) - 226 CV¹ (automático)"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "Propulsión"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Aceleración (0-100 km/h):"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "6.8"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "s"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Pot. máx.:"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "226"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "CV¹ (166 kW)"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Vel. máx.:"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "175"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "km/h"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Carga CC:"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "24"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "min⁴"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Auton. eléctr.:"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "440⁵- 379"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "km"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Par máx.:"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "290"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Nm"
+    },
+    {
+     "role": "heading",
+     "order": 28,
+     "text": "DIMENSIONES"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Descubre las dimensiones del CUPRA Raval."
+    },
+    {
+     "role": "heading",
+     "order": 30,
+     "text": "DIMENSIONES"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Proporciones perfectas, con un espacio generoso."
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Longitud"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "4.046"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "mm"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Anchura"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "1.784"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "mm"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Altura"
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "1.514"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "mm"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "Capacidad del maletero"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "441"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "L"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "Asientos"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "5"
+    },
+    {
+     "role": "cta",
+     "order": 46,
+     "text": "CONFIGÚRALO",
+     "href": "../../../../es-es/carshop/w/trim/index.html?id=ePl9IIpVw_Cws2OQj6efq653sKEziucdfXzAgpau-ob67pHOkUAEi2YsoeJmaKJg4WLgCpR1MzVTAAF3PyDH3U_Xz9hFN9DQBcQJMHYEIqXYWgBiViSC&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "heading",
+     "order": 47,
+     "text": "¿Y AHORA QUÉ?"
+    },
+    {
+     "role": "cta",
+     "order": 48,
+     "text": "CONCESIONARIOS",
+     "href": "../../../../es-es/red/index.html"
+    },
+    {
+     "role": "cta",
+     "order": 49,
+     "text": "VER OFERTAS",
+     "href": "../../../../es-es/ofertas/index.html?model=raval"
+    },
+    {
+     "role": "cta",
+     "order": 50,
+     "text": "CONFIGÚRALO",
+     "href": "../../../../es-es/carshop/w/trim/index.html?id=ePl9IIpVw_Cws2OQj6efq653sKEziucdfXzAgpau-ob67pHOkUAEi2YsoeJmaKJg4WLgCpR1MzVTAAF3PyDH3U_Xz9hFN9DQBcQJMHYEIqXYWgBiViSC&carline=CARLINE-GROUP-KS1"
+    },
+    {
+     "role": "cta",
+     "order": 51,
+     "text": "ASISTENCIA",
+     "href": "../../../../es-es/contacto/index.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 11,
+   "repeats": [
+    {
+     "unitSelector": "LI.ficons__item",
+     "count": 6,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.mstats__item",
+     "count": 6,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DL.dims__item",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "LI.short__item",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "3",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Los datos técnicos que se muestran son meramente orientativos y pueden variar. La potencia disponible (kW) y la aceleración del vehículo dependen siempre del nivel de carga de la batería y de su temperatura. Las imágenes se utilizan únicamente con fines ilustrativos e informativos y pueden no coincidir con el modelo de serie."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Las especificaciones del motor varían por país. Consulta la etiqueta de eficiencia energética de cada motor según la normativa local."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Los valores indicados provienen de la homologación del modelo seleccionado, de conformidad con el Reglamento(UE) 2018/858."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "¹ Potencia máxima conforme a UN GTR n.º 21, disponible durante máx. 30 segundos."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "² La autonomía de tu vehículo variará en función de una serie de factores, como la ruta, las condiciones meteorológicas, la carga (ocupantes+equipaje), la antigüedad y el estado de la batería, el equipamiento opcional (llantas, neumáticos, etc.), el uso de sistemas periféricos que consumen energía, como calefacción, aire acondicionado y asientos calefactados, así como tu estilo de conducción. La autonomía indicada se ha calculado de conformidad con las normas WLTP, que establecen las condiciones de ensayo aplicables a todos los fabricantes de automóviles para garantizar la capacidad de comparación de estos ensayos para todos los vehículos."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "³ Disponible solo como paquete opcional."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "⁴ Valor estimado considerando una carga de entre el 10 y el 80 % utilizando una corriente continua de 105 kW para la batería de 52 kWh. El tiempo de carga de tu vehículo puede variar en función de varios factores, entre los que se incluyen las condiciones meteorológicas, la antigüedad y el estado de la batería. En consecuencia, el tiempo de carga indicado no debe interpretarse como una medida exacta, sino como una estimación general. Esta información tiene un carácter meramente orientativo y no constituye una garantía del rendimiento de la carga."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "⁵ Autonomía eléctrica de hasta 440 km disponible solo con neumáticos con etiqueta A."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 8,
+   "repeats": []
+  }
+ ]
+}

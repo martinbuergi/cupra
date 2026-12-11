@@ -1,0 +1,93 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/es-es-coches-raval-360/diff-iter1.png",
+    "json": "stardust/replica/gates/es-es-coches-raval-360/pixel-iter1.json",
+    "pct": 2.72,
+    "alignedPct": 1.78,
+    "alignedUsed": true,
+    "totalShift": 14,
+    "steps": [
+      {
+        "y": 15411,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 20703,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 21085,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 21610,
+        "shift": 1,
+        "cumulative": 0
+      },
+      {
+        "y": 22824,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 23410,
+        "shift": -2,
+        "cumulative": -4
+      },
+      {
+        "y": 23884,
+        "shift": -2,
+        "cumulative": -6
+      },
+      {
+        "y": 24582,
+        "shift": -2,
+        "cumulative": -8
+      },
+      {
+        "y": 25441,
+        "shift": -2,
+        "cumulative": -10
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 56,
+    "noiseFloor": 0,
+    "reason": "offsets: 9 step(s), 14px total — −1px at y=15411, +1px at y=20703, −1px at y=21085, +1px at y=21610, −2px at y=22824, −2px at y=23410, … 3 more (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-11T10:56:26.230Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "14792:56"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-360/clip-iter1.txt"
+    }
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-11T12:12:36.136Z"
+}

@@ -1,0 +1,126 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "mosaic",
+  "title": "Mosaic",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".mosaic-top",
+      "description": "Title (the page h1) + lede."
+    },
+    {
+      "part": "chips",
+      "selector": ".chips",
+      "description": "Topic chips under 1024px, first selected."
+    },
+    {
+      "part": "grid",
+      "selector": ".mosaic-grid",
+      "description": "Calculator card + four image cards (layout-5)."
+    },
+    {
+      "part": "calc",
+      "selector": ".mcard-calc",
+      "description": "Savings calculator snapshot: label, amount, car, selects, button."
+    },
+    {
+      "part": "card",
+      "selector": ".mcard-img",
+      "description": "Image card with a glass panel: title + arrow link.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "head"
+    },
+    {
+      "name": "lede",
+      "type": "richtext",
+      "part": "head"
+    },
+    {
+      "name": "chips",
+      "type": "list",
+      "part": "chips",
+      "of": [
+        {
+          "name": "chip",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "calc-label",
+      "type": "text",
+      "part": "calc"
+    },
+    {
+      "name": "calc-amount",
+      "type": "richtext",
+      "part": "calc"
+    },
+    {
+      "name": "calc-image",
+      "type": "image",
+      "part": "calc"
+    },
+    {
+      "name": "calc-mobile-image",
+      "type": "image",
+      "part": "calc"
+    },
+    {
+      "name": "calc-selects",
+      "type": "list",
+      "part": "calc",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "value",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "calc-cta",
+      "type": "link",
+      "part": "calc"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "part": "card",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

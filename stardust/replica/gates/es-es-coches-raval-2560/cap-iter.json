@@ -1,0 +1,670 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-11T12:25:30.316Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.cupra.com/es-es/coches/raval",
+      "http://localhost:8791/es-es-coches-raval-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.cupra.com/es-es/coches/raval",
+    "http://localhost:8791/es-es-coches-raval-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.aem-site.cw > div.container-body.smooth-scroll-JS",
+      "isBody": false,
+      "leaves": 214,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.cw-hero.base-container > section.cmp-cw-hero.cmp-cw-hero--type-video > div.cmp-cw-hero__curtain > div.cmp-cw-hero__container",
+        "tier": 4,
+        "share": 0.05,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 575,
+        "via": "max-width",
+        "selector": "section.cmp-cw-hero.cmp-cw-hero--type-video > div.cmp-cw-hero__curtain > div.cmp-cw-hero__container > div.cmp-cw-hero__wrapper",
+        "tier": 5,
+        "share": 0.05,
+        "section": 1,
+        "w1": 575,
+        "maxWidth": "575px"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.cmp-cw-hero__wrapper > div.cmp-cw-hero__top > h1.cmp-cw-hero__seo-block > span.ds-typography.ds-typography--variant-display",
+        "tier": 8,
+        "share": 0,
+        "section": 1,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 292,
+        "via": "fixed",
+        "selector": "div.cmp-cw-hero__wrapper > div.cmp-cw-hero__bottom > div.cmp-cw-hero__buttons > div.cta.cmp-cw-hero__cta",
+        "tier": 8,
+        "share": 0,
+        "section": 1,
+        "w1": 292,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div.cmp-cw-hero__buttons > div.cta.cmp-cw-hero__cta > ds-button.ds-cmp.button-JS > a",
+        "tier": 10,
+        "share": 0,
+        "section": 1,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 267,
+        "via": "fixed",
+        "selector": "div.cmp-cw-hero__wrapper > div.cmp-cw-hero__bottom > div.cmp-cw-hero__buttons > div.cta.cmp-cw-hero__cta",
+        "tier": 8,
+        "share": 0,
+        "section": 1,
+        "w1": 267,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.pin-spacer > section.cmp-cc-lite.cmp-cc-lite--raval > div.cmp-cc-lite__wrapper > div.cmp-cc-lite__container.cmp-cc-lite__v2-container",
+        "tier": 5,
+        "share": 0.04,
+        "section": 3,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 650,
+        "via": "max-width",
+        "selector": "div.cmp-cc-lite__wrapper > div.cmp-cc-lite__container.cmp-cc-lite__v2-container > div.cmp-cc-lite__info > div.cmp-cc-lite__v2-texts",
+        "tier": 7,
+        "share": 0.01,
+        "section": 3,
+        "w1": 650,
+        "maxWidth": "650px"
+      },
+      {
+        "kind": "module",
+        "px": 406,
+        "via": "other",
+        "selector": "div.cmp-cc-lite-pickers__bottom > div.cta > ds-button.ds-cmp.button-JS > a",
+        "tier": 10,
+        "share": 0,
+        "section": 3,
+        "w1": 272,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.trim-table.base-container > section.cmp-trim-table > div.cmp-trim-table__container",
+        "tier": 5,
+        "share": 0.14,
+        "section": 4,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1306,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.slide-cards-center-click.aem-GridColumn > section.cmp-slide-cards-center-click > div",
+        "tier": 5,
+        "share": 0.17,
+        "section": 4,
+        "w1": 1218,
+        "maxWidth": "1306px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.horizontal-scroll-cards.base-container > div.pin-spacer > section.cmp-horizontal-scroll-cards.is-large-screen-height > div.mod__video-poster",
+        "tier": 6,
+        "share": 0.08,
+        "section": 4,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.engine-dimensions.base-container > section.cmp-engine-dimensions.cmp-engine-dimensions--default > div",
+        "tier": 5,
+        "share": 0.09,
+        "section": 4,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.engine-summary.base-container > section.cmp-engine-summary > div.cmp-engine-summary__container",
+        "tier": 5,
+        "share": 0.1,
+        "section": 4,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.responsivegrid > div.aem-Grid.aem-Grid--12 > div.specs-cards.base-container > div.cmp-specs-cards",
+        "tier": 4,
+        "share": 0.1,
+        "section": 4,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 511,
+        "via": "other",
+        "selector": "div.cmp-specs-cards__cards.cmp-specs-cards__swiper-content > div.aem-Grid.aem-Grid--12 > article.cmp-specs-cards-card.aem-GridColumn > div.videoBackground-v2.video-v2",
+        "tier": 9,
+        "share": 0,
+        "section": 4,
+        "w1": 549,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 608,
+        "via": "other",
+        "selector": "div.cmp-specs-cards__cards.cmp-specs-cards__swiper-content > div.aem-Grid.aem-Grid--12 > article.cmp-specs-cards-card.aem-GridColumn > div.videoBackground-v2.video-v2",
+        "tier": 9,
+        "share": 0,
+        "section": 4,
+        "w1": 549,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "other",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.my-cupra-app.base-container > section.cmp-my-cupra-app > div.pin-spacer",
+        "tier": 5,
+        "share": 0.02,
+        "section": 4,
+        "w1": 1440,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.content-media.base-container > section.cmp-content-media.cmp-content-media--left > div.cmp-content-media__container",
+        "tier": 5,
+        "share": 0.02,
+        "section": 4,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 936,
+        "via": "max-width",
+        "selector": "div.content-media.base-container > section.cmp-content-media.cmp-content-media--left > div.cmp-content-media__container > div.cmp-content-media__media",
+        "tier": 6,
+        "share": 0,
+        "section": 4,
+        "w1": 705,
+        "maxWidth": "936px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.shortcuts-links.base-container > section.cmp-shortcuts-links > div.cmp-shortcuts-links__container",
+        "tier": 5,
+        "share": 0.02,
+        "section": 4,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.aem-site.cw > div.container-body.smooth-scroll-JS > div.anchor-nav.base-container",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body.aem-site.cw > div.container-body.smooth-scroll-JS > div.cw-hero.base-container",
+        "px": 1920,
+        "capSelector": "div.cw-hero.base-container > section.cmp-cw-hero.cmp-cw-hero--type-video > div.cmp-cw-hero__curtain > div.cmp-cw-hero__container"
+      },
+      {
+        "index": 2,
+        "selector": "body.aem-site.cw > div.container-body.smooth-scroll-JS > div.scrollytelling.base-container",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "body.aem-site.cw > div.container-body.smooth-scroll-JS > div.cc-lite.base-container",
+        "px": 1920,
+        "capSelector": "div.pin-spacer > section.cmp-cc-lite.cmp-cc-lite--raval > div.cmp-cc-lite__wrapper > div.cmp-cc-lite__container.cmp-cc-lite__v2-container"
+      },
+      {
+        "index": 4,
+        "selector": "body.aem-site.cw > div.container-body.smooth-scroll-JS > div.responsivegrid",
+        "px": 1920,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.trim-table.base-container > section.cmp-trim-table > div.cmp-trim-table__container"
+      },
+      {
+        "index": 5,
+        "selector": "body.aem-site.cw > div.container-body.smooth-scroll-JS > div.disclaimer",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1920,
+    "contentFrom": "module",
+    "maxCap": 1920,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 185
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.bg-raval",
+      "isBody": true,
+      "leaves": 296,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "body.bg-raval > div.container-body > section.cwhero > div.shell.cwhero__container",
+        "tier": 3,
+        "share": 0.04,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 575,
+        "via": "max-width",
+        "selector": "div.container-body > section.cwhero > div.shell.cwhero__container > div.cwhero__wrapper",
+        "tier": 4,
+        "share": 0.03,
+        "section": 1,
+        "w1": 575,
+        "maxWidth": "575px"
+      },
+      {
+        "kind": "module",
+        "px": 331,
+        "via": "fixed",
+        "selector": "div.shell.cwhero__container > div.cwhero__wrapper > h1.cwhero__title > span.cwhero__name",
+        "tier": 6,
+        "share": 0,
+        "section": 1,
+        "w1": 331,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 292,
+        "via": "fixed",
+        "selector": "div.shell.cwhero__container > div.cwhero__wrapper > div.cwhero__bottom > div.cwhero__cta.btn",
+        "tier": 6,
+        "share": 0,
+        "section": 1,
+        "w1": 292,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div.cwhero__wrapper > div.cwhero__bottom > div.cwhero__cta.btn > a",
+        "tier": 7,
+        "share": 0,
+        "section": 1,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 267,
+        "via": "fixed",
+        "selector": "div.shell.cwhero__container > div.cwhero__wrapper > div.cwhero__bottom > div.cwhero__cta.btn",
+        "tier": 6,
+        "share": 0,
+        "section": 1,
+        "w1": 267,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body > div.cclite-pin > section.cclite > div.shell.cclite__container",
+        "tier": 4,
+        "share": 0.03,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 650,
+        "via": "max-width",
+        "selector": "section.cclite > div.shell.cclite__container > div.cclite__info > div.cclite__texts",
+        "tier": 6,
+        "share": 0.01,
+        "section": 1,
+        "w1": 650,
+        "maxWidth": "650px"
+      },
+      {
+        "kind": "module",
+        "px": 346,
+        "via": "fixed",
+        "selector": "div.cclite-pin > section.cclite > div.shell.cclite__container > div.pickers",
+        "tier": 5,
+        "share": 0.02,
+        "section": 1,
+        "w1": 346,
+        "maxWidth": "100%"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.trims > div.shell",
+        "tier": 4,
+        "share": 0.1,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1138,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.abt > div.abt__inner",
+        "tier": 4,
+        "share": 0.13,
+        "section": 1,
+        "w1": 1138,
+        "maxWidth": "1138px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.responsivegrid > div.hscroll-pin > section.hscroll > div.shell.hscroll__container",
+        "tier": 5,
+        "share": 0.06,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 548,
+        "via": "fixed",
+        "selector": "div.shell.hscroll__container > div.hscroll__list > div.hscroll__track > article.hcard.hcard--cta",
+        "tier": 8,
+        "share": 0.01,
+        "section": 1,
+        "w1": 548,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 548,
+        "via": "fixed",
+        "selector": "div.shell.hscroll__container > div.hscroll__list > div.hscroll__track > article.hcard.hcard--cta",
+        "tier": 8,
+        "share": 0.01,
+        "section": 1,
+        "w1": 548,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 548,
+        "via": "fixed",
+        "selector": "div.shell.hscroll__container > div.hscroll__list > div.hscroll__track > article.hcard.hcard--cta",
+        "tier": 8,
+        "share": 0.01,
+        "section": 1,
+        "w1": 548,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 548,
+        "via": "fixed",
+        "selector": "div.shell.hscroll__container > div.hscroll__list > div.hscroll__track > article.hcard.hcard--cta",
+        "tier": 8,
+        "share": 0.01,
+        "section": 1,
+        "w1": 548,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 548,
+        "via": "fixed",
+        "selector": "div.shell.hscroll__container > div.hscroll__list > div.hscroll__track > article.hcard",
+        "tier": 8,
+        "share": 0.01,
+        "section": 1,
+        "w1": 548,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 548,
+        "via": "fixed",
+        "selector": "div.shell.hscroll__container > div.hscroll__list > div.hscroll__track > article.hcard",
+        "tier": 8,
+        "share": 0.01,
+        "section": 1,
+        "w1": 548,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.dims > div.shell",
+        "tier": 4,
+        "share": 0.06,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.esum > div.shell",
+        "tier": 4,
+        "share": 0.07,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.responsivegrid > section.mca > div.mca__pin > div.shell.mca__container",
+        "tier": 5,
+        "share": 0.02,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "body.bg-raval > div.container-body > div.responsivegrid > section.cmedia",
+        "tier": 3,
+        "share": 0.01,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 705,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.cmedia > div.cmedia__media",
+        "tier": 4,
+        "share": 0,
+        "section": 1,
+        "w1": 705,
+        "maxWidth": "705px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.short > div.shell.short__container",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "body.bg-raval > div.container-body > section.rdisc > div.rdisc__item.is-in",
+        "tier": 3,
+        "share": 0.02,
+        "section": 1,
+        "w1": 1400,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "body.bg-raval > div.container-body > section.rdisc > div.rdisc__item.is-in",
+        "tier": 3,
+        "share": 0.02,
+        "section": 1,
+        "w1": 1400,
+        "maxWidth": "1920px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.bg-raval > div.site-chrome",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "body.bg-raval > div.container-body",
+        "px": 1920,
+        "capSelector": "body.bg-raval > div.container-body > section.cwhero > div.shell.cwhero__container"
+      },
+      {
+        "index": 2,
+        "selector": "body.bg-raval > footer.site-footer",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1920,
+    "contentFrom": "module",
+    "maxCap": 1920,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 176
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1920px = build 1920px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 6 vs build 3 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/6",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/6",
+        "detail": "1920px = 1920px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/6",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/es-es-coches-raval-2560/cap-iter.json"
+}

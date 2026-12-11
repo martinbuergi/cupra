@@ -1,0 +1,94 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-11T13:23:16.333Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 7,
+   "offPage": 22,
+   "textNodes": 204,
+   "controls": 95,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hero__cars",
+    "path": "div.hero__cars > div.hero__cars-track > div.hero-car > p.hero-car__text",
+    "text": "tavascan",
+    "cutMin": 64,
+    "cutMax": 64
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "h3.offer-card__title",
+    "path": "div.offers__track > div.offer-card > div.offer-card__content > h3.offer-card__title",
+    "text": "ofertas de coches eléctricos",
+    "cutMin": 259,
+    "cutMax": 259
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offer-card__text",
+    "path": "div.offer-card > div.offer-card__content > div.offer-card__text > p",
+    "text": "una inspiración para quienes buscan emociones fuertes.",
+    "cutMin": 293,
+    "cutMax": 293
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offers__pin",
+    "path": "div.offer-card > div.offer-card__content > span.btn.btn--primary > a",
+    "text": "descubre la selección",
+    "cutMin": 124,
+    "cutMax": 124
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offers__pin",
+    "path": "div.offer-card > div.offer-card__content > span.btn.btn--primary > a",
+    "text": "descubre la selección",
+    "cutMin": 124,
+    "cutMax": 124
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.universe__rail",
+    "path": "div.universe__rail > div.universe__track.is-moving > div.ucard > a.ucard__link",
+    "text": "pádel",
+    "cutMin": 226,
+    "cutMax": 226
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.universe__rail",
+    "path": "div.universe__track.is-moving > div.ucard > a.ucard__link > h3.ucard__title",
+    "text": "pádel",
+    "cutMin": 11,
+    "cutMax": 11
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

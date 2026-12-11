@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-11T09:52:28.297Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-11T10:01:05.237Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-11T10:20:13.681Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-11T10:27:17.993Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "iter5",
+          "at": "2026-12-11T10:28:34.191Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "iter6",
+          "at": "2026-12-11T10:30:09.175Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "iter7",
+          "at": "2026-12-11T10:31:33.488Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-11T14-59-03-625Z",
+          "at": "2026-12-11T15:02:10.493Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-11T15-07-48-718Z",
+          "at": "2026-12-11T15:09:14.907Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T15-54-13-893Z",
+          "at": "2026-12-11T15:56:37.245Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T15-56-47-640Z",
+          "at": "2026-12-11T15:59:14.925Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T16-06-56-818Z",
+          "at": "2026-12-11T16:09:11.068Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T16-57-41-382Z",
+          "at": "2026-12-11T17:00:09.864Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

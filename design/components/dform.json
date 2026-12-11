@@ -1,0 +1,38 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "dform",
+  "title": "Multi-step lead form",
+  "anatomy": [
+    { "part": "head", "selector": ".dform-top", "description": "Pretitle h2." },
+    { "part": "title", "selector": ".dform-title-box", "description": "Title h2." },
+    { "part": "stepper", "selector": ".dform-info", "description": "Step name, n/N and progress bars; sticks to the top on scroll." },
+    { "part": "steps", "selector": ".dform-content", "description": "One step visible, the others collapsed in place." },
+    { "part": "fieldset", "selector": ".dform-fieldset", "description": "Title + control (options, select, inputs, consent, dealer list); dimmed until the previous one is complete." },
+    { "part": "buttons", "selector": ".dform-bottom", "description": "Back (secondary) and next / submit (primary)." },
+    { "part": "panels", "selector": ".dform-confirm", "description": "Post-submit confirmation, thanks and error panels (hidden until a backend is connected)." }
+  ],
+  "properties": [
+    { "name": "heading", "type": "richtext", "required": true, "part": "head", "description": "Row 'Heading': pretitle h2 then title h2." },
+    {
+      "name": "steps", "type": "list", "required": true, "part": "stepper",
+      "description": "Row 'Steps': ordered list of step names.",
+      "of": [ { "name": "step", "type": "text" } ]
+    },
+    {
+      "name": "fields", "type": "list", "part": "fieldset",
+      "description": "Rows: config cell '<Type> <name> [flags]' (Options, Select, Inputs, Consent, Group, Dealers, Hidden, Note, Step, Buttons) + content cell (title, label, list, error, notes).",
+      "of": [ { "name": "field", "type": "richtext" } ]
+    },
+    {
+      "name": "buttons", "type": "list", "part": "buttons",
+      "description": "Row 'Buttons [back-hidden] [next-disabled] [submit]': back label, next label.",
+      "of": [ { "name": "label", "type": "text" } ]
+    },
+    {
+      "name": "panels", "type": "list", "part": "panels",
+      "description": "Rows 'Confirmation', 'Thanks', 'Error': headings (em = form-field token), text, CTAs.",
+      "of": [ { "name": "panel", "type": "richtext" } ]
+    }
+  ],
+  "looks": [ { "name": "default" } ]
+}

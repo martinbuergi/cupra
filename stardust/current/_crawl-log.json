@@ -1,0 +1,3950 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 7,
+    "selection": "pages",
+    "max": 25,
+    "concurrency": 3,
+    "userChoice": "explicit --pages list of 7 URLs (replica hands-off scope); sitemap/BFS discovery not run; --prep cap lift does not widen an explicit --pages list",
+    "filteredAsJunk": []
+  },
+  "consent": {
+    "method": "auto: #onetrust-accept-btn-handler (shared acceptConsent) + second pass after settle + --consent-overlays prune"
+  },
+  "favicon": {
+    "url": "https://www.cupra.com/etc/designs/cupra/favicon.ico",
+    "path": "stardust/current/assets/favicon.ico",
+    "method": "link[rel=icon] fetched in Phase 3 (crawler probe missed it)"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 180000
+  },
+  "captureGaps": {
+    "roots": [
+      {
+        "root": "/en",
+        "slug": "en",
+        "linked": 82,
+        "uncaptured": [
+          "/en/about-us/integrity-compliance",
+          "/en/accessibility",
+          "/en/brand",
+          "/en/brand/about-us/about-cupra",
+          "/en/brand/cupra-music/cupra-raval",
+          "/en/brand/cupra-official-car-movistar-team",
+          "/en/brand/news/cars/cupra-darkrebel-world-premiere",
+          "/en/brand/racing",
+          "/en/brand/racing/cupra-formula-e/kiro-formula-e",
+          "/en/brand/tribe/cupra-tindaya-showcar-iaa-mobility-2025",
+          "/en/brand/tribe/fcb",
+          "/en/brand/world-premiere-cupra-raval-custom-abt-pack",
+          "/en/cars",
+          "/en/cars/ateca",
+          "/en/cars/born",
+          "/en/cars/certified-used-cars",
+          "/en/cars/formentor",
+          "/en/cars/leon",
+          "/en/cars/leon-sportstourer",
+          "/en/cars/leon-vz-tcr",
+          "/en/cars/race-cars/e-racer",
+          "/en/cars/raval",
+          "/en/cars/tavascan",
+          "/en/cars/terramar",
+          "/en/concept-cars/tavascan-extreme-e",
+          "/en/concept-cars/urbanrebel-racing",
+          "/en/cupra-business-mobility",
+          "/en/cupra-careers",
+          "/en/cupra-design-house",
+          "/en/cupra-for-business",
+          "/en/customer-support",
+          "/en/electric-and-hybrid",
+          "/en/electric-and-hybrid/autonomy-calculator",
+          "/en/electric-and-hybrid/benefits-buying-electric-car",
+          "/en/electric-and-hybrid/charging-at-home",
+          "/en/electric-and-hybrid/charging-tariffs",
+          "/en/electric-and-hybrid/ev-route-planner",
+          "/en/electric-and-hybrid/how-cold-weather-affect-electric-car-battery",
+          "/en/electric-and-hybrid/how-to-sign-up-for-charging-tariff",
+          "/en/electric-and-hybrid/public-charging",
+          "/en/electric-and-hybrid/savings-calculator",
+          "/en/electric-and-hybrid/tips",
+          "/en/electric-and-hybrid/what-is-battery-electric-vehicle-bev",
+          "/en/electric-and-hybrid/what-is-plug-in-hybrid-phev",
+          "/en/eu-data-act",
+          "/en/faqs",
+          "/en/finance",
+          "/en/finance/auto-credit",
+          "/en/finance/classical-credit",
+          "/en/finance/operating-lease",
+          "/en/legal-note",
+          "/en/legal-note/adas-privacy-policy",
+          "/en/legal-note/cookie-policy",
+          "/en/legal-note/environmental-policy",
+          "/en/owners",
+          "/en/owners/assistance-and-support",
+          "/en/owners/bluetooth-compatibility",
+          "/en/owners/car-accessories",
+          "/en/owners/car-information",
+          "/en/owners/car-tips-and-guides",
+          "/en/owners/car-warranty",
+          "/en/owners/cupra-car-insurance",
+          "/en/owners/cupra-car-manuals",
+          "/en/owners/cupra-connect",
+          "/en/owners/cupra-service",
+          "/en/owners/cupra-tribe-membership",
+          "/en/owners/navigation-map-updates",
+          "/en/owners/ota-updates",
+          "/en/owners/recall-roofbox",
+          "/en/owners/rescue-sheets",
+          "/en/owners/roadside-assistance",
+          "/en/owners/technical-support/2g-3g-network-shutdown",
+          "/en/owners/technical-support/ac-refrigerant",
+          "/en/owners/technical-support/declarations-of-conformity",
+          "/en/owners/technical-support/end-of-life-vehicles",
+          "/en/owners/technical-support/packaging-regulation",
+          "/en/owners/technical-support/rescue-guides",
+          "/en/privacy-policy",
+          "/en/services/cupra-master",
+          "/en/services/cupra-specialists",
+          "/en/services/financial-services",
+          "/en/whistleblower-channels"
+        ]
+      },
+      {
+        "root": "/es-es",
+        "slug": "es-es",
+        "linked": 97,
+        "uncaptured": [
+          "/es-es/canales-de-denuncia",
+          "/es-es/canarias",
+          "/es-es/carshop/w/model",
+          "/es-es/charge-for-good",
+          "/es-es/coches",
+          "/es-es/coches-cupra",
+          "/es-es/coches/ateca",
+          "/es-es/coches/born",
+          "/es-es/coches/coches-ocasion-certificados",
+          "/es-es/coches/formentor",
+          "/es-es/coches/leon",
+          "/es-es/coches/leon-e-racer",
+          "/es-es/coches/leon-sportstourer",
+          "/es-es/coches/leon-vz-tcr",
+          "/es-es/coches/tavascan",
+          "/es-es/coches/terramar",
+          "/es-es/concept-cars",
+          "/es-es/concept-cars/tavascan-extrem-e",
+          "/es-es/concept-cars/urbanrebel-racing",
+          "/es-es/configurador/w/model",
+          "/es-es/contacto",
+          "/es-es/cupra-design-house",
+          "/es-es/cupra-for-business",
+          "/es-es/cupra-sound-makers",
+          "/es-es/eu-data-act",
+          "/es-es/faqs",
+          "/es-es/formulario/mantenme-informado",
+          "/es-es/hibridos-y-electricos",
+          "/es-es/hibridos-y-electricos/calculadora-ahorro",
+          "/es-es/hibridos-y-electricos/calculadora-autonomia",
+          "/es-es/hibridos-y-electricos/calculadora-tiempos-carga",
+          "/es-es/hibridos-y-electricos/carga-en-casa",
+          "/es-es/hibridos-y-electricos/carga-publica",
+          "/es-es/hibridos-y-electricos/coches-hibridos-enchufables-cupra",
+          "/es-es/hibridos-y-electricos/incentivos-y-beneficios",
+          "/es-es/hibridos-y-electricos/incentivos-y-beneficios/plan-auto-plus",
+          "/es-es/hibridos-y-electricos/tarifas-recarga",
+          "/es-es/hibridos-y-electricos/tips",
+          "/es-es/integridad-compliance",
+          "/es-es/localizador-stock",
+          "/es-es/nota-legal",
+          "/es-es/nota-legal/accesibilidad",
+          "/es-es/nota-legal/politica-ambiental",
+          "/es-es/nota-legal/politica-cookies",
+          "/es-es/nota-legal/politica-privacidad-adas",
+          "/es-es/ofertas",
+          "/es-es/ofertas-born",
+          "/es-es/ofertas-formentor",
+          "/es-es/ofertas-leon",
+          "/es-es/ofertas-leon-sportstourer",
+          "/es-es/ofertas-raval",
+          "/es-es/ofertas-tavascan",
+          "/es-es/ofertas-terramar",
+          "/es-es/ofertas/cupra-born-140kw-190cv-59kwh",
+          "/es-es/ofertas/cupra-raval-endurance-155kw-210cv-51-5kwh",
+          "/es-es/ofertas/cupra-tavascan-58kwh-140kw-190-cv",
+          "/es-es/politica-privacidad",
+          "/es-es/propietarios",
+          "/es-es/propietarios/accesorios-de-coche",
+          "/es-es/propietarios/actualizaciones-ota",
+          "/es-es/propietarios/asistencia-carretera-cupra",
+          "/es-es/propietarios/asistencia-y-atencion-cliente-cupra",
+          "/es-es/propietarios/compatibilidad-bluetooth",
+          "/es-es/propietarios/cupra-connect",
+          "/es-es/propietarios/garantias-de-coche",
+          "/es-es/propietarios/guias-y-consejos-coche",
+          "/es-es/propietarios/hojas-de-rescate",
+          "/es-es/propietarios/informacion-del-coche",
+          "/es-es/propietarios/long-drive",
+          "/es-es/propietarios/manuales-cupra",
+          "/es-es/propietarios/membresia-tribu-cupra",
+          "/es-es/propietarios/ofertas-posventa",
+          "/es-es/propietarios/red",
+          "/es-es/propietarios/seguro-coche-cupra",
+          "/es-es/propietarios/servicios-oficial-cupra",
+          "/es-es/propietarios/soporte-tecnico/vehiculos-fuera-de-uso",
+          "/es-es/red",
+          "/es-es/servicios-financieros",
+          "/es-es/servicios/servicios-financieros",
+          "/es-es/sobre-cupra",
+          "/es-es/trabaja-con-nosotros",
+          "/es-es/universo-cupra",
+          "/es-es/universo-cupra/lanzamiento-mundial-paquete-cupra-raval-custom-abt",
+          "/es-es/universo-cupra/musica",
+          "/es-es/universo-cupra/musica/cupra-raval-car-launch-event",
+          "/es-es/universo-cupra/musica/descubre-cupra-music",
+          "/es-es/universo-cupra/next-gen",
+          "/es-es/universo-cupra/next-gen/kings-league",
+          "/es-es/universo-cupra/noticias",
+          "/es-es/universo-cupra/noticias/coches/cupra-tindaya-showcar-iaa-mobility-2025",
+          "/es-es/universo-cupra/noticias/coches/el-cupra-darkrebel-desvelado-como-concept-car-en-la-volkswagen-group-night-durante-el-salon-iaa-de-munich",
+          "/es-es/universo-cupra/padel",
+          "/es-es/universo-cupra/patrocinios-y-colaboraciones/fc-barcelona",
+          "/es-es/universo-cupra/racing/formula-e",
+          "/es-es/universo-cupra/sobre-cupra/sobre-nosotros",
+          "/es-es/universo-cupra/tribu-cupra"
+        ]
+      }
+    ],
+    "detail": "uncaptured first-level targets: en 82, es-es 96"
+  },
+  "dynamicSurface": {
+    "pages": 7,
+    "pagesWithSameSiteData": 7,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 7,
+    "truncatedPages": 1,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/person-open-arms.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/person-open-arms.svg",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "seatsa.tt.omtrdc.net",
+        "path": "/rest/v1/delivery",
+        "query": [
+          "client",
+          "sessionId",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://seatsa.tt.omtrdc.net/rest/v1/delivery",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/019c5633-d615-7ff0-81c1-0dc5e2aa44fb/019c5633-d615-7ff0-81c1-0dc5e2aa44fb.json",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/data/methods.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.equalweb.com/assets/data/methods.json",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "_tu",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft",
+          "tid",
+          "tids"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/data/lang.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.equalweb.com/assets/data/lang.json",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/style/shadow_style.src.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.equalweb.com/style/shadow_style.src.css",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/style/btncolor.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.equalweb.com/style/btncolor.css",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/scripts/classManager.src.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/javascript",
+        "sameSite": false,
+        "example": "https://cdn.equalweb.com/assets/scripts/classManager.src.js",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/images/11.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": false,
+        "example": "https://cdn.equalweb.com/assets/images/11.svg",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "l.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://l.clarity.ms/collect",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/es-es.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/019d66d7-b110-73d1-8647-4a262184faee/019e967b-d70d-7d7f-9690-3c34d149ab26/es-es.json",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202605.1.0/assets/otCenterRounded.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202605.1.0/assets/otCenterRounded.json",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202605.1.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202605.1.0/assets/v2/otPcTab.json",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202605.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202605.1.0/assets/otCommonStyles.css",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/locale/es.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.equalweb.com/assets/locale/es.json",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "did",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gdid",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url",
+          "userId"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/rmkt/collect/814513056/",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_ee",
+          "_eu",
+          "_p",
+          "_s",
+          "_tu",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "ec_mode",
+          "ecid",
+          "en",
+          "ep.ads_data_redaction",
+          "ep.eVar108_dealer_name",
+          "ep.eVar10_brand",
+          "ep.eVar135_cta_label",
+          "ep.eVar150_eventName",
+          "ep.eVar188_transactionID",
+          "ep.eVar21_car_name",
+          "ep.eVar22_car_code",
+          "ep.eVar24_currency",
+          "ep.eVar27_market",
+          "ep.eVar47_car_wheels_code",
+          "ep.eVar48_car_fuel",
+          "ep.eVar54_car_exterior_color_code",
+          "ep.eVar55_car_interior_design_code",
+          "ep.eVar59_car_engine",
+          "ep.eVar5_full_url",
+          "ep.eVar82_linkURL",
+          "ep.eVar85_applicationType",
+          "ep.eVar86_applicationName",
+          "ep.eVar87_applicationStep",
+          "ep.eVar90_genericItemListOne",
+          "ep.eVar99_generic",
+          "ep.eVar9_page_name",
+          "ep.page_channel",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "uid",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://analytics.google.com/g/collect",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.googleadservices.com",
+        "path": "/pagead/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "category",
+          "cv",
+          "data",
+          "did",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "ga_uid",
+          "gap.last_label",
+          "gap.last_random",
+          "gcd",
+          "gcl_ctr",
+          "gcs",
+          "gdid",
+          "gtm",
+          "gtm_ee",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url",
+          "userId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://www.googleadservices.com/pagead/conversion/10992323325/",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.amazon-adsystem.com",
+        "path": "/aat/amzn.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/javascript",
+        "sameSite": false,
+        "example": "https://c.amazon-adsystem.com/aat/amzn.js",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "tr.outbrain.com",
+        "path": "/unifiedPixel",
+        "query": [
+          "au",
+          "bust",
+          "dl",
+          "g",
+          "marketerId",
+          "name",
+          "obApiVersion",
+          "obtpVersion",
+          "pRef",
+          "pld",
+          "referrer",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://tr.outbrain.com/unifiedPixel",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.amazon-adsystem.com",
+        "path": "/aat/allowlist/allowlist.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cm.teads.tv",
+        "path": "/v2/advertiser",
+        "query": [
+          "buyer_pixel_id",
+          "consent_checked",
+          "referer",
+          "tag_version",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cm.teads.tv/v2/advertiser",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "pixels.spotify.com",
+        "path": "/v1/config/{hash}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://pixels.spotify.com/v1/config/6649366f17c54751a44590fe44f5e435",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "pixels.spotify.com",
+        "path": "/v1/ingest",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://pixels.spotify.com/v1/ingest",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "p1.outbrain.com",
+        "path": "/v2/p/js/{n}/PAGE_VIEW/",
+        "query": [
+          "au",
+          "bust",
+          "dl",
+          "g",
+          "pRef",
+          "referrer",
+          "url_referer",
+          "zcptVersion",
+          "zemApiVersion",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://p1.outbrain.com/v2/p/js/59128/PAGE_VIEW/",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "alb.reddit.com",
+        "path": "/rp",
+        "query": [
+          "event",
+          "id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://alb.reddit.com/rp",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "events.newsroom.bi",
+        "path": "/ingest.php",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://events.newsroom.bi/ingest.php",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "p.teads.tv",
+        "path": "/obtr/unifiedPixel",
+        "query": [
+          "au",
+          "bust",
+          "cht",
+          "dl",
+          "marketerId",
+          "name",
+          "obApiVersion",
+          "pld",
+          "referrer",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://p.teads.tv/obtr/unifiedPixel",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "t.teads.tv",
+        "path": "/track",
+        "query": [
+          "action",
+          "buyer_pixel_id",
+          "cht",
+          "env",
+          "hasConsent",
+          "provider",
+          "referer",
+          "tag_version",
+          "user_session_id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://t.teads.tv/track",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "pips.taboola.com",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://pips.taboola.com/",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "mpc2-prod-23-is5qnl632q-ue.a.run.app",
+        "path": "/events",
+        "query": [
+          "cee"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://mpc2-prod-23-is5qnl632q-ue.a.run.app/events",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "events.newsroom.bi",
+        "path": "/data/rfv.php",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://events.newsroom.bi/data/rfv.php",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "insight.adsrvr.org",
+        "path": "/track/realtimeconversion",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://insight.adsrvr.org/track/realtimeconversion",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "c.az.contentsquare.net",
+        "path": "/pageview",
+        "query": [
+          "ct",
+          "cvarp",
+          "cvars",
+          "dh",
+          "dr",
+          "dw",
+          "ex",
+          "hd",
+          "la",
+          "pid",
+          "pn",
+          "pvt",
+          "sh",
+          "sn",
+          "sw",
+          "uc",
+          "url",
+          "uu",
+          "v",
+          "wh",
+          "ww"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://c.az.contentsquare.net/pageview",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cds.taboola.com",
+        "path": "/",
+        "query": [
+          "bnd",
+          "bndv",
+          "dc",
+          "mbl",
+          "ptf",
+          "uad",
+          "uid"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://cds.taboola.com/",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-right.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-right.svg",
+        "pages": 4,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-right-line.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-right-line.svg",
+        "pages": 4,
+        "examples": [
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus",
+          "es-es-coches-raval-caracteristicas-raval-endurance"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-down.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-down.svg",
+        "pages": 3,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/cross.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/cross.svg",
+        "pages": 3,
+        "examples": [
+          "en",
+          "es-es-coches-raval",
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-left-line.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-left-line.svg",
+        "pages": 3,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-plus",
+          "es-es-coches-raval-caracteristicas-raval-endurance",
+          "es-es-coches-raval-caracteristicas-raval-vz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/play.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/play.svg",
+        "pages": 3,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-plus",
+          "es-es-coches-raval-caracteristicas-raval-endurance",
+          "es-es-coches-raval-caracteristicas-raval-vz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/wheel.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/wheel.svg",
+        "pages": 3,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-plus",
+          "es-es-coches-raval-caracteristicas-raval-endurance",
+          "es-es-coches-raval-caracteristicas-raval-vz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/seat-front.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/seat-front.svg",
+        "pages": 3,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-plus",
+          "es-es-coches-raval-caracteristicas-raval-endurance",
+          "es-es-coches-raval-caracteristicas-raval-vz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/headlight.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/headlight.svg",
+        "pages": 3,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-plus",
+          "es-es-coches-raval-caracteristicas-raval-endurance",
+          "es-es-coches-raval-caracteristicas-raval-vz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "aax-eu.amazon-adsystem.com",
+        "path": "/s/iu3",
+        "query": [
+          "URL",
+          "carName",
+          "event",
+          "eventSource",
+          "pid",
+          "ts",
+          "uuid"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://aax-eu.amazon-adsystem.com/s/iu3",
+        "pages": 3,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-endurance",
+          "es-es-coches-raval-caracteristicas-raval-vz",
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/pause.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/pause.svg",
+        "pages": 2,
+        "examples": [
+          "en",
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/magnifying-glass.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/magnifying-glass.svg",
+        "pages": 2,
+        "examples": [
+          "en",
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "data.streamlit.io",
+        "path": "/metrics.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://data.streamlit.io/metrics.json",
+        "pages": 2,
+        "examples": [
+          "en",
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/check.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/check.svg",
+        "pages": 2,
+        "examples": [
+          "es-es-coches-raval",
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/logo-light.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/logo-light.svg",
+        "pages": 2,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-plus",
+          "es-es-coches-raval-caracteristicas-raval-endurance"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/ccm/s/collect",
+        "query": [
+          "auid",
+          "fmt",
+          "gtm"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/ccm/s/collect",
+        "pages": 2,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-vz",
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/consent/019c5633-d615-7ff0-81c1-0dc5e2aa44fb/42c4d288-1565-4676-857b-5b03ab74705a/en.json",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/en/_jcr_content/footer/global_footer.country-selector.ds",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://www.cupra.com/en/_jcr_content/footer/global_footer.country-selector.ds",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202601.2.0/assets/otCenterRounded.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/otCenterRounded.json",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202601.2.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/v2/otPcTab.json",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202601.2.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202601.2.0/assets/otCommonStyles.css",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/locale/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.equalweb.com/assets/locale/en.json",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "mpc-pilot-1-s6uit34pua-uc.a.run.app",
+        "path": "/events",
+        "query": [
+          "cee"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://mpc-pilot-1-s6uit34pua-uc.a.run.app/events",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/en/home/_jcr_content.campaigns.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.cupra.com/en/home/_jcr_content.campaigns.json",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "app-sea-vx3-cupravirtualassist-test.azurewebsites.net",
+        "path": "/_stcore/health",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://app-sea-vx3-cupravirtualassist-test.azurewebsites.net/_stcore/health",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "app-sea-vx3-cupravirtualassist-test.azurewebsites.net",
+        "path": "/_stcore/host-config",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://app-sea-vx3-cupravirtualassist-test.azurewebsites.net/_stcore/host-config",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "vtpapi.seat.com",
+        "path": "/restapi/v1/cuesnwb/search/car/criteria",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://vtpapi.seat.com/restapi/v1/cuesnwb/search/car/criteria",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "vtpapi.seat.com",
+        "path": "/restapi/v1/cuesnwb/configuration/car/criteria/t_model",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://vtpapi.seat.com/restapi/v1/cuesnwb/configuration/car/criteria/t_model",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "vtpapi.seat.com",
+        "path": "/restapi/v1/cuesnwb/configuration/car/criteria/t_petr",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://vtpapi.seat.com/restapi/v1/cuesnwb/configuration/car/criteria/t_petr",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=4505273;rcb=13;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115938465~115938468~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979728_kohycqrdWdDmDyo2hXKalaROm38Tn5KHnQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2F",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=4505273;rcb=13;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115938465~115938468~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979728_kohycqrdWdDmDyo2hXKalaROm38Tn5KHnQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2F",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "icu.newsroom.bi",
+        "path": "/ingest.php",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://icu.newsroom.bi/ingest.php",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "mambo-be.prod.pcc.seat.cloud.vwgroup.com",
+        "path": "/v1/workflows/cupra-es-es/project/evees",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://mambo-be.prod.pcc.seat.cloud.vwgroup.com/v1/workflows/cupra-es-es/project/evees",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "mambo-be.prod.pcc.seat.cloud.vwgroup.com",
+        "path": "/v1/features/projects/evees/brands/cupra/countries/es/languages/es/workflows/cupra-es-es",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://mambo-be.prod.pcc.seat.cloud.vwgroup.com/v1/features/projects/evees/brands/cupra/countries/es/languages/es/workflows/cupra-es-es",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "mambo-be.prod.pcc.seat.cloud.vwgroup.com",
+        "path": "/v2/translations/dictionary/evees/cupra/es/es",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://mambo-be.prod.pcc.seat.cloud.vwgroup.com/v2/translations/dictionary/evees/cupra/es/es",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/animations/cupra-diagonal/car-skeleton.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/animations/cupra-diagonal/car-skeleton.json",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "mambo-be.prod.pcc.seat.cloud.vwgroup.com",
+        "path": "/v1/projects/evees/brands/cupra/countries/es/languages/es/disclaimers",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://mambo-be.prod.pcc.seat.cloud.vwgroup.com/v1/projects/evees/brands/cupra/countries/es/languages/es/disclaimers",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fincalc-api.prod.websites.seat.cloud.vwgroup.com",
+        "path": "/energy-savings-defaults",
+        "query": [
+          "locale",
+          "market",
+          "workflow"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fincalc-api.prod.websites.seat.cloud.vwgroup.com/energy-savings-defaults",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fincalc-api.prod.websites.seat.cloud.vwgroup.com",
+        "path": "/models",
+        "query": [
+          "locale",
+          "market",
+          "workflow"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fincalc-api.prod.websites.seat.cloud.vwgroup.com/models",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fincalc-api.prod.websites.seat.cloud.vwgroup.com",
+        "path": "/electrified-engines",
+        "query": [
+          "locale",
+          "market",
+          "model_id",
+          "workflow"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fincalc-api.prod.websites.seat.cloud.vwgroup.com/electrified-engines",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net",
+        "path": "/_stcore/host-config",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net/_stcore/host-config",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net",
+        "path": "/_stcore/health",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net/_stcore/health",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fincalc-api.prod.websites.seat.cloud.vwgroup.com",
+        "path": "/monthly-savings",
+        "query": [
+          "base_car_consumption",
+          "configuration_id",
+          "daily_mileage",
+          "electricity_price",
+          "fuel_price",
+          "locale",
+          "market",
+          "workflow"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://fincalc-api.prod.websites.seat.cloud.vwgroup.com/monthly-savings",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "webhooks.fivetran.com",
+        "path": "/webhooks/{uuid}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/plus.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/plus.svg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-up.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-up.svg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_002.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_002.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_005.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_005.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_001.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_001.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_006.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_006.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_003.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_003.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_004.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_004.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_007.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_007.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_011.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_011.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_010.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_010.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_009.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_009.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_008.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_008.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_012.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_012.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_015.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_015.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_013.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_013.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_014.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_014.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_017.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_017.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_016.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_016.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_018.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_018.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_019.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_019.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_023.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_023.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_024.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_024.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_021.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_021.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_022.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_022.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_020.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_020.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_026.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_026.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_027.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_027.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_029.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_029.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_028.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_028.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_025.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_025.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_031.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_031.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_030.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_030.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_032.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_032.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_033.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_033.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_034.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_034.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_035.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_035.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_036.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_036.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_037.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_037.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_038.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_038.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_039.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_039.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_040.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_040.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_042.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_042.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_044.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_044.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_041.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_041.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_043.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_043.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_046.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_046.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_049.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_049.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_050.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_050.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_045.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_045.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_048.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_048.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=4505273;rcb=1;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6ca0h2v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115616986~115938466~115938468~119860443~120213116~120385423~123322203~124706729~124706737~124970090;epver=2;dc_random=1796979732_HoKsBl1ehJgtGVSJdhRc-OZhwxZcxj2hsQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=4505273;rcb=1;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6ca0h2v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115616986~115938466~115938468~119860443~120213116~120385423~123322203~124706729~124706737~124970090;epver=2;dc_random=1796979732_HoKsBl1ehJgtGVSJdhRc-OZhwxZcxj2hsQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_051.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_051.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_052.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_052.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_053.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_053.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_047.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_047.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_054.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_054.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_055.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_055.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_060.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_060.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_059.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_059.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_058.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_058.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_057.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_057.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_062.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_062.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_056.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_056.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_064.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_064.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_065.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_065.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_063.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_063.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_061.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_061.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_067.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_067.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_068.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_068.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_069.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_069.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_070.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_070.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_066.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_066.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_072.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_072.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_071.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_071.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_073.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_073.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_077.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_077.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_076.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_076.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_078.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_078.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_075.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_075.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_080.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_080.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_079.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_079.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_082.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_082.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_084.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_084.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_083.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_083.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_074.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_074.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_086.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_086.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_085.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_085.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_081.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_081.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_087.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_087.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_090.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_090.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_088.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_088.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_089.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_089.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_092.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_092.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_091.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_091.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_095.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_095.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_093.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_093.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_094.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_094.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_100.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_100.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_097.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_097.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_099.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_099.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_098.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_098.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_102.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_102.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_104.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_104.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_096.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_096.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_101.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_101.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/content/dam/cupra/scrollytelling/raval/desktop/frame_106.jpg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/jpeg",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/cupra/scrollytelling/raval/desktop/frame_106.jpg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/parking.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/parking.svg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=4505273;rcb=13;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115938465~115938469~119860443~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979775_ut-hvY_4kp6-TlM7bm8Fw8PthrQyyEasow;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-plus",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=4505273;rcb=13;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115938465~115938469~119860443~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979775_ut-hvY_4kp6-TlM7bm8Fw8PthrQyyEasow;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-plus",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "smetrics.cupra.com",
+        "path": "/b/ss/seatglobalprod/{n}/JS-2.27.0-LGU4/s76842038399948",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "sameSite": true,
+        "example": "https://smetrics.cupra.com/b/ss/seatglobalprod/1/JS-2.27.0-LGU4/s76842038399948",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/light.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/light.svg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-endurance"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=4505273;rcb=15;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115616986~115938465~115938469~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1796979776_je1wNZOAQk3KEHvmAfrRZjKneIkA7Owmhg;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-endurance",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=4505273;rcb=15;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115616986~115938465~115938469~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1796979776_je1wNZOAQk3KEHvmAfrRZjKneIkA7Owmhg;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-endurance",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-endurance"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "smetrics.cupra.com",
+        "path": "/b/ss/seatglobalprod/{n}/JS-2.27.0-LGU4/s74881148227137",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "sameSite": true,
+        "example": "https://smetrics.cupra.com/b/ss/seatglobalprod/1/JS-2.27.0-LGU4/s74881148227137",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-endurance"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/road.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/road.svg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-vz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/car-lateral.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/car-lateral.svg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-vz"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=4505273;rcb=2;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115616986~115938466~115938469~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979787_3_JjtCPZ6orjnLkKQRhg8pQ_ydHafw66PQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-vz",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=4505273;rcb=2;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115616986~115938466~115938469~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979787_3_JjtCPZ6orjnLkKQRhg8pQ_ydHafw66PQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-vz",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-vz"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "smetrics.cupra.com",
+        "path": "/b/ss/seatglobalprod/{n}/JS-2.27.0-LGU4/s74167419007249",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "sameSite": true,
+        "example": "https://smetrics.cupra.com/b/ss/seatglobalprod/1/JS-2.27.0-LGU4/s74167419007249",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-caracteristicas-raval-vz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-left.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-left.svg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/position.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/position.svg",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "HEAD",
+        "host": "www.cupra.com",
+        "path": "/content/dam/countries/es/cupra-website/new-home/car-range/nuevo-cupra-raval-2026-0.png",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/png",
+        "sameSite": true,
+        "example": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range/nuevo-cupra-raval-2026-0.png",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "maps.googleapis.com",
+        "path": "/maps/api/mapsjs/gen_204",
+        "query": [
+          "csp_test"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://maps.googleapis.com/maps/api/mapsjs/gen_204",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cupra.com",
+        "path": "/es-es/coches/raval-cw/solicita-oferta-cupra-raval.snw.xml",
+        "query": [
+          "app",
+          "brandcupra",
+          "max_dist",
+          "show_all"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/xml",
+        "sameSite": true,
+        "example": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval.snw.xml",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "smetrics.cupra.com",
+        "path": "/b/ss/seatglobalprod/{n}/JS-2.27.0-LGU4/s75048771984050",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "sameSite": true,
+        "example": "https://smetrics.cupra.com/b/ss/seatglobalprod/1/JS-2.27.0-LGU4/s75048771984050",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=4505273;rcb=17;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115938465~115938469~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1796979791_rzJiwzrUH1c1szewJyA8l8Ae9k2WYuRTPw;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval-cw%2Fsolicita-oferta-cupra-raval",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://ad.doubleclick.net/activity;src=4505273;rcb=17;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115938465~115938469~120213116~120385422~123322203~124706729~124706737;epver=2;dc_random=1796979791_rzJiwzrUH1c1szewJyA8l8Ae9k2WYuRTPw;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval-cw%2Fsolicita-oferta-cupra-raval",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "smetrics.cupra.com",
+        "path": "/b/ss/seatglobalprod/{n}/JS-2.27.0-LGU4/s78301357112243",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "image/gif",
+        "sameSite": true,
+        "example": "https://smetrics.cupra.com/b/ss/seatglobalprod/1/JS-2.27.0-LGU4/s78301357112243",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "host": "cdn.equalweb.com",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "host": "www.clarity.ms",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "host": "scripts.clarity.ms",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "p.teads.tv",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "cdn.taboola.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "js.adsrvr.org",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "bat.bing.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "t.contentsquare.net",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "static.hotjar.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "script.hotjar.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "c.amazon-adsystem.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "amplify.outbrain.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "js-tag.zemanta.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "pixel.byspotify.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "snap.licdn.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "sdk.mrf.io",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "wave.outbrain.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "www.redditstatic.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "trc.taboola.com",
+        "pages": 6,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "tr.outbrain.com",
+        "pages": 3,
+        "examples": [
+          "es-es",
+          "es-es-coches-raval",
+          "es-es-coches-raval-caracteristicas-raval-plus"
+        ]
+      },
+      {
+        "host": "app-sea-vx3-cupravirtualassist-test.azurewebsites.net",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "host": "app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net",
+        "pages": 1,
+        "examples": [
+          "es-es"
+        ]
+      },
+      {
+        "host": "maps.googleapis.com",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "host": "www.google.com",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      },
+      {
+        "host": "www.gstatic.com",
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "aem-sites",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 7,
+        "examples": [
+          "en",
+          "es-es",
+          "es-es-coches-raval"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "vehicle.transmissionType",
+          "vehicle.fuelType",
+          "vehicle.engineType",
+          "form.financingType"
+        ],
+        "pages": 1,
+        "examples": [
+          "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-11T08:54:57.891Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 7,
+        "selection": "pages",
+        "max": 25,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 120000
+      }
+    },
+    {
+      "at": "2026-12-11T09:00:19.474Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 7,
+        "selection": "pages",
+        "max": 25,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 180000
+      }
+    },
+    {
+      "at": "2026-12-11T09:03:51.094Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 7,
+        "selection": "pages",
+        "max": 25,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 180000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "es-es",
+      "verdict": "suspect",
+      "notes": "run1: OneTrust modal over hero + blank reveal bands → recaptured (wait slow, 2nd consent pass, viewport-step scroll, GSAP fade-up reveal settle); final: no modal, all sections render except the offers carousel (only edge slivers) and a ~900px pinned scroll band at ~1600-2540px. DOM/headings fully captured (46)."
+    },
+    {
+      "slug": "en",
+      "verdict": "recaptured",
+      "notes": "run1 had the consent modal over the hero; final capture clean, no blank regions."
+    },
+    {
+      "slug": "es-es-coches-raval",
+      "verdict": "suspect",
+      "notes": "GSAP pinned scrollytelling / configurator sections (pin-spacer) render as blank dark bands in a full-page screenshot (~1700-12100px, 12950-13900, 15800-18500); DOM captured with 48 headings incl. PERSONALIZA, COLORES, LLANTAS. Screenshot is not a faithful visual reference for the pinned sections — measure those live at scroll positions."
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+      "verdict": "recaptured",
+      "notes": "run1/2: engine-data, dimensions, shortcuts, prefooter hidden by reversed GSAP autoAlpha reveals (blank 40 % of page, headings dropped); run3 settles reveals — all sections render, 13 headings."
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+      "verdict": "recaptured",
+      "notes": "same as raval-plus; final capture complete."
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+      "verdict": "recaptured",
+      "notes": "same as raval-plus; final capture complete."
+    },
+    {
+      "slug": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "verdict": "ok",
+      "notes": "hero, multi-step lead form, footer present; no modal."
+    }
+  ],
+  "crawlerExtensions": [
+    "viewport-step scroll pass (0.8 vh steps) instead of 4 quarter jumps",
+    "second consent dismissal after the settle wait",
+    "GSAP fade-up reveal settle: inline autoAlpha + translate(0,<=60px) put to final state (html marks data-stardust-revealed)"
+  ],
+  "siblingCandidates": [
+    {
+      "origin": "https://www.cupraofficial.es",
+      "confidence": "high",
+      "evidence": "footer/service links on 6/7 pages (es-ES dealer/service property)",
+      "decision": "excluded — not included: replica (same-design) scope locked by the caller to the 7 named pages; the primary origin already carries the full design system"
+    },
+    {
+      "origin": "https://shop.cupraofficial.com",
+      "confidence": "high",
+      "evidence": "CUPRA SHOP links on 6/7 pages",
+      "decision": "excluded — not included: replica (same-design) scope locked by the caller to the 7 named pages; the primary origin already carries the full design system"
+    },
+    {
+      "origin": "https://www.cupraofficial.it (+ ~40 country domains)",
+      "confidence": "medium",
+      "evidence": "hreflang alternates / country selector on /en/",
+      "decision": "excluded — not included: replica (same-design) scope locked by the caller to the 7 named pages; the primary origin already carries the full design system"
+    },
+    {
+      "origin": "https://www.seat.es",
+      "confidence": "low",
+      "evidence": "1 footer link (parent company)",
+      "decision": "excluded"
+    }
+  ]
+}

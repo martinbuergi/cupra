@@ -1,0 +1,114 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero",
+  "title": "Hero",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "item",
+      "selector": ".hero-item",
+      "description": "One full-viewport model item; the first is active at rest.",
+      "repeats": true
+    },
+    {
+      "part": "ground",
+      "selector": ".hero-bg",
+      "description": "Autoplaying muted looped video or image ground under a gradient."
+    },
+    {
+      "part": "copy",
+      "selector": ".hero-info",
+      "description": "Eyebrow, model name, lede, monthly price with footnote index, conditions."
+    },
+    {
+      "part": "ctas",
+      "selector": ".hero-ctas",
+      "description": "Secondary + primary buttons."
+    },
+    {
+      "part": "media-control",
+      "selector": ".media-control",
+      "description": "Pause / play toggle of the hero video."
+    },
+    {
+      "part": "thumbs",
+      "selector": ".hero-cars-track",
+      "description": "Model thumb rail; a click activates its item."
+    },
+    {
+      "part": "thumb",
+      "selector": ".hero-car",
+      "description": "Thumb: car image, name, link (shown when active).",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "description": "One row per model.",
+      "of": [
+        {
+          "name": "ground",
+          "type": "image",
+          "description": "Picture, or a link to an .mp4 (video ground)."
+        },
+        {
+          "name": "eyebrow",
+          "type": "text"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "lede",
+          "type": "richtext"
+        },
+        {
+          "name": "price-title",
+          "type": "text"
+        },
+        {
+          "name": "price",
+          "type": "richtext",
+          "description": "Amount + <sup> footnote index."
+        },
+        {
+          "name": "conditions",
+          "type": "text"
+        },
+        {
+          "name": "ctas",
+          "type": "list",
+          "of": [
+            {
+              "name": "cta",
+              "type": "link",
+              "required": true
+            }
+          ]
+        },
+        {
+          "name": "thumb-image",
+          "type": "image"
+        },
+        {
+          "name": "thumb-name",
+          "type": "text"
+        },
+        {
+          "name": "thumb-link",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

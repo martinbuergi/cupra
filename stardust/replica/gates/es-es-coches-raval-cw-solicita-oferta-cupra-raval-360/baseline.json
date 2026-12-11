@@ -1,0 +1,89 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-11T13:18:47.144Z",
+  "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+  "width": 360,
+  "vh": 900,
+  "height": 5288,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 2
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 10,
+    "chains": 3,
+    "delays": [
+      2000,
+      5000,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5288,
+    "pct": 0.04,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5288,
+    5253
+  ],
+  "noiseFloor": 1.94,
+  "heightSpread": 35,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 492,
+      "h": 56,
+      "pct": 2.3
+    },
+    {
+      "y": 2292,
+      "h": 256,
+      "pct": 11.9
+    },
+    {
+      "y": 2572,
+      "h": 256,
+      "pct": 9.8
+    },
+    {
+      "y": 2852,
+      "h": 2401,
+      "pct": 10.8
+    }
+  ],
+  "variableShare": 56.52,
+  "maskArg": "492:56,2292:256,2572:256,2852:2401",
+  "stable": false,
+  "reason": "heights 5288 vs 5253",
+  "frozenAt": "2026-12-11T13:19:20.312Z",
+  "flags": {
+    "consent": "#onetrust-accept-btn-handler",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "es-ES",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

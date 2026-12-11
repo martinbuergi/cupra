@@ -1,0 +1,591 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-11T09:08:21.905Z",
+    "stardustVersion": "0.10.0",
+    "notes": "module candidates from extract --prep (outermost AEM cmp-* components recurring on >= 2 of 7 pages; header/footer/country-selector are systemComponents in _brand-extraction.json)"
+  },
+  "modules": [
+    {
+      "id": "candidate-07c866",
+      "name": "prefooter",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": true
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es",
+          "selector": ".cmp-prefooter"
+        },
+        {
+          "slug": "en",
+          "selector": ".cmp-prefooter"
+        },
+        {
+          "slug": "es-es-coches-raval",
+          "selector": ".cmp-prefooter"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+          "selector": ".cmp-prefooter"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+          "selector": ".cmp-prefooter"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+          "selector": ".cmp-prefooter"
+        },
+        {
+          "slug": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+          "selector": ".cmp-prefooter"
+        }
+      ],
+      "pages": 7,
+      "signals": {
+        "domComponentClass": "cmp-prefooter",
+        "headings": [],
+        "sharedHeadingAcrossPages": false
+      },
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-a98b0d",
+      "name": "disclaimer",
+      "slots": [
+        {
+          "name": "notes",
+          "type": "list",
+          "required": true,
+          "item": [
+            "index",
+            "richtext"
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es",
+          "selector": ".cmp-disclaimer"
+        },
+        {
+          "slug": "en",
+          "selector": ".cmp-disclaimer"
+        },
+        {
+          "slug": "es-es-coches-raval",
+          "selector": ".cmp-disclaimer"
+        },
+        {
+          "slug": "es-es-coches-raval",
+          "selector": ".cmp-disclaimer"
+        },
+        {
+          "slug": "es-es-coches-raval",
+          "selector": ".cmp-disclaimer"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+          "selector": ".cmp-disclaimer"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+          "selector": ".cmp-disclaimer"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+          "selector": ".cmp-disclaimer"
+        }
+      ],
+      "pages": 6,
+      "signals": {
+        "domComponentClass": "cmp-disclaimer",
+        "headings": [],
+        "sharedHeadingAcrossPages": false
+      },
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-a4b3a4",
+      "name": "engine-dimensions",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "subtitle",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "info",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es-coches-raval",
+          "selector": ".cmp-engine-dimensions"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+          "selector": ".cmp-engine-dimensions"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+          "selector": ".cmp-engine-dimensions"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+          "selector": ".cmp-engine-dimensions"
+        }
+      ],
+      "pages": 4,
+      "signals": {
+        "domComponentClass": "cmp-engine-dimensions",
+        "headings": [
+          "DIMENSIONES"
+        ],
+        "sharedHeadingAcrossPages": true
+      },
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-8e7151",
+      "name": "shortcuts-links",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "links",
+          "type": "list",
+          "required": true,
+          "item": [
+            "label",
+            "link"
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es-coches-raval",
+          "selector": ".cmp-shortcuts-links"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+          "selector": ".cmp-shortcuts-links"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+          "selector": ".cmp-shortcuts-links"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+          "selector": ".cmp-shortcuts-links"
+        }
+      ],
+      "pages": 4,
+      "signals": {
+        "domComponentClass": "cmp-shortcuts-links",
+        "headings": [
+          "¿Y AHORA QUÉ?"
+        ],
+        "sharedHeadingAcrossPages": true
+      },
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-a96c7e",
+      "name": "slide-cards-center-click",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "cards",
+          "type": "list",
+          "required": true,
+          "item": [
+            "image",
+            "title",
+            "text",
+            "link"
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es",
+          "selector": ".cmp-slide-cards-center-click"
+        },
+        {
+          "slug": "en",
+          "selector": ".cmp-slide-cards-center-click"
+        },
+        {
+          "slug": "es-es-coches-raval",
+          "selector": ".cmp-slide-cards-center-click"
+        }
+      ],
+      "pages": 3,
+      "signals": {
+        "domComponentClass": "cmp-slide-cards-center-click",
+        "headings": [
+          "DESCUBRE CUPRA",
+          "Discover Cupra",
+          "CUSTOM CUPRA BY ABT"
+        ],
+        "sharedHeadingAcrossPages": false
+      },
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-135313",
+      "name": "header-specs",
+      "slots": [
+        {
+          "name": "back-link",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "stats",
+          "type": "list",
+          "required": false,
+          "item": [
+            "label",
+            "value"
+          ]
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "disclaimer",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+          "selector": ".cmp-header-specs"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+          "selector": ".cmp-header-specs"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+          "selector": ".cmp-header-specs"
+        }
+      ],
+      "pages": 3,
+      "signals": {
+        "domComponentClass": "cmp-header-specs",
+        "headings": [
+          "CUPRA RAVAL PLUS",
+          "CUPRA RAVAL ENDURANCE",
+          "CUPRA RAVAL VZ"
+        ],
+        "sharedHeadingAcrossPages": true
+      },
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-c3fbee",
+      "name": "feature-icons",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "items",
+          "type": "list",
+          "required": true,
+          "item": [
+            "icon",
+            "label"
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+          "selector": ".cmp-feature-icons"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+          "selector": ".cmp-feature-icons"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+          "selector": ".cmp-feature-icons"
+        }
+      ],
+      "pages": 3,
+      "signals": {
+        "domComponentClass": "cmp-feature-icons",
+        "headings": [
+          "ASPECTOS DESTACADOS"
+        ],
+        "sharedHeadingAcrossPages": true
+      },
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-747612",
+      "name": "engine-data",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "specs",
+          "type": "list",
+          "required": true,
+          "item": [
+            "label",
+            "value"
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+          "selector": ".cmp-engine-data"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+          "selector": ".cmp-engine-data"
+        },
+        {
+          "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+          "selector": ".cmp-engine-data"
+        }
+      ],
+      "pages": 3,
+      "signals": {
+        "domComponentClass": "cmp-engine-data",
+        "headings": [
+          "ELÉCTRICO"
+        ],
+        "sharedHeadingAcrossPages": true
+      },
+      "confidence": "high",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-cf7d25",
+      "name": "car-range-hero",
+      "slots": [
+        {
+          "name": "eyebrow",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "model-name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "price",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "background-video",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "models",
+          "type": "list",
+          "required": true,
+          "item": [
+            "image",
+            "name",
+            "link"
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es",
+          "selector": ".cmp-car-range-hero"
+        },
+        {
+          "slug": "en",
+          "selector": ".cmp-car-range-hero"
+        }
+      ],
+      "pages": 2,
+      "signals": {
+        "domComponentClass": "cmp-car-range-hero",
+        "headings": [
+          "Nuevo CUPRA",
+          "New CUPRA"
+        ],
+        "sharedHeadingAcrossPages": false
+      },
+      "confidence": "medium",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-61c59c",
+      "name": "mosaic-cards",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "chips",
+          "type": "list",
+          "required": false
+        },
+        {
+          "name": "cards",
+          "type": "list",
+          "required": true,
+          "item": [
+            "image",
+            "title",
+            "text"
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es",
+          "selector": ".cmp-mosaic-cards"
+        },
+        {
+          "slug": "en",
+          "selector": ".cmp-mosaic-cards"
+        }
+      ],
+      "pages": 2,
+      "signals": {
+        "domComponentClass": "cmp-mosaic-cards",
+        "headings": [
+          "Descubre nuestra gama de coches eléctricos e híbri",
+          "Discover Our E-Hybrid and Electric Car Range"
+        ],
+        "sharedHeadingAcrossPages": false
+      },
+      "confidence": "medium",
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-57e954",
+      "name": "image-title-cards",
+      "slots": [
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "cards",
+          "type": "list",
+          "required": true,
+          "item": [
+            "image",
+            "title",
+            "link"
+          ]
+        }
+      ],
+      "instances": [
+        {
+          "slug": "es-es",
+          "selector": ".cmp-image-title-cards"
+        },
+        {
+          "slug": "en",
+          "selector": ".cmp-image-title-cards"
+        }
+      ],
+      "pages": 2,
+      "signals": {
+        "domComponentClass": "cmp-image-title-cards",
+        "headings": [
+          "Explora el universo CUPRA",
+          "EXPLORE THE CUPRA UNIVERSE"
+        ],
+        "sharedHeadingAcrossPages": false
+      },
+      "confidence": "medium",
+      "status": "candidate"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-11T12:43:44.469Z",
+  "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+  "width": 360,
+  "vh": 900,
+  "height": 7762,
+  "settle": true,
+  "chunks": 9,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 10,
+    "chains": 3,
+    "delays": [
+      2000,
+      5000,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 7787,
+    "pct": 1.42,
+    "heightDelta": 25
+  },
+  "captures": 2,
+  "heights": [
+    7762,
+    7757
+  ],
+  "noiseFloor": 1.05,
+  "heightSpread": 5,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4772,
+      "h": 156,
+      "pct": 5
+    },
+    {
+      "y": 4952,
+      "h": 36,
+      "pct": 5.3
+    },
+    {
+      "y": 5012,
+      "h": 196,
+      "pct": 8.3
+    },
+    {
+      "y": 5232,
+      "h": 36,
+      "pct": 4.7
+    },
+    {
+      "y": 5292,
+      "h": 456,
+      "pct": 14.5
+    },
+    {
+      "y": 5772,
+      "h": 396,
+      "pct": 9.3
+    },
+    {
+      "y": 6192,
+      "h": 36,
+      "pct": 3.8
+    },
+    {
+      "y": 6252,
+      "h": 196,
+      "pct": 10.9
+    },
+    {
+      "y": 6472,
+      "h": 176,
+      "pct": 10.3
+    },
+    {
+      "y": 6672,
+      "h": 196,
+      "pct": 4.3
+    },
+    {
+      "y": 6892,
+      "h": 256,
+      "pct": 7.9
+    },
+    {
+      "y": 7172,
+      "h": 36,
+      "pct": 6
+    },
+    {
+      "y": 7232,
+      "h": 516,
+      "pct": 6.9
+    }
+  ],
+  "variableShare": 34.65,
+  "maskArg": "4772:156,4952:36,5012:196,5232:36,5292:456,5772:396,6192:36,6252:196,6472:176,6672:196,6892:256,7172:36,7232:516",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-11T12:44:19.539Z",
+  "flags": {
+    "consent": "#onetrust-accept-btn-handler",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "es-ES",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

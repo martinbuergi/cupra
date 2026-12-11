@@ -1,0 +1,1362 @@
+{
+  "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 963,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2039,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "cmp-global-top",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".choices__inner",
+      "frames": [
+        {
+          "t": 18032.09999999404,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 18236.29999999702,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 18440.69999999553,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 18644.69999999553,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".next-button-JS ds-button",
+      "frames": [
+        {
+          "t": 19728.19999999553,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 19945.79999999702,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 20149.09999999404,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 20353.09999999404,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".choices__inner",
+      "changed": [
+        "self.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(195, 195, 203)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.2s ease-in-out"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.2s ease-in-out"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".cmp-option-button__label",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(250, 250, 250, 0.1)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(250, 250, 250, 0.1)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".cmp-cw-hero__cta ds-button",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(9, 9, 11)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(9, 9, 11)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".next-button-JS ds-button",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "top",
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 1600,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 963,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 963,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 963,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 2039,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 2039,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 2039,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 2039,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 2039,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 2039,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 2039,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 2039,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 0,
+        "dur": "0s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 0,
+        "dur": "0s"
+      },
+      {
+        "prop": "border-bottom-left-radius",
+        "el": "div.cmp-df-form__fieldset-content > div.cmp-select.cmp-select--no-label.item-form-JS > div.cmp-select__group > div.choices.is-focused.is-open > div.choices__inner",
+        "y": 996,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-bottom-right-radius",
+        "el": "div.cmp-df-form__fieldset-content > div.cmp-select.cmp-select--no-label.item-form-JS > div.cmp-select__group > div.choices.is-focused.is-open > div.choices__inner",
+        "y": 996,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.cmp-df-form__fieldset-content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.options-group.base.aem-GridColumn > div.cmp-options-group.item-group-form-JS.validate-with-radio-JS > div.cmp-options-group__error",
+        "y": 996,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.cmp-df-form__responsive-grid > div.responsivegrid.cmp-df-form__responsive-grid > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.fieldset.base-container.base > div.cmp-df-form__fieldset.item-fieldset-JS",
+        "y": 996,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "border-bottom-left-radius",
+        "el": "div.cmp-df-form__fieldset-content > div.cmp-select.cmp-select--no-label.item-form-JS > div.cmp-select__group > div.choices > div.choices__inner",
+        "y": 996,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-bottom-right-radius",
+        "el": "div.cmp-df-form__fieldset-content > div.cmp-select.cmp-select--no-label.item-form-JS > div.cmp-select__group > div.choices > div.choices__inner",
+        "y": 996,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 1235,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 973,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "opacity",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 973,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 973,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.cmp-df-form__fieldset-content > div.cmp-select.cmp-select--no-label.item-form-JS > div.cmp-select__group > div.choices > div.choices__inner",
+        "y": 973,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.cmp-df-form__fieldset-content > div.cmp-select.cmp-select--no-label.item-form-JS > div.cmp-select__group > div.choices > div.choices__inner",
+        "y": 973,
+        "dur": "0.2s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "stickyManager__sticky"
+        ],
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 400
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 400
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 400
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 400
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 400
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 400
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 800
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 800
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1200
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1200
+      },
+      {
+        "added": [
+          "stickyManager__sticky",
+          "stickyManager__sticky-visible"
+        ],
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 1600
+      },
+      {
+        "added": [
+          "stickyManager__sticky-visible"
+        ],
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 1600
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1600
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1600
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2000
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2000
+      },
+      {
+        "added": [
+          "stickyManager__sticky-visible"
+        ],
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 963
+      },
+      {
+        "added": [
+          "stickyManager__sticky-visible"
+        ],
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 963
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 963
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 963
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 963
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 963
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 963
+      },
+      {
+        "added": [
+          "stickyManager__sticky",
+          "stickyManager__sticky-visible"
+        ],
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-visible"
+        ],
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-visible"
+        ],
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-visible"
+        ],
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 2039
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1200
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1200
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1200
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 800
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 800
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 800
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 500
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 500
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 500
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 300
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 300
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 300
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 200
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 200
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 200
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 150
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 150
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 150
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 120
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 120
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 120
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 90
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 90
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 90
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 60
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 60
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 60
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 30
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 30
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 30
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 0
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 0
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 0
+      },
+      {
+        "added": [
+          "stickyManager__sticky"
+        ],
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 996
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 996
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 996
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 996
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 996
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 996
+      },
+      {
+        "added": [
+          "is-focused"
+        ],
+        "el": "div.cmp-df-form__fieldset.select-engine-JS.item-fieldset-JS > div.cmp-df-form__fieldset-content > div.cmp-select.cmp-select--no-label.item-form-JS > div.cmp-select__group > div.choices.is-focused",
+        "y": 996
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "div.cmp-df-form__fieldset-content > div.cmp-select.cmp-select--no-label.item-form-JS > div.cmp-select__group > div.choices.is-focused.is-open > div.choices__list.choices__list--dropdown.is-active",
+        "y": 996
+      },
+      {
+        "added": [
+          "is-open"
+        ],
+        "el": "div.cmp-df-form__fieldset.select-engine-JS.item-fieldset-JS > div.cmp-df-form__fieldset-content > div.cmp-select.cmp-select--no-label.item-form-JS > div.cmp-select__group > div.choices.is-focused.is-open",
+        "y": 996
+      },
+      {
+        "added": [
+          "form-validation-error"
+        ],
+        "el": "div.cmp-df-form__fieldset.item-fieldset-JS > div.cmp-df-form__fieldset-content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.options-group.base.aem-GridColumn > div.cmp-options-group.item-group-form-JS.validate-with-radio-JS",
+        "y": 996
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1007
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1007
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1027
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1027
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1067
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1067
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1143
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1143
+      },
+      {
+        "added": [
+          "stickyManager__sticky",
+          "stickyManager__sticky-visible"
+        ],
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 1235
+      },
+      {
+        "added": [
+          "stickyManager__sticky-visible"
+        ],
+        "el": "div.render.base.aem-GridColumn > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container > div.cmp-df-steps-info.stickyManager.stickyManager__sticky",
+        "y": 1235
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1235
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1235
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1301
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1301
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1346
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1346
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1442
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1442
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1466
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1466
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1474
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1474
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1481
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1481
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1487
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1487
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1495
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollDown"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 1495
+      },
+      {
+        "added": [
+          "stickyManager__sticky-visible"
+        ],
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 973
+      },
+      {
+        "added": [
+          "stickyManager__sticky-visible"
+        ],
+        "el": "body.aem-site.standard.base > div.iparys_inherited > div.header.iparsys.parsys > div.global-header.section > div.cmp-global-header.stickyManager.stickyManager__forceOverflow",
+        "y": 973
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 973
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 973
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 973
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 973
+      },
+      {
+        "added": [
+          "stickyManager__sticky-scrolling-scrollUp"
+        ],
+        "el": "html > body.aem-site.standard.base",
+        "y": 973
+      }
+    ]
+  }
+}

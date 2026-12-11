@@ -1,0 +1,107 @@
+{
+ "url": "https://main--8535ca2b--aemcoder.aem.live/es-es/",
+ "at": "2026-12-11T16:58:24.446Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 8,
+  "offPage": 24,
+  "textNodes": 206,
+  "controls": 95,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.universe-rail",
+   "path": "div.universe-rail > div.universe-track.is-moving > div.ucard.swiper-slide-prev > a.ucard-link",
+   "text": "beyond rebel, raval",
+   "cutMin": 12,
+   "cutMax": 211
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-cars",
+   "path": "div.hero-cars-track > div.hero-car > div.hero-car-text > p",
+   "text": "tavascan",
+   "cutMin": 64,
+   "cutMax": 64
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.offer-card-title",
+   "path": "div.offer-card > div.offer-card-content > div.offer-card-title > h3#ofertas-de-coches-eléctricos",
+   "text": "ofertas de coches eléctricos",
+   "cutMin": 259,
+   "cutMax": 259
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.offer-card-text",
+   "path": "div.offer-card > div.offer-card-content > div.offer-card-text > p",
+   "text": "una inspiración para quienes buscan emociones fuertes.",
+   "cutMin": 293,
+   "cutMax": 293
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.offers-pin",
+   "path": "div.offer-card-content > div.offer-card-btn > p.button-wrapper > a.button.primary",
+   "text": "descubre la selección",
+   "cutMin": 136,
+   "cutMax": 136
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.offers-pin",
+   "path": "div.offer-card-content > div.offer-card-btn > p.button-wrapper > a.button.primary",
+   "text": "descubre la selección",
+   "cutMin": 124,
+   "cutMax": 124
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.universe-rail",
+   "path": "div.ucard.swiper-slide-prev > a.ucard-link > div.ucard-title > h3#beyond-rebel-raval",
+   "text": "beyond rebel, raval",
+   "cutMin": 195,
+   "cutMax": 195
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 7,
+   "offPage": 23,
+   "textNodes": 221,
+   "controls": 100,
+   "total": 0
+  }
+ }
+}

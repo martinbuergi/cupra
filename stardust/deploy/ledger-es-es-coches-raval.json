@@ -1,0 +1,11 @@
+{
+  "/es-es/coches/raval": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-11T14:48:57.465Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

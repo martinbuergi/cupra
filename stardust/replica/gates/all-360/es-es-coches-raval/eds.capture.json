@@ -1,0 +1,25 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://main--8535ca2b--aemcoder.aem.live/es-es/coches/raval",
+  "width": 360,
+  "vh": 900,
+  "height": 25843,
+  "chunks": 29,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 13,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 0,
+    "intervals": 0,
+    "chains": 0,
+    "delays": []
+  },
+  "at": "2026-12-11T17:01:59.004Z"
+}

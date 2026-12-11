@@ -1,0 +1,11 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cupra.com/en/",
+  "log": [
+    "timers held: 5 of ≥ 2000 ms (3 interval(s), 2 timeout chain link(s); delays 2000, 10000, 86400000 ms) — a timeout chain is held after its first tick: that region shows the state after one advance",
+    "stitched stardust/replica/gates/all-360/en/origin.png: 360x6488 from 8 chunks"
+  ],
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-11T15:50:26.402Z"
+}

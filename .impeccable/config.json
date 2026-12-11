@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "cupra-screen-fallback",
+        "createdAt": "2026-12-11T13:38:42.280Z",
+        "reason": "stardust deploy step 4: metric-matched local fallback face for the documented cupra-screen family"
+      }
+    ]
+  }
+}

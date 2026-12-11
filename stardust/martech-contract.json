@@ -1,0 +1,309 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-11T13:30:25.595Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.cupra.com"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "OneTrust",
+   "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+   "attrs": {
+    "data-domain-script": null
+   },
+   "groups": "OnetrustActiveGroups",
+   "event": "OneTrustGroupsUpdated",
+   "viaTagManager": false,
+   "enabled": false
+  },
+  "model": "per-tag",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": null
+ },
+ "routes": [
+  {
+   "id": "adobe-launch",
+   "vendor": "Adobe Launch",
+   "src": "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/launch-2516b4adaf89.min.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-58VDR2MB",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: Google Analytics / Ads",
+  "analytics: session replay",
+  "marketing: ad / retargeting pixel"
+ ],
+ "tagManagers": [
+  "Adobe Launch",
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "dataLayer",
+  "gTagDataLayer"
+ ],
+ "tagNotes": {},
+ "rewrite": {
+  "rules": [
+   {
+    "id": "RL019d5d235a73478e982246527cf49c7b",
+    "name": "MC - DC - SEAT - ES - SolicitaloOnline - Click - PIXEL - GTAG",
+    "paths": [
+     "/compra-tu-seat/my-renting.html"
+    ],
+    "selectors": [
+     "#heroproduct_copy_primaryctalabel"
+    ]
+   },
+   {
+    "id": "RL04dad5469a6a4b81a56b0330f63ff129",
+    "name": "MC - DC - CASA SEAT - ES -  newForm - /es/showroom - Pixels - GTAG",
+    "paths": [],
+    "selectors": [
+     "body > div.container-body > div:nth-child(2) > div:nth-child(6) > div > div > div > div.container-fluid > div > div > form > div.dynamic-form-fields.newBookTestDrive > div > div > div > div > div > div > div:nth-child(2) > div > div > div.options > button"
+    ]
+   },
+   {
+    "id": "RL0eb2132d84624ef392c87e049ba51720",
+    "name": "MC - PLR - SEAT - ES - /contacto/pruebas-de-coches - PIXELS",
+    "paths": [
+     "/contacto/pruebas-de-coches(\\\\.html)?$"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL116ac2353d30470587d2604de9291168",
+    "name": "AC - EBR - ALL - ALL - Download PDF Links - GA4 Event",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RL1201a100317a4dfc8ce08dfc73503fff",
+    "name": "MC - PLR - SEAT - ES - SEAT IBIZA - Thank u Page - PIXELS",
+    "paths": [
+     "/ofertas/coches-nuevos/nuevo-ibiza-5-puertas.html"
+    ],
+    "selectors": [
+     "button.btn.btn-standard.btn-continue.btn-outline-orange.submit"
+    ]
+   },
+   {
+    "id": "RL2162548eae75423897e82ef37843ceeb",
+    "name": "MC - PLR - SEAT - ES - /coches/leon-5-puertas/modelo - PIXELS",
+    "paths": [
+     "/coches/leon-5-puertas/modelo(\\\\.html)?$"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL28382f7d964b498b95f25db6d9d70a8e",
+    "name": "MC - PLR - SEAT - ES - /red-de-concesionarios-seat - PIXELS",
+    "paths": [
+     "/red-de-concesionarios-seat(\\\\.html)?$"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL3b98c34b3e1745b086dadeeb9f0a0f95",
+    "name": "MC - EBR - CUPRA - ES - City Garage - Click Reservar - Pixels - GTAG",
+    "paths": [],
+    "selectors": [
+     "#btn-validate"
+    ]
+   },
+   {
+    "id": "RL438076b757c64275b49bf079c8b9b67f",
+    "name": "MC - EBR - CUPRA - ES - Brochure PDF click - pixels - GTAG",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RL48fd0962eee04da2b17423243d9066b7",
+    "name": "MC - PLR - SEAT - ES -  SEAT ARONA - Thank u Page - PIXELS",
+    "paths": [
+     "/ofertas/coches-nuevos/arona.html"
+    ],
+    "selectors": [
+     "button.btn.btn-standard.btn-continue.btn-outline-orange.submit"
+    ]
+   },
+   {
+    "id": "RL5379f68539bf43c1a8f2760b27a6f612",
+    "name": "MC - DC - SEAT - ES - SetForm - KMI - Movilidad Urbana - Pixels - GTAG",
+    "paths": [
+     "/formulario/kmi-movilidad-urbana.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL57b6532c8a394c25962a6f8ccb935063",
+    "name": "MC - EBR - REDCUPRA - ES  - Pide oferta 1 de 2 -  Pixels - GTAG ",
+    "paths": [],
+    "selectors": [
+     "a.four-features-cta.cta-primary.cta-squared.cta-dark"
+    ]
+   },
+   {
+    "id": "RL694e23dcce8d45b1b03991eccecc0bba",
+    "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - /ofertas/coches-nuevos/tarraco - Pixels (will be deprecated)",
+    "paths": [
+     "^/ofertas/coches-nuevos/tarraco(\\\\.html)?"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL78be0333b13b4f33b03c86cc5e10bc70",
+    "name": "MC - EBR - SEAT - ES - Download PDF Links - Pixels - GTAG",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RL80a636c316fa44058db110ef2b381656",
+    "name": "MC - EBR - CUPRA - ES - Download carta City Garage Madrid - PIXEL",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RL81ac8d89f5584581be4f69859cc19cb4",
+    "name": "AC - DC - ALL - ES - New Form - Last Step - Keep Me Informed - GA4 Event",
+    "paths": [
+     "/formulario/kmi-movilidad-urbana.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RL96a6672a8e2e45ccb018ba55f4859d94",
+    "name": "AC - EBR - SEAT - ALL - Download ZIP Links",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RLb3537c85ca4b41c5bf89f798c48339b5",
+    "name": "MC - PLR - SEAT - ES - /coches/leon-sportstourer/modelo - PIXELS",
+    "paths": [
+     "/coches/leon-sportstourer/modelo(\\\\.html)?$"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLba41778966dd4962865d4fe71e41ad41",
+    "name": "MC - EBR - CASA SEAT - ES - /es/showroom/cupra - click Enviar - Pixels - GTAG",
+    "paths": [],
+    "selectors": [
+     "body > div.container-body > div:nth-child(2) > div:nth-child(6) > div > div > div > div.container-fluid > div > div > form > div.dynamic-form-fields.newBookTestDrive > div > div > div > div > div > div > div:nth-child(2) > div > div > div.options > button"
+    ]
+   },
+   {
+    "id": "RLc4a003a2f3474629831660d2e29b3249",
+    "name": "MC - EBR - REDCUPRA - ES - Pide oferta 2 de 2 - Pixels - GTAG",
+    "paths": [],
+    "selectors": [
+     "button.btn.btn-standard.btn-continue.btn-line"
+    ]
+   },
+   {
+    "id": "RLcd732c60e9094e8f84ab508dfb465caa",
+    "name": "MC - DC - SEAT - ES - newForm lastStep not /formulario/kmi-movilidad-urbana.html - Pixels",
+    "paths": [
+     "/formulario/kmi-movilidad-urbana.html"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLd0c1a212b1674869ba84ca899ed853bc",
+    "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - /ofertas/coches-nuevos/leon - Pixels (Will be deprecated)",
+    "paths": [
+     "/ofertas/coches-nuevos/leon(\\\\.html)?$"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLd6d3ad77cfa947cc8599cdcf734d3fb5",
+    "name": "AC - DC - ALL - ALL - downloadLink",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RLea04ad23fa3f49d898eb2083ed9714c0",
+    "name": "MC - PLR - SEAT - ES - /ofertas/coches-nuevos/arona - PIXELS",
+    "paths": [
+     "/ofertas/coches-nuevos/arona(\\\\.html)?$"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLea1ef122b03f4ea192f2fc837ad7c37d",
+    "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - /ofertas/coches-nuevos/ateca- Pixels (Will be deprecated)",
+    "paths": [
+     "/ofertas/coches-nuevos/ateca(\\\\.html)?$"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLea8c48db6a194c15b467bdc8785954e0",
+    "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - /ofertas/coches-nuevos/arona - Pixels (Will be deprecated)",
+    "paths": [
+     "/ofertas/coches-nuevos/arona(\\\\.html)?$"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLf1a1611a42894de6ba50446f6a581bba",
+    "name": "MC - PLR - CUPRA - ES - /coches/gama-cupra/leon/oferta-ehybrid - PIXEL",
+    "paths": [
+     "/coches/gama-cupra/leon/oferta-ehybrid(\\\\.html)?$"
+    ],
+    "selectors": []
+   },
+   {
+    "id": "RLfbae5915f24d4cc197dcc38245b4d6b5",
+    "name": "AC - EBR - ALL - ALL - externalLink",
+    "paths": [],
+    "selectors": [
+     "a[href]"
+    ]
+   }
+  ],
+  "dataElements": [],
+  "library": "Adobe Launch",
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": {
+  "atjs": {
+   "from": "launch",
+   "extension": "adobe-target-v2"
+  },
+  "webSdk": null,
+  "enabled": false
+ }
+}

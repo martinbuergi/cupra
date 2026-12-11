@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cupra.com/es-es/",
+  "reference": {
+    "dir": "stardust/replica/gates/es-es-1440",
+    "capturedAt": "2026-12-11T09:50:19.358Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.04,
+    "variableRows": 376,
+    "maskArg": "1272:36,1332:56,1492:116,2072:76,2232:56,2372:36"
+  },
+  "note": "reused stardust/replica/gates/es-es-1440/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-11T15:07:48.845Z"
+}

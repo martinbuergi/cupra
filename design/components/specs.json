@@ -1,0 +1,72 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "specs",
+  "title": "Centred cards carousel",
+  "anatomy": [
+    {
+      "part": "hero",
+      "selector": ".specs-hero",
+      "description": "Title and subtitle."
+    },
+    {
+      "part": "viewport",
+      "selector": ".specs-viewport",
+      "description": "Track, side click areas (desktop), dots."
+    },
+    {
+      "part": "card",
+      "selector": ".spec",
+      "description": "Media (image or video), title, text, link button.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "hero"
+    },
+    {
+      "name": "subtitle",
+      "type": "richtext",
+      "part": "hero"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "description": "Rows: image + optional mp4 link | h3, paragraph, link.",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "video",
+          "type": "link"
+        },
+        {
+          "name": "title",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

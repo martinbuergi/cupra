@@ -1,0 +1,288 @@
+/* fhero — form-page hero (cw-hero, curtain disabled) over an art-directed image */
+
+/* Raval diagonal body background (ds-bg--raval), opted in by the page's Theme metadata */
+body.bg-raval {
+  background-image: url('../short/bg-raval/raval-xs.svg');
+}
+
+@media (width >= 480px) {
+  body.bg-raval {
+    background-image: url('../short/bg-raval/raval-s.svg');
+  }
+}
+
+@media (width >= 768px) {
+  body.bg-raval {
+    background-image: url('../short/bg-raval/raval-m.svg');
+  }
+}
+
+@media (width >= 1024px) {
+  body.bg-raval {
+    background-image: url('../short/bg-raval/raval-l.svg');
+  }
+}
+
+@media (width >= 1440px) {
+  body.bg-raval {
+    background-image: url('../short/bg-raval/raval-xl.svg');
+  }
+}
+
+@media (width >= 1920px) {
+  body.bg-raval {
+    background-image: url('../short/bg-raval/raval-xxl.svg');
+  }
+}
+
+.fhero {
+  --fhero-hxs: 18px;
+  --fhero-hxs-lh: 26px;
+
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.fhero-curtain {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  width: 100%;
+  height: 100dvh;
+}
+
+.fhero-layer {
+  z-index: 3;
+}
+
+.fhero-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 575px;
+  padding-top: 136px;
+}
+
+.fhero-top {
+  display: flex;
+  flex-direction: column;
+  text-shadow: 0 0 3px #000;
+}
+
+.fhero-seo h1 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 300;
+  text-transform: uppercase;
+}
+
+.fhero-seo h1 em {
+  display: block;
+  font-style: normal;
+  font-size: var(--fhero-hxs);
+  line-height: var(--fhero-hxs-lh);
+  letter-spacing: var(--ls);
+}
+
+.fhero-title {
+  font-size: 40px;
+  line-height: 40px;
+  letter-spacing: var(--ls);
+}
+
+.fhero-text p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+}
+
+.fhero-bottom {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 2px solid transparent;
+  border-image: var(--copper) 1;
+}
+
+.fhero-buttons {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: flex-start;
+  gap: 16px;
+}
+
+.fhero .fhero-cta {
+  flex: 1 auto;
+  width: auto;
+  height: 40px;
+  padding: 8px 12px;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.fhero-cta p {
+  display: contents;
+}
+
+.fhero-cta a {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.fhero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.fhero-bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(355deg, rgb(9 9 11 / 0%) 40.14%, rgb(9 9 11 / 30%) 64.13%);
+}
+
+.fhero-media {
+  display: none;
+}
+
+.fhero-media picture {
+  display: contents;
+}
+
+.fhero-media img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  color: transparent;
+  transform: scale(1.0333);
+}
+
+.fhero-media-s {
+  display: block;
+}
+
+@media (width >= 480px) {
+  .fhero-title {
+    font-size: 48px;
+    line-height: 56px;
+  }
+
+  .fhero-bottom {
+    padding-top: 24px;
+  }
+}
+
+@media (width >= 764px) {
+  .fhero-media-s {
+    display: none;
+  }
+
+  .fhero-media-m {
+    display: block;
+  }
+}
+
+@media (width >= 768px) {
+  .fhero-media img {
+    transform: scale(1.0167);
+  }
+
+  .fhero-inner {
+    padding-top: 152px;
+  }
+
+  .fhero-bottom {
+    margin-top: 24px;
+  }
+
+  .fhero .fhero-cta {
+    height: 48px;
+    min-width: 170px;
+    padding: 12px 16px;
+    gap: 8px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (width >= 1016px) {
+  .fhero-media-m {
+    display: none;
+  }
+
+  .fhero-media-l {
+    display: block;
+  }
+}
+
+@media (width >= 1024px) {
+  .fhero-title {
+    font-size: 56px;
+    line-height: 64px;
+  }
+}
+
+@media (width >= 1024px) and (hover: hover) and (pointer: fine) {
+  .fhero-curtain {
+    justify-content: center;
+  }
+
+  .fhero-inner {
+    padding-top: 0;
+  }
+
+  .fhero-bg::before {
+    background: linear-gradient(270deg, rgb(9 9 11 / 0%) 56.74%, rgb(9 9 11 / 40%) 69.72%);
+  }
+}
+
+@media (width >= 1436px) {
+  .fhero-media-l {
+    display: none;
+  }
+
+  .fhero-media-xl {
+    display: block;
+  }
+}
+
+@media (width >= 1440px) {
+  .fhero {
+    --fhero-hxs: 24px;
+    --fhero-hxs-lh: 32px;
+  }
+
+  .fhero-inner {
+    padding-top: 0;
+  }
+
+  .fhero-title {
+    font-size: 64px;
+    line-height: 80px;
+  }
+
+  .fhero-bg::before {
+    background: linear-gradient(270deg, rgb(9 9 11 / 0%) 62.37%, rgb(9 9 11 / 40%) 73.66%);
+  }
+}

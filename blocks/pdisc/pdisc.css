@@ -1,0 +1,35 @@
+/* pdisc — page disclaimers (content-fragment disclaimer) */
+
+/* the model-specs page (Theme `pg-specs`) closes on the disclaimer: no raval bottom spacer */
+body.bg-raval.pg-specs main {
+  padding-bottom: 0;
+}
+
+.pdisc {
+  padding: var(--margin) 20px;
+  background: var(--c-bg);
+}
+
+.pdisc [data-reveal] {
+  will-change: opacity, transform;
+}
+
+.pdisc .pdisc-container {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 var(--margin);
+  text-align: justify;
+}
+
+.pdisc .pdisc-container p {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  color: var(--c-text-subtle);
+}
+
+.pdisc .pdisc-container p + p {
+  margin-top: 12px;
+}

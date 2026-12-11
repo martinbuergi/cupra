@@ -1,0 +1,25 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "fhero",
+  "title": "Form hero (image)",
+  "anatomy": [
+    { "part": "background", "selector": ".fhero-bg", "description": "Full-bleed art-directed image with scrim; one crop per breakpoint." },
+    { "part": "title", "selector": ".fhero-seo", "description": "h1; em = pretitle line, the rest = title." },
+    { "part": "text", "selector": ".fhero-text", "description": "Intro paragraph." },
+    { "part": "ctas", "selector": ".fhero-bottom", "description": "Copper-divided CTA row." }
+  ],
+  "properties": [
+    {
+      "name": "images", "type": "list", "part": "background",
+      "description": "Up to four crops, widest first: >= 1436px, >= 1016px, >= 764px, smaller.",
+      "of": [ { "name": "image", "type": "image", "required": true } ]
+    },
+    { "name": "title", "type": "richtext", "required": true, "part": "title" },
+    { "name": "text", "type": "richtext", "part": "text" },
+    {
+      "name": "ctas", "type": "list", "part": "ctas",
+      "of": [ { "name": "cta", "type": "link", "description": "strong link = primary, em link = secondary" } ]
+    }
+  ],
+  "looks": [ { "name": "default" } ]
+}

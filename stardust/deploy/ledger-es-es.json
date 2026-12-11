@@ -1,0 +1,11 @@
+{
+  "/es-es/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-11T14:44:50.923Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

@@ -1,0 +1,2127 @@
+[live-session] waiting to pace live navigations to www.cupra.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 788 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/es-es-1440/vdiff-iter4/
+
+build red flags (advisory): 
+  • HEADING FACE ×53: "cupra-screen" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • FLUSH-LEFT TEXT: <h3> "Ofertas de coches eléctricos" sits at left -2116px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+  • FLUSH-LEFT TEXT: <p> "Una inspiración para quienes" sits at left -2116px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+  • FLUSH-LEFT TEXT: <h3> "Ofertas de coches híbridos:" sits at left -956px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+  • FLUSH-LEFT TEXT: <p> "Disfruta del rendimiento CUP" sits at left -956px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+  • FLUSH-LEFT TEXT: <h3> "CUPRA SHOP" sits at left -436px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+  • FLUSH-LEFT TEXT: <h3> "KINGS LEAGUE" sits at left -97px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 8474,
+  "textLen": 15058,
+  "images": [
+   {
+    "src": "track?action=pageView&env=js-web&tag_version=8.17.19_945815a&provider=tag&buyer_pixel_id=3938&referer=https%3A%2F%2Fwww.cupra.com%2Fes-es%2F&user_session_id=a2130690-85df-4ab4-b44a-fd1ccd9005cc&hasConsent=true&cht=timeout&page_view_id=e957653fa4cc2c60&nav_type=navigate&rsrc=none&clk=0&frm=0&cl_sent=0&cls=none&zone=usCanada",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "chrome.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "safari.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "edge.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "firefox.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "opera.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "firefox.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "chrome.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "opera.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "edge.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "safari.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-cupra.svg",
+    "natural": "284x48",
+    "rendered": "284x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-born.jpg",
+    "natural": "0x0",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "cupra-leon-sportstourer-red-thread-campaign.jpg",
+    "natural": "0x0",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt.jpg",
+    "natural": "0x0",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-electric-cars-offers.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-terramar-offer.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fleet-offer.jpg",
+    "natural": "2880x1534",
+    "rendered": "2128x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-electric-cars-offers.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-terramar-offer.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fleet-offer.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "coverCar.png",
+    "natural": "960x643",
+    "rendered": "400x268",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-connect.jpg",
+    "natural": "940x940",
+    "rendered": "203x203",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-book-appointment.jpg",
+    "natural": "940x940",
+    "rendered": "229x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-for-business.jpg",
+    "natural": "940x940",
+    "rendered": "263x263",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-owners.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "336x336",
+    "rendered": "372x372",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-connect.jpg",
+    "natural": "940x940",
+    "rendered": "470x470",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-book-appointment.jpg",
+    "natural": "940x940",
+    "rendered": "372x372",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-for-business.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-owners.jpg",
+    "natural": "940x940",
+    "rendered": "263x263",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "336x336",
+    "rendered": "229x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-connect.jpg",
+    "natural": "940x940",
+    "rendered": "203x203",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-book-appointment.jpg",
+    "natural": "940x940",
+    "rendered": "182x182",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-for-business.jpg",
+    "natural": "940x940",
+    "rendered": "166x166",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-owners.jpg",
+    "natural": "940x940",
+    "rendered": "152x152",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "336x336",
+    "rendered": "140x140",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CUPRA+TAVASCAN+VZ+-+Detailed+view+of+the+Car+Charging+with+the+CUPRA+Charger.webp?sharpen=true&preferwebp=true&width=944&max-quality=85&smartcrop=horizontal-3-2&height=605",
+    "natural": "944x605",
+    "rendered": "518x605",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-electric-charging.webp?sharpen=true&preferwebp=true&width=401&max-quality=85&smartcrop=vertical-2-3&height=605",
+    "natural": "401x605",
+    "rendered": "401x605",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FLEET+-+CUPRA+RAVAL+-+Business+location+front+and+rear+design+charging+-+cenital+view.webp?sharpen=true&preferwebp=true&width=902&max-quality=85&smartcrop=horizontal-3-2&height=605",
+    "natural": "902x605",
+    "rendered": "670x454",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CUPRA+LEON+PA+5D+-+Charging+and+Connectivity+Wood+house.webp?sharpen=true&preferwebp=true&width=902&max-quality=85&smartcrop=horizontal-3-2&height=605",
+    "natural": "902x605",
+    "rendered": "670x454",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-sound-makers.jpg",
+    "natural": "614x1100",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "alexia-putellas-tribu-cupra-junto-born.jpg",
+    "natural": "614x1110",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-beyond-rebel.jpg",
+    "natural": "704x1254",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-custom-cupra-by-abt.webp?width=307&sharpen=true&max-quality=100&smartcrop=vertical-9-16&height=550",
+    "natural": "307x550",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-music.jpg",
+    "natural": "614x1100",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-padel.jpg",
+    "natural": "614x1100",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-shop.jpg",
+    "natural": "614x1000",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-kings-league.jpg",
+    "natural": "614x1110",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "spain.png",
+    "natural": "33x19",
+    "rendered": "20x11",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "thumbnail_LOGO_RGB_OXYGEN-WHITE_v2.png",
+    "natural": "696x99",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=30000770&Ver=2&mid=d7584969-e3b3-4ab9-94e5-99080a645128&bo=2&sid=86979a60f54011f1965e19cde1a79b12&vid=8697f620f54011f1ac5b79775665a664&vids=0&msclkid=N&clxid=N&pi=918639831&lg=es-ES&sw=1440&sh=1000&sc=24&tl=CUPRA%3A%20Una%20nueva%20generaci%C3%B3n%20de%20coches%20h%C3%ADbridos%20y%20el%C3%A9ctricos%20%7C%20CUPRA%20Espa%C3%B1a&p=https%3A%2F%2Fwww.cupra.com%2Fes-es%2F&r=&lt=8265&evt=pageLoad&sv=2&asc=G&cdb=AQET&rn=861622",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "?adv=36om29a&ct=0:zu23a71&fmt=3&gdpr={applicable:0|1}&gdpr_consent={IAB_consent_string}",
+    "natural": "1x1",
+    "rendered": "1x1",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "piramide.svg",
+    "natural": "32x32",
+    "rendered": "32x32",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "piramide.svg",
+    "natural": "32x32",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Nuevo CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "RAVAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "TERRAMAR",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Nuevo CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "BORN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "FORMENTOR",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "LEÓN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "LEÓN SPORTSTOURER",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "TAVASCAN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Las últimas ofertas de coches CU",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Las últimas ofertas de coches CU",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches eléctricos",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches híbridos:",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches nuevos",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches eléctricos",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches híbridos:",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches nuevos",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Vehículos EN STOCK",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DESCUBRE CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Vehículos de ocasión",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reservar Cita Taller",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cupra for business",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Propietarios",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA APPROVED",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Vehículos de ocasión",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reservar Cita Taller",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cupra for business",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Propietarios",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA APPROVED",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Vehículos de ocasión",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reservar Cita Taller",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cupra for business",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Propietarios",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA APPROVED",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Descubre nuestra gama de coches ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Enchufa y recarga",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Descubre la carga pública",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¿Dudas sobre pasarte al eléctric",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ventajas e incentivos para coche",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explora el universo CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA SOUND MAKERS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "EMBAJADORES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "BEYOND REBEL, RAVAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA Raval VZ CUSTOM CUPRA by A",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA MUSIC",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "PÁDEL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA SHOP",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "KINGS LEAGUE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Ofertas y flotas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Ofertas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Red CUPRA",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Propietarios",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Desde",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "Desde",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "Desde",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "Desde",
+    "color": "rgb(250, 250, 250)"
+   }
+  ],
+  "flushText": [
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches eléctricos",
+    "left": -2116
+   },
+   {
+    "tag": "p",
+    "text": "Una inspiración para quienes",
+    "left": -2116
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches híbridos:",
+    "left": -956
+   },
+   {
+    "tag": "p",
+    "text": "Disfruta del rendimiento CUP",
+    "left": -956
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA SOUND MAKERS",
+    "left": -161
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "cmp-car-range-hero-item__container",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-car-range-hero-item__container",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-car-range-hero-item__container",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-car-range-hero-item__container",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-car-range-hero-item__container",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-car-range-hero-item__container",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-car-range-hero-item__container",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "ds-typography",
+    "width": 949,
+    "left": 245
+   },
+   {
+    "sel": "ds-typography",
+    "width": 949,
+    "left": 245
+   },
+   {
+    "sel": "cmp-scroll-collapse-card",
+    "width": 1128,
+    "left": -2156
+   },
+   {
+    "sel": "cmp-scroll-collapse-card",
+    "width": 1128,
+    "left": -996
+   },
+   {
+    "sel": "cmp-scroll-collapse-card",
+    "width": 1128,
+    "left": 164
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 8434,
+  "textLen": 14897,
+  "images": [
+   {
+    "src": "logo-cupra.svg",
+    "natural": "284x48",
+    "rendered": "284x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "1745x982",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-born.jpg",
+    "natural": "2880x1620",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-red-thread-campaign.jpg",
+    "natural": "2880x1620",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt.jpg",
+    "natural": "2880x1620",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "1745x982",
+    "rendered": "160x90",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-electric-cars-offers.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-terramar-offer.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fleet-offer.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-electric-cars-offers.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-terramar-offer.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fleet-offer.jpg",
+    "natural": "2880x1534",
+    "rendered": "1128x530",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "coverCar.png",
+    "natural": "960x643",
+    "rendered": "400x268",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-connect.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-book-appointment.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-for-business.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-owners.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "336x336",
+    "rendered": "372x372",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-connect.jpg",
+    "natural": "940x940",
+    "rendered": "470x470",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-book-appointment.jpg",
+    "natural": "940x940",
+    "rendered": "372x372",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-for-business.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-owners.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "336x336",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-connect.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-book-appointment.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-for-business.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-owners.jpg",
+    "natural": "940x940",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "336x336",
+    "rendered": "308x308",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "render-raval-8e8bf518.png",
+    "natural": "1920x1080",
+    "rendered": "353x199",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CUPRA+TAVASCAN+VZ+-+Detailed+view+of+the+Car+Charging+with+the+CUPRA+Charger.webp",
+    "natural": "944x605",
+    "rendered": "518x605",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-electric-charging.webp",
+    "natural": "401x605",
+    "rendered": "401x605",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "FLEET+-+CUPRA+RAVAL+-+Business+location+front+and+rear+design+charging+-+cenital+view.webp",
+    "natural": "902x605",
+    "rendered": "670x454",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CUPRA+LEON+PA+5D+-+Charging+and+Connectivity+Wood+house.webp",
+    "natural": "902x605",
+    "rendered": "670x454",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-shop.jpg",
+    "natural": "614x1000",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-kings-league.jpg",
+    "natural": "614x1110",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-sound-makers.jpg",
+    "natural": "614x1100",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "alexia-putellas-tribu-cupra-junto-born.jpg",
+    "natural": "614x1110",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-beyond-rebel.jpg",
+    "natural": "704x1254",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-custom-cupra-by-abt.webp",
+    "natural": "307x550",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-music.jpg",
+    "natural": "614x1100",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-padel.jpg",
+    "natural": "614x1100",
+    "rendered": "307x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "spain.png",
+    "natural": "33x19",
+    "rendered": "20x11",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "Nuevo CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "RAVAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "TERRAMAR",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Nuevo CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "BORN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "FORMENTOR",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "LEÓN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "LEÓN SPORTSTOURER",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "TAVASCAN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "72px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Las últimas ofertas de coches CU",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Las últimas ofertas de coches CU",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches eléctricos",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches híbridos:",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches nuevos",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches eléctricos",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches híbridos:",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches nuevos",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Vehículos EN STOCK",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DESCUBRE CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Vehículos de ocasión",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reservar Cita Taller",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cupra for business",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Propietarios",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA APPROVED",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Vehículos de ocasión",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reservar Cita Taller",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cupra for business",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Propietarios",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA APPROVED",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Vehículos de ocasión",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reservar Cita Taller",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Cupra for business",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Propietarios",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUPRA APPROVED",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Descubre nuestra gama de coches ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Enchufa y recarga",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Descubre la carga pública",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¿Dudas sobre pasarte al eléctric",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ventajas e incentivos para coche",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Explora el universo CUPRA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA SHOP",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "KINGS LEAGUE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA SOUND MAKERS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "EMBAJADORES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "BEYOND REBEL, RAVAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA Raval VZ CUSTOM CUPRA by A",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA MUSIC",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "PÁDEL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Ofertas y flotas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Ofertas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Red CUPRA",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Propietarios",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Desde",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "Desde",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "Desde",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "Desde",
+    "color": "rgb(250, 250, 250)"
+   }
+  ],
+  "flushText": [
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches eléctricos",
+    "left": -2116
+   },
+   {
+    "tag": "p",
+    "text": "Una inspiración para quienes",
+    "left": -2116
+   },
+   {
+    "tag": "h3",
+    "text": "Ofertas de coches híbridos:",
+    "left": -956
+   },
+   {
+    "tag": "p",
+    "text": "Disfruta del rendimiento CUP",
+    "left": -956
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA SHOP",
+    "left": -436
+   },
+   {
+    "tag": "h3",
+    "text": "KINGS LEAGUE",
+    "left": -97
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "hero__cars-track",
+    "width": 1547,
+    "left": 40
+   },
+   {
+    "sel": "offers__top",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "offers__top",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "offer-card",
+    "width": 1128,
+    "left": -2156
+   },
+   {
+    "sel": "offer-card",
+    "width": 1128,
+    "left": -996
+   }
+  ]
+ }
+}

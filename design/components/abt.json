@@ -1,0 +1,63 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "abt",
+  "title": "Centred slide cards",
+  "anatomy": [
+    {
+      "part": "top",
+      "selector": ".abt-top",
+      "description": "Title."
+    },
+    {
+      "part": "list",
+      "selector": ".abt-list",
+      "description": "Coverflow: active centred, neighbours scaled, click to centre."
+    },
+    {
+      "part": "card",
+      "selector": ".abt-card",
+      "description": "Square image, title, text and CTA (active only).",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "top"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "description": "Rows: image | h3, paragraph, strong link.",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "title",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext"
+        },
+        {
+          "name": "cta",
+          "type": "link"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

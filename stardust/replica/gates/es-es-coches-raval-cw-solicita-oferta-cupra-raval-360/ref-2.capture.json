@@ -1,0 +1,35 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+  "width": 360,
+  "vh": 900,
+  "height": 5253,
+  "chunks": 6,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 6,
+    "late": 2
+  },
+  "heightChange": {
+    "initial": 5277,
+    "final": 5253
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 12,
+    "intervals": 9,
+    "chains": 3,
+    "delays": [
+      2000,
+      5000,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "at": "2026-12-11T13:19:18.343Z"
+}

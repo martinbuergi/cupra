@@ -1,0 +1,61 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "anav",
+  "title": "Anchor navigation",
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".anav-bar",
+      "description": "Glass bar fixed at the viewport bottom."
+    },
+    {
+      "part": "links",
+      "selector": ".anav-links",
+      "description": "In-page anchor links; the current one carries aria-current."
+    },
+    {
+      "part": "cta",
+      "selector": ".anav-cta",
+      "description": "ds-button hosts (shadow link over the authored label), shown past the hero.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "links",
+      "type": "list",
+      "required": true,
+      "part": "links",
+      "description": "List of #anchor links; targets are sections with Anchor metadata.",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "cta",
+      "description": "CTA paragraphs.",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link",
+          "description": "em link = secondary, strong link = primary"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    },
+    {
+      "name": "is-scrolled",
+      "class": "is-scrolled"
+    }
+  ]
+}

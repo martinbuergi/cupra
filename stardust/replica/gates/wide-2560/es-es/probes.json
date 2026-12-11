@@ -1,0 +1,114 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-11T16:10:57.664Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 1,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 9,
+   "offPage": 19,
+   "textNodes": 206,
+   "controls": 95,
+   "total": 1
+  },
+  "groups": [
+   {
+    "kind": "CONTROL HIDDEN",
+    "advisory": false,
+    "n": 1,
+    "clipper": "div.offers-pin",
+    "path": "div.offers-box > div.offers-btn > p.button-wrapper > a.button.secondary",
+    "text": "ver ofertas",
+    "cutMin": 40,
+    "cutMax": 40
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.universe-rail",
+    "path": "div.universe-rail > div.universe-track.is-moving > div.ucard.swiper-slide-prev > a.ucard-link",
+    "text": "beyond rebel, raval",
+    "cutMin": 14,
+    "cutMax": 68
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offer-card-title",
+    "path": "div.offer-card > div.offer-card-content > div.offer-card-title > h3#ofertas-de-coches-eléctricos",
+    "text": "ofertas de coches eléctricos",
+    "cutMin": 251,
+    "cutMax": 251
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offer-card-text",
+    "path": "div.offer-card > div.offer-card-content > div.offer-card-text > p",
+    "text": "una inspiración para quienes buscan emociones fuertes.",
+    "cutMin": 285,
+    "cutMax": 285
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offers-pin",
+    "path": "div.offer-card-content > div.offer-card-btn > p.button-wrapper > a.button.primary",
+    "text": "descubre la selección",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.offers-pin",
+    "path": "div.offer-card-content > div.offer-card-btn > p.button-wrapper > a.button.primary",
+    "text": "descubre la selección",
+    "cutMin": 116,
+    "cutMax": 116
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.discover-list",
+    "path": "div.dcard.dcard-out-r > div.dcard-image.dcard-image-ia > div.dcard-ia > p",
+    "text": "generado por ia",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.universe-rail",
+    "path": "div.universe-rail > div.universe-track.is-moving > div.ucard > a.ucard-link",
+    "text": "cupra sound makers",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.universe-rail",
+    "path": "div.ucard > a.ucard-link > div.ucard-title > h3#cupra-sound-makers",
+    "text": "cupra sound makers",
+    "cutMin": 0,
+    "cutMax": 0
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

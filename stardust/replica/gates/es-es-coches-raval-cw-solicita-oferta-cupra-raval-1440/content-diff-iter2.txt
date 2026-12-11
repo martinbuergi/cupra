@@ -1,0 +1,45 @@
+[live-session] waiting to pace live navigations to www.cupra.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 921 ms
+
+Content diff @ 1440px (profile "generic", roots: .container-body, header, footer)
+root ".container-body"
+  source: 514 text nodes — 4 headings, 141 eyebrows, 10 CTAs, 359 body; 4 img
+  build: 511 text nodes — 4 headings, 141 eyebrows, 10 CTAs, 356 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 38 / build 38
+  attributes (placeholder/aria-label/title): source 17 / build 18; icons: source 17 / build 1
+root "header"
+  source: 3 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 1 body; 1 img
+  build: 3 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 1 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 0 / build 0
+root "footer"
+  source: 66 text nodes — 2 headings, 0 eyebrows, 62 CTAs, 2 body; 1 img
+  build: 66 text nodes — 2 headings, 0 eyebrows, 62 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 13 / build 13
+  attributes (placeholder/aria-label/title): source 8 / build 8; icons: source 1 / build 1
+
+Findings: 24 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 24
+  🟡 MISSING BODY [.container-body]: source body "99kW (135CV) | Batería 37kWh"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "Endurance 155kW (210CV) | Batería 51,5kWh"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [.container-body]: source body "VZ 166kW (226CV) | Batería 51,5kWh"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING TITLE [.container-body]: source <img> title="Image" has no build <img> with that title (build <img> titles: "Image", "Image"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [.container-body]: build <button> aria-label="Siguiente opción" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [.container-body]: build <button> aria-label="Siguiente" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "automático manual" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "automático manual" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "gasolina diésel híbrido enchufable (phev" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "gasolina diésel híbrido enchufable (phev" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "al contado financiado renting" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "al contado financiado renting" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg no viewBox / 0 shape(s) (0×0) at "nombre *" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg no viewBox / 0 shape(s) (0×0) at "apellidos *" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg no viewBox / 0 shape(s) (0×0) at "teléfono *" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg no viewBox / 0 shape(s) (0×0) at "e-mail *" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "whatsapp teléfono" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "whatsapp teléfono" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "inmediatamente 0-3 meses 3-6 meses 6-9 m" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (48×48) at "inmediatamente 0-3 meses 3-6 meses 6-9 m" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "sí no" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source empty icon box (0×0) at "sí no" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING ICON [.container-body]: source inline svg 0 0 36 36 / 2 shape(s) (0×0) at "¡muchas gracias! tus comentarios nos ayu" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA ICON [.container-body]: build inline svg 0 0 24 24 / 1 shape(s) (0×0) at "siguiente opción" has no source source. Build-only icon — confirm it is intended.

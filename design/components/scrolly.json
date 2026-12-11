@@ -1,0 +1,65 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "scrolly",
+  "title": "Scrollytelling",
+  "anatomy": [
+    {
+      "part": "stage",
+      "selector": ".scrolly-stage",
+      "description": "Pinned canvas stage."
+    },
+    {
+      "part": "chapter",
+      "selector": ".scrolly-sec",
+      "description": "Chapter title layer (h2 rows), scroll-faded.",
+      "repeats": true
+    },
+    {
+      "part": "highlight",
+      "selector": ".scrolly-hl",
+      "description": "Highlight card (h3 rows), scroll-faded, left or right.",
+      "repeats": true
+    },
+    {
+      "part": "controls",
+      "selector": ".scrolly-ctl",
+      "description": "Step-control labels, hidden as on the source."
+    }
+  ],
+  "properties": [
+    {
+      "name": "layers",
+      "type": "list",
+      "required": true,
+      "description": "One row per layer: heading + paragraph.",
+      "of": [
+        {
+          "name": "title",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext"
+        }
+      ]
+    },
+    {
+      "name": "controls",
+      "type": "list",
+      "part": "controls",
+      "description": "Counter, current name, skip label.",
+      "of": [
+        {
+          "name": "label",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

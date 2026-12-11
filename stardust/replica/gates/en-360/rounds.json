@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "stages": {
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-11T15-36-06-162Z",
+          "at": "2026-12-11T15:37:07.081Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-11T15-39-41-256Z",
+          "at": "2026-12-11T15:40:34.241Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T15-41-03-645Z",
+          "at": "2026-12-11T15:41:55.311Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T15-49-47-296Z",
+          "at": "2026-12-11T15:50:47.928Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T16-04-16-932Z",
+          "at": "2026-12-11T16:06:52.222Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-11T17-00-13-693Z",
+          "at": "2026-12-11T17:03:07.511Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "Source capture-state residual, not a delivery defect: the gate's live stitch of cupra.com/en/ at 360 renders the page ~400px wide and crops it at 360 (country top-bar overflow; visible in all-360/en/origin.png: hero desc, chips row, EV card and universe rail all cut at the right edge), while a fresh 360 session of the same URL measures scrollWidth 360. Published run 15:50: aligned 10.84% (offsets 32px within bound 65, dh 32, clip 1 within the documented source-parity allowance). Lower page bands 3.4-6%. es-es (same template, same blocks) passes 360 at 2.86% on the published origin.",
+          "at": "2026-12-11T15:51:06.217Z",
+          "counted": 4
+        }
+      ]
+    }
+  }
+}

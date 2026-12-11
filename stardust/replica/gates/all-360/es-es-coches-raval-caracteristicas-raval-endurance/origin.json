@@ -1,0 +1,11 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-endurance",
+  "log": [
+    "timers held: 23 of ≥ 2000 ms (10 interval(s), 13 timeout chain link(s); delays 2000, 5000, 5500, 10000, 30000, 86400000 ms) — a timeout chain is held after its first tick: that region shows the state after one advance",
+    "stitched stardust/replica/gates/all-360/es-es-coches-raval-caracteristicas-raval-endurance/origin.png: 360x7883 from 9 chunks"
+  ],
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-11T17:01:07.090Z"
+}

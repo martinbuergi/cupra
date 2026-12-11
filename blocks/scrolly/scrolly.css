@@ -1,0 +1,193 @@
+/* scrolly — pinned stage; layers are fixed and driven by scrolly.js */
+.scrolly {
+  --hs: 24px;
+  --hs-lh: 32px;
+  --hxs: 18px;
+  --hxs-lh: 26px;
+  --scrolly-border: rgb(250 250 250 / 10%);
+
+  position: relative;
+  z-index: 1;
+  height: calc(100vh * 12.5622);
+  pointer-events: none;
+}
+
+.scrolly .scrolly-stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.scrolly .scrolly-canvas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: calc(100vh * 16 / 9);
+  min-width: 100%;
+  height: 100vh;
+}
+
+.scrolly .scrolly-sec {
+  position: fixed;
+  top: 20px;
+  left: 0;
+  z-index: 2;
+  width: 100%;
+  padding: 0 var(--margin);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.scrolly .scrolly-sec-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  color: var(--c-text-subtlest);
+  text-shadow: 0 0 3px #000;
+}
+
+.scrolly .scrolly-sec-info :is(h2, h3) {
+  font-size: var(--hs);
+  line-height: var(--hs-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+  color: var(--c-text);
+}
+
+.scrolly .scrolly-hl {
+  position: fixed;
+  z-index: 2;
+  top: 50%;
+  left: var(--margin);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.scrolly .scrolly-hl-info {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 256px;
+  padding: 16px;
+  overflow: hidden;
+  border: 1px solid var(--scrolly-border);
+  border-radius: 8px;
+  background:
+    linear-gradient(
+      179deg,
+      rgb(250 250 250 / 15%) 0.73%,
+      rgb(195 195 203 / 5%) 84.63%,
+      rgb(195 195 203 / 10%) 99.44%
+    ),
+    rgb(21 24 30 / 90%);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  color: var(--c-text-subtlest);
+}
+
+.scrolly .scrolly-hl-info :is(h3, h4) {
+  font-size: var(--hxs);
+  line-height: var(--hxs-lh);
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+  color: var(--c-text);
+}
+
+.scrolly .scrolly-ctl {
+  display: none;
+}
+
+.scrolly .scrolly-ctl-name {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+@media (width >= 480px) {
+  .scrolly .scrolly-hl-info {
+    width: 368px;
+  }
+}
+
+@media (width >= 768px) {
+  .scrolly .scrolly-hl-info {
+    width: 336px;
+  }
+
+  .scrolly .scrolly-hl-right {
+    left: auto;
+    right: calc(80px + var(--margin));
+  }
+
+  .scrolly .scrolly-sec {
+    top: 36px;
+    left: 50%;
+    max-width: 680px;
+    padding: 0;
+    transform: translateX(-50%);
+  }
+}
+
+@media (width >= 1024px) {
+  .scrolly .scrolly-hl-info {
+    width: 300px;
+  }
+
+  .scrolly .scrolly-hl-right {
+    right: calc(90px + var(--margin));
+  }
+
+  .scrolly .scrolly-sec-info :is(h2, h3) {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .scrolly .scrolly-sec {
+    top: 40px;
+    max-width: 860px;
+  }
+}
+
+@media (width < 1024px) {
+  .scrolly .scrolly-canvas {
+    width: calc(100vh * 16 / 9 + 4px);
+  }
+}
+
+@media (width >= 1440px) {
+  .scrolly {
+    --hs: 32px;
+    --hs-lh: 40px;
+    --hxs: 24px;
+    --hxs-lh: 32px;
+  }
+
+  .scrolly .scrolly-hl-info {
+    width: 420px;
+  }
+}

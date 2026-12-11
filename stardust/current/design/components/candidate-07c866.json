@@ -1,0 +1,17 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-07c866",
+  "title": "prefooter",
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": true
+    }
+  ]
+}

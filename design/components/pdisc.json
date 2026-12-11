@@ -1,0 +1,26 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "pdisc",
+  "title": "Page disclaimers",
+  "anatomy": [
+    {
+      "part": "container",
+      "selector": ".pdisc-container",
+      "description": "Justified legal paragraphs, revealed on scroll."
+    }
+  ],
+  "properties": [
+    {
+      "name": "paragraphs",
+      "type": "richtext",
+      "required": true,
+      "part": "container",
+      "description": "Legal paragraphs."
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

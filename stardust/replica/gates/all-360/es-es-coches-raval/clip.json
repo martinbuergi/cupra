@@ -1,0 +1,87 @@
+{
+ "url": "https://main--8535ca2b--aemcoder.aem.live/es-es/coches/raval",
+ "at": "2026-12-11T17:02:12.930Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 3,
+  "horizontal": 3,
+  "offPage": 2,
+  "textNodes": 101,
+  "controls": 92,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "ul",
+   "path": "div.pick-options > ul > li > span.pick-label",
+   "text": "plasma",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul",
+   "path": "ul > li > span.pick-label > em",
+   "text": "especial",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "ul",
+   "path": "div.pick-options > ul > li > span.pick-btn",
+   "text": "",
+   "cutMin": 12,
+   "cutMax": 12
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.anav-bar",
+   "path": "div.anav.block > div.anav-bar > span.anav-cta.anav-cta-secondary > a.secondary",
+   "text": "configúralo",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.anav-bar",
+   "path": "div.anav.block > div.anav-bar > span.anav-cta.anav-cta-primary > a.primary",
+   "text": "ver oferta",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 0,
+   "textNodes": 90,
+   "controls": 88,
+   "total": 0
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "flow": "replica",
+  "pageMap": {
+    "es-es": {
+      "type": "landing",
+      "branch": "A",
+      "tier": "archetype",
+      "status": "migrated"
+    },
+    "es-es-coches-raval": {
+      "type": "unique",
+      "branch": "A",
+      "tier": "archetype",
+      "status": "migrated"
+    },
+    "es-es-coches-raval-caracteristicas-raval-plus": {
+      "type": "program",
+      "branch": "A",
+      "tier": "archetype",
+      "status": "migrated"
+    },
+    "es-es-coches-raval-cw-solicita-oferta-cupra-raval": {
+      "type": "form",
+      "branch": "A",
+      "tier": "archetype",
+      "status": "migrated"
+    },
+    "en": {
+      "type": "landing",
+      "branch": "A'",
+      "tier": "sibling",
+      "archetype": "es-es",
+      "status": "extracted"
+    },
+    "es-es-coches-raval-caracteristicas-raval-endurance": {
+      "type": "program",
+      "branch": "A'",
+      "tier": "sibling",
+      "archetype": "es-es-coches-raval-caracteristicas-raval-plus",
+      "status": "extracted"
+    },
+    "es-es-coches-raval-caracteristicas-raval-vz": {
+      "type": "program",
+      "branch": "A'",
+      "tier": "sibling",
+      "archetype": "es-es-coches-raval-caracteristicas-raval-plus",
+      "status": "extracted"
+    }
+  },
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "es-es",
+        "es-es-coches-raval",
+        "es-es-coches-raval-caracteristicas-raval-plus",
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+      ],
+      "pages": 7,
+      "startedAt": "2026-12-11T13:26:27Z",
+      "endedAt": "2026-12-11T13:28:03Z",
+      "verdict": "plan: 7 pages (4 A archetype, 3 A' sibling deferred); approved branch rendered 4 archetypes: rendered 4, unchanged 0, refused 0, passthrough 0 (sources = prototypes with container-body div→main, stardust/migrate/sources/); modules[] set; 4 advanced approved→migrated"
+    },
+    "landing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "es-es"
+      ],
+      "pages": 1,
+      "slugs": [
+        "en"
+      ],
+      "args": "--archetype en=es-es",
+      "after": "rollout C-deliver unit C-archetype (es-es live + gated at published origin)",
+      "startedAt": "2026-12-11T15:11:29.859Z",
+      "endedAt": "2026-12-11T15:45:49.767Z",
+      "verdict": "render landing: rendered 1, unchanged 0, refused 0, passthrough 0"
+    },
+    "program": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "pages": 2,
+      "slugs": [
+        "es-es-coches-raval-caracteristicas-raval-endurance",
+        "es-es-coches-raval-caracteristicas-raval-vz"
+      ],
+      "args": "--archetype es-es-coches-raval-caracteristicas-raval-endurance=es-es-coches-raval-caracteristicas-raval-plus --archetype es-es-coches-raval-caracteristicas-raval-vz=es-es-coches-raval-caracteristicas-raval-plus",
+      "after": "rollout C-deliver unit C-archetype (raval-plus live + gated at published origin)",
+      "startedAt": "2026-12-11T15:26:50.682Z",
+      "endedAt": "2026-12-11T15:48:10.423Z",
+      "verdict": "render program: rendered 2, unchanged 0, refused 0, passthrough 0"
+    }
+  }
+}

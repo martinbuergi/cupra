@@ -1,0 +1,27 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-747612",
+  "title": "engine-data",
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "text",
+      "type": "richtext"
+    },
+    {
+      "name": "specs",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

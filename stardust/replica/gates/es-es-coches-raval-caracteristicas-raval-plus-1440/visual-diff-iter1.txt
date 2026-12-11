@@ -1,0 +1,547 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-1440/vdiff-iter1/
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 25 images, build renders 11. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+  • HEADING FACE ×7: "cupra-screen" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h1> "CUPRA RAVAL PLUS" is 24px Liberation Sans in build vs 16px cupra-screen in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3325,
+  "textLen": 353,
+  "images": [
+   {
+    "src": "track?action=pageView&env=js-web&tag_version=8.17.19_945815a&provider=tag&buyer_pixel_id=3938&referer=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-plus&user_session_id=7d306aa3-6a2d-48d2-932e-9680b215ed57&hasConsent=true&cht=timeout&page_view_id=3bc96f3090bc595e&nav_type=navigate&rsrc=none&clk=0&frm=0&cl_sent=0&cls=none&zone=usCanada",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "chrome.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "safari.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "edge.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "firefox.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "opera.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "firefox.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "chrome.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "opera.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "edge.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "safari.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-cupra.svg",
+    "natural": "284x48",
+    "rendered": "284x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-plus-versions.png",
+    "natural": "953x536",
+    "rendered": "790x444",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-plus-dimensions.png",
+    "natural": "780x552",
+    "rendered": "780x552",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "spain.png",
+    "natural": "33x19",
+    "rendered": "20x11",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "thumbnail_LOGO_RGB_OXYGEN-WHITE_v2.png",
+    "natural": "696x99",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=30000770&Ver=2&mid=3f5c1b52-2f1e-4005-87a9-881df1ec84d4&bo=2&sid=86979a60f54011f1965e19cde1a79b12&vid=8697f620f54011f1ac5b79775665a664&vids=0&msclkid=N&clxid=N&pi=918639831&lg=es-ES&sw=1440&sh=1000&sc=24&tl=Especificaciones%20del%20CUPRA%20Raval%20Plus%3A%20Bater%C3%ADa,%20volante%20multifunci%C3%B3n%20y%20control%20de%20distancia%20de%20aparcamiento%20%7C%20CUPRA&p=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval%2Fcaracteristicas-raval-plus&r=&lt=2018&evt=pageLoad&sv=2&asc=G&cdb=AQET&rn=591427",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "CUPRA RAVAL PLUS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "ASPECTOS DESTACADOS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "48px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "ELÉCTRICO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "48px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Batería de 37 kWh (99 kW) - 135 ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DIMENSIONES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DIMENSIONES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¿Y AHORA QUÉ?",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Ofertas y flotas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Ofertas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Red CUPRA",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Propietarios",
+    "color": "rgb(174, 174, 183)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "cmp-header-specs__container",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "title",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-engine-data__top",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-engine-dimensions__top",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-engine-dimensions__info",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cmp-shortcuts-links__container",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "cmp-disclaimer__text",
+    "width": 1320,
+    "left": 60
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 3325,
+  "textLen": 353,
+  "images": [
+   {
+    "src": "logo-cupra.svg",
+    "natural": "284x48",
+    "rendered": "284x48",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-plus-versions.png",
+    "natural": "953x536",
+    "rendered": "790x444",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-plus-dimensions.png",
+    "natural": "780x552",
+    "rendered": "780x552",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "spain.png",
+    "natural": "33x19",
+    "rendered": "20x11",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "CUPRA RAVAL PLUS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "ASPECTOS DESTACADOS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "48px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "ELÉCTRICO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "48px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Batería de 37 kWh (99 kW) - 135 ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DIMENSIONES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DIMENSIONES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¿Y AHORA QUÉ?",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Ofertas y flotas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Ofertas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Red CUPRA",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Propietarios",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Volver",
+    "color": "rgb(195, 195, 203)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "edata__top",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "dims__top",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "dims__content",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "shell",
+    "width": 1440,
+    "left": 0
+   },
+   {
+    "sel": "pdisc__container",
+    "width": 1400,
+    "left": 20
+   }
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cmedia",
+  "title": "Content + media",
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".cmedia-media",
+      "description": "Image, left, bleeding to the edge."
+    },
+    {
+      "part": "info",
+      "selector": ".cmedia-info",
+      "description": "Title, text, buttons."
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "media"
+    },
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "info"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "info"
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "info",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link",
+          "description": "em link = secondary, strong link = primary"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

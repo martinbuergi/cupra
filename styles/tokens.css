@@ -1,0 +1,53 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --font: cupra-screen, cupra-screen-fallback, arimo, "Liberation Sans", arial, sans-serif;
+  --c-bg: #15181e;
+  --c-text: #fafafa;
+  --c-text-subtle: #aeaeb7;
+  --c-text-subtlest: #d3d6d9;
+  --c-label: #c3c3cb;
+  --c-ink: #09090b;
+  --c-divider: rgb(250 250 250 / 10%);
+  --c-glass: rgb(9 9 11 / 30%);
+  --card-bg: linear-gradient(179deg, rgb(250 250 250 / 15%) 0%, rgb(195 195 203 / 5%) 85%, rgb(195 195 203 / 10%) 100%);
+  --control-bg: linear-gradient(179deg, rgb(250 250 250 / 30%) 0%, rgb(195 195 203 / 15%) 95%, rgb(195 195 203 / 15%) 100%);
+  --copper: linear-gradient(47deg, #b2764d 0%, #885a3b 65%, #6c472f 100%);
+  --ls: 0.5px;
+  --margin: 16px;
+  --header-h: 72px;
+  --nav-height: var(--header-h);
+  --max-width: 1920px;
+  --background-color: var(--c-bg);
+}
+
+@media (width >= 480px) {
+  :root {
+    --margin: 24px;
+  }
+}
+
+@media (width >= 768px) {
+  :root {
+    --margin: 32px;
+    --header-h: 88px;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --margin: 40px;
+  }
+}
+
+@media (width >= 1440px) {
+  :root {
+    --header-h: 96px;
+  }
+}
+
+@media (width >= 1920px) {
+  :root {
+    --margin: 48px;
+  }
+}

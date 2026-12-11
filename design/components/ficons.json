@@ -1,0 +1,50 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "ficons",
+  "title": "Feature highlights",
+  "anatomy": [
+    {
+      "part": "title",
+      "selector": ".ficons-title",
+      "description": "Centred heading."
+    },
+    {
+      "part": "item",
+      "selector": ".ficons-list li",
+      "description": "Icon over label.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "features",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "description": "List items: :icon-name: + label (icons from /icons/).",
+      "of": [
+        {
+          "name": "icon",
+          "type": "text",
+          "description": ":icon-name: token"
+        },
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-11T09:50:19.358Z",
+  "url": "https://www.cupra.com/es-es/",
+  "width": 1440,
+  "vh": 900,
+  "height": 9154,
+  "settle": true,
+  "chunks": 11,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 7,
+    "late": 2
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 10,
+    "chains": 3,
+    "delays": [
+      2000,
+      5000,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 9154,
+    "pct": 3.91,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    9154,
+    9154
+  ],
+  "noiseFloor": 0.04,
+  "heightSpread": 0,
+  "outside": 0.01,
+  "variable": [
+    {
+      "y": 1272,
+      "h": 36,
+      "pct": 0.7
+    },
+    {
+      "y": 1332,
+      "h": 56,
+      "pct": 0.8
+    },
+    {
+      "y": 1492,
+      "h": 116,
+      "pct": 0.9
+    },
+    {
+      "y": 2072,
+      "h": 76,
+      "pct": 0.6
+    },
+    {
+      "y": 2232,
+      "h": 56,
+      "pct": 0.9
+    },
+    {
+      "y": 2372,
+      "h": 36,
+      "pct": 0.7
+    }
+  ],
+  "variableShare": 4.11,
+  "maskArg": "1272:36,1332:56,1492:116,2072:76,2232:56,2372:36",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-11T09:51:18.848Z",
+  "flags": {
+    "consent": "#onetrust-accept-btn-handler",
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "es-ES",
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

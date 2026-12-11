@@ -1,0 +1,46 @@
+{
+  "round": "iter3",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/diff-iter3.png",
+    "json": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/pixel-iter3.json",
+    "pct": 1.44,
+    "alignedPct": 1.37,
+    "alignedUsed": true,
+    "totalShift": 43,
+    "steps": [
+      {
+        "y": 3047,
+        "shift": -4,
+        "cumulative": -4
+      },
+      {
+        "y": 3600,
+        "shift": 4,
+        "cumulative": 0
+      },
+      {
+        "y": 7727,
+        "shift": -35,
+        "cumulative": -35
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 2667,
+    "noiseFloor": 1.05,
+    "reason": "offsets: 3 step(s), 43px total — −4px at y=3047, +4px at y=3600, −35px at y=7727 (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-11T12:43:44.469Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "4772:156,4952:36,5012:196,5232:36,5292:456,5772:396,6192:36,6252:196,6472:176,6672:196,6892:256,7172:36,7232:516"
+  },
+  "probes": {},
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-11T12:47:48.243Z"
+}

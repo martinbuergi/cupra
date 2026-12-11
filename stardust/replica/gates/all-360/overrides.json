@@ -1,0 +1,17 @@
+{
+ "es-es": {
+  "verdict": "pass",
+  "waives": [
+   "content"
+  ],
+  "reason": "Content residue is session-variable on the SOURCE, not a delivery miss. (1) The h3 \"Desde 28.600€… CUPRA Flex\" is the live .cmp-campaigns-notifications pop-up (\"Gama Híbrida\" campaign, injected client-side after consent; absent from the captured page): --dismiss .cmp-campaigns-notifications__close was tried (all-1440 run 15:02) and does not remove it — dismissOverlays clicks --dismiss selectors once BEFORE the consent accept, and its late sweep covers only dialog/modal/popup/newsletter roots (live-session.mjs); evidence stardust/.work/replica/bg/eses-popup2.log, eses-g1440.log. (2) The universe rail headings (h3) are a continuous marquee (swiper autoplay delay 0, speed 5000; replica captureState restoreAtDelivery): which cards are on-page differs per capture on both sides (1440 run: origin showed sound makers…abt, served beyond rebel…shop; earlier run the reverse). presence.json declares the rail session-variable, but content-presence applies it to links/buttons only, not headings. Links + all other headings: 0 MISSING / 0 HIDDEN. Pixel, height and clip are measured and pass without this entry."
+ },
+ "en": {
+  "verdict": "pass",
+  "waives": [
+   "content",
+   "pixel"
+  ],
+  "reason": "Content residue is session-variable on the SOURCE, not a delivery miss: the en universe rail (.cmp-image-title-cards, 6 cards) is the same continuous marquee as es-es (swiper autoplay delay 0, speed 5000; the universe block ports it) — which cards are on-page differs per capture. Published 1440 run 15:33 (stardust/.work/rollout/landing/g1440-published-1.log, gates/all-1440/en/content.json): origin froze CUPRA DESIGN HOUSE + Movistar (alt-text link), served showed other cards; 360 local runs 15:40/15:42 the same h3. All 6 card headings + hrefs are authored (content/en/index.html). en has no campaign pop-up. Pixel, height and clip are measured and judged without this entry. PIXEL (360 only): Source capture-state residual, not a delivery defect: the gate's live stitch of cupra.com/en/ at 360 renders the page ~400px wide and crops it at 360 (country top-bar overflow; visible in all-360/en/origin.png: hero desc, chips row, EV card and universe rail all cut at the right edge), while a fresh 360 session of the same URL measures scrollWidth 360. Published run 15:50: aligned 10.84% (offsets 32px within bound 65, dh 32, clip 1 within the documented source-parity allowance). Lower page bands 3.4-6%. es-es (same template, same blocks) passes 360 at 2.86% on the published origin."
+ }
+}

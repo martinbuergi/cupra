@@ -1,0 +1,46 @@
+/* disc — offer disclaimers (prototype section.disc) */
+
+.disc {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  background: var(--c-bg);
+  color: var(--c-text-subtle);
+}
+
+.disc .disc-item {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto 8px;
+  padding: 0 16px;
+}
+
+.disc .disc-item:last-child {
+  margin-bottom: 0;
+}
+
+.disc .disc-index {
+  flex: none;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--c-text-subtlest);
+}
+
+.disc .disc-text p {
+  margin: 0;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+}
+
+@media (width >= 1024px) {
+  .disc .disc-item {
+    padding: 0 40px;
+  }
+}
+

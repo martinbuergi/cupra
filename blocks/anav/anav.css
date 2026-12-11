@@ -1,0 +1,127 @@
+/* anav — anchor navigation (ds-secondary-navigation), fixed at the bottom of the viewport */
+.anav {
+  --anav-border: rgb(250 250 250 / 10%);
+
+  position: fixed;
+  left: 0;
+  bottom: 8px;
+  z-index: 90;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0 8px;
+  pointer-events: none;
+}
+
+.anav .anav-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  max-width: 100%;
+  padding: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border: 1px solid var(--anav-border);
+  border-radius: 8px;
+  background: rgb(250 250 250 / 10%);
+  backdrop-filter: blur(20px);
+  pointer-events: auto;
+}
+
+.anav .anav-links,
+.anav .anav-links ul,
+.anav .anav-links li {
+  display: contents;
+}
+
+.anav .anav-links a {
+  flex: none;
+  display: flex;
+  align-items: center;
+  height: 48px;
+  padding: 12px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  color: var(--c-text-subtlest);
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.anav .anav-links a[aria-current] {
+  border-color: rgb(250 250 250 / 60%);
+  background: rgb(250 250 250 / 15%);
+  color: var(--c-text);
+}
+
+/* before the hero is scrolled past, the CTAs wait outside the bar's flow, clipped by it */
+.anav .anav-cta {
+  position: absolute;
+  top: 8px;
+  left: 100%;
+  display: inline-flex;
+  flex: none;
+  margin-left: 8px;
+  pointer-events: none;
+}
+
+.anav.is-scrolled .anav-cta {
+  position: static;
+  pointer-events: auto;
+}
+
+@media (width >= 480px) {
+  .anav {
+    bottom: 12px;
+    padding: 0 12px;
+  }
+}
+
+@media (width >= 768px) {
+  .anav {
+    bottom: 16px;
+    padding: 0 16px;
+  }
+}
+
+@media (width < 480px) {
+  .anav.is-scrolled .anav-cta-secondary {
+    display: none;
+  }
+}
+
+/* small screens: collapsed to the selected entry (list icon), full width */
+@media (width < 768px) {
+  .anav .anav-bar {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .anav .anav-links a:not([aria-current]) {
+    display: none;
+  }
+
+  .anav .anav-links a[aria-current] {
+    position: relative;
+    height: 40px;
+    padding: 8px 12px 8px 40px;
+    font-size: 14px;
+    line-height: 20px;
+    background-color: rgb(250 250 250 / 8%);
+  }
+
+  .anav .anav-links a[aria-current]::before {
+    content: '';
+    position: absolute;
+    left: 14px;
+    top: 10px;
+    width: 20px;
+    height: 20px;
+    background: currentcolor;
+    mask: url('/icons/list.svg') no-repeat center / contain;
+  }
+}

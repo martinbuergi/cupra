@@ -1,0 +1,71 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "discover",
+  "title": "Discover",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".discover-top",
+      "description": "Section title."
+    },
+    {
+      "part": "list",
+      "selector": ".discover-list",
+      "description": "Centred coverflow at rest: active card, two scaled neighbours a side."
+    },
+    {
+      "part": "card",
+      "selector": ".dcard",
+      "description": "Square image (+ optional badge), title, text, button.",
+      "repeats": true
+    },
+    {
+      "part": "badge",
+      "selector": ".dcard-ia",
+      "description": "Image badge (tag icon + label), e.g. \"Generado por IA\"."
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "head"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "badge",
+          "type": "text"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext"
+        },
+        {
+          "name": "cta",
+          "type": "link"
+        }
+      ]
+    }
+  ]
+}

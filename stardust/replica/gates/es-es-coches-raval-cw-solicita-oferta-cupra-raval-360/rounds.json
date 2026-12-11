@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-11T13:20:06.262Z",
+          "verdict": "pass",
+          "kind": "first"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "360 height delta +55px is the live footer accordion capture state (frozen origin 5288 vs 5253 between its own captures, footer rows masked as self-varying; chrome-parity quiet, canon footer 3544 unchanged) — same residual as es-es-coches-raval and raval-plus; pixel 0.42%, content-diff 0/0, Clipped 0",
+          "at": "2026-12-11T13:20:23.499Z",
+          "counted": 1
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-11T15-33-22-033Z",
+          "at": "2026-12-11T15:34:20.220Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-11T16-04-16-932Z",
+          "at": "2026-12-11T16:06:52.212Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T17-00-13-693Z",
+          "at": "2026-12-11T17:03:07.503Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

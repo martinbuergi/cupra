@@ -1,0 +1,2196 @@
+[live-session] waiting to pace live navigations to www.cupra.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 881 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/es-es-coches-raval-360/vdiff-iter1/
+
+build red flags (advisory): 
+  • HEADING FACE ×55: "cupra-screen" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • FLUSH-LEFT TEXT: <h3> "LUCES CON PROPÓSITO" sits at left -213px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+  • FLUSH-LEFT TEXT: <p> "Las luces Matrix LED ilumina" sits at left -213px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 22442,
+  "textLen": 330,
+  "images": [
+   {
+    "src": "track?action=pageView&env=js-web&tag_version=8.17.19_945815a&provider=tag&buyer_pixel_id=3938&referer=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval&user_session_id=326435a7-acdc-4a6b-9d09-80021f8f1240&hasConsent=true&cht=timeout&page_view_id=6eeb78ecf65d9236&nav_type=navigate&rsrc=none&clk=0&frm=0&cl_sent=0&cls=none&zone=usCanada",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "chrome.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "safari.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "edge.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "firefox.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "opera.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "firefox.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "chrome.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "opera.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "edge.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "safari.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-cupra.svg",
+    "natural": "284x48",
+    "rendered": "237x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "8D8D_V30.png",
+    "natural": "704x396",
+    "rendered": "328x185",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plasma.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "manganesse-matt.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "century-bronze-matt.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "magnetic-tech.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "midnight-black.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "glacial-white.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fiord-blue.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-19-vandal-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-19-rebel-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-19-icon-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-19-maverick-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-18-defier-machined-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-18-defier-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-plus-versions.png",
+    "natural": "953x536",
+    "rendered": "262x147",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-endurance-versions.png",
+    "natural": "953x536",
+    "rendered": "262x147",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-versions.png",
+    "natural": "953x536",
+    "rendered": "262x147",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-side-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "168x168",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-rear-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "197x197",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-icon-custom-wheel.jpg",
+    "natural": "1200x1200",
+    "rendered": "237x237",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-side-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-rear-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "237x237",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-icon-custom-wheel.jpg",
+    "natural": "1200x1200",
+    "rendered": "197x197",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-side-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "168x168",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-rear-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "146x146",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-icon-custom-wheel.jpg",
+    "natural": "1200x1200",
+    "rendered": "129x129",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-side-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "116x116",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-rear-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "106x106",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-icon-custom-wheel.jpg",
+    "natural": "1200x1200",
+    "rendered": "97x97",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-door-edge-pack-with-digital-key.jpg",
+    "natural": "1440x1080",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-with-drive-pack.jpg",
+    "natural": "1440x1080",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "cupra-raval-protection-accessories-boot-mat.jpg",
+    "natural": "0x0",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "cupra-raval-plus-dimensions.png",
+    "natural": "780x552",
+    "rendered": "328x232",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "960x642",
+    "rendered": "328x246",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "960x642",
+    "rendered": "189x106",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-manganesse-mat-matrix-led.jpg",
+    "natural": "1920x1080",
+    "rendered": "189x106",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-euro-NCAP-safety.jpg",
+    "natural": "1920x1286",
+    "rendered": "225x127",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-manganesse-mat-semi-autonomous-drive.jpg",
+    "natural": "1920x1286",
+    "rendered": "189x106",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "960x642",
+    "rendered": "189x106",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-euro-NCAP-safety.jpg",
+    "natural": "1920x1286",
+    "rendered": "189x106",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.png",
+    "natural": "472x976",
+    "rendered": "200x430",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.png",
+    "natural": "472x976",
+    "rendered": "200x430",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.png",
+    "natural": "472x976",
+    "rendered": "200x430",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "935x701",
+    "rendered": "304x304",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "spain.png",
+    "natural": "33x19",
+    "rendered": "20x11",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "thumbnail_LOGO_RGB_OXYGEN-WHITE_v2.png",
+    "natural": "696x99",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=30000770&Ver=2&mid=5b8249d9-6d54-44bd-9379-190330d09ede&bo=2&sid=86979a60f54011f1965e19cde1a79b12&vid=8697f620f54011f1ac5b79775665a664&vids=0&msclkid=N&clxid=N&pi=918639831&lg=es-ES&sw=360&sh=1000&sc=24&tl=Nuevo%20CUPRA%20Raval%202027%3A%20Nuestro%20coche%20el%C3%A9ctrico%20urbano,%20dise%C3%B1o%20interior%20y%20exterior%20%7C%20CUPRA%20Espa%C3%B1a&p=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval&r=&lt=4970&evt=pageLoad&sv=2&asc=G&cdb=AQET&rn=767364",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "?adv=36om29a&ct=0:zu23a71&fmt=3&gdpr={applicable:0|1}&gdpr_consent={IAB_consent_string}",
+    "natural": "1x1",
+    "rendered": "1x1",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "NUEVO CUPRA\n    \n\n              ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "EMOCIONANTE, REBELDE, ICÓNICO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DISEÑO INTERIOR ENVOLVENTE DEL C",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DISEÑO DE ILUMINACIÓN EXTERIOR",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "INNOVACIÓN AL ALCANCE DE TU MANO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN VANDAL DE 48",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ILUMINACIÓN AMBIENTAL Y SONIDO S",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "INTERIOR CON VISTA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "PROYECCIONES DE LAS PUERTAS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "PERSONALIZA TU CUPRA RAVAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "PARA TI, POR TI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "COLORES²",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS²",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "VERSIONES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA RAVAL PLUS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA RAVAL ENDURANCE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA RAVAL VZ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUSTOM CUPRA BY ABT",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ESTILO VANGUARDISTA DE ALTA GAMA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DETALLES QUE MARCAN LA DIFERENCI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN DE 48 CM (19",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ESTILO VANGUARDISTA DE ALTA GAMA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DETALLES QUE MARCAN LA DIFERENCI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN DE 48 CM (19",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ESTILO VANGUARDISTA DE ALTA GAMA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DETALLES QUE MARCAN LA DIFERENCI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN DE 48 CM (19",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ESTILO VANGUARDISTA DE ALTA GAMA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DETALLES QUE MARCAN LA DIFERENCI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN DE 48 CM (19",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "EQUIPAMIENTO Y EXTRAS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLAVE DIGITAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CONDUCE INTELIGENTE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "SIENTE EL IMPULSO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CONEXIÓN PERFECTA CON LA CARRETE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCESORIOS DE TRANSPORTE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCESORIOS DE PROTECCIÓN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DIMENSIONES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AJUSTE PERFECTO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "URBANO, REBELDE, 100 % ELÉCTRICO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "POTENTE, EFICIENTE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "TECNOLOGÍA Y TRANQUILIDAD",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CONDUCCIÓN DE ÚLTIMA GENERACIÓN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "MÁS SEGURIDAD",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LUCES CON PROPÓSITO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CALIFICACIÓN DE 5 ESTRELLAS EURO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CONDUCCIÓN DE ÚLTIMA GENERACIÓN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "MÁS SEGURIDAD",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LUCES CON PROPÓSITO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CALIFICACIÓN DE 5 ESTRELLAS EURO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "My Cupra App",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Gestiona el control de la climat",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Controla la carga del vehículo",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Revisa toda la información",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "SOLUCIONES CUPRA E-CARE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¿Y AHORA QUÉ?",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Ofertas y flotas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Ofertas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Red CUPRA",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Propietarios",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Desliza",
+    "color": "rgb(211, 214, 217)"
+   },
+   {
+    "text": "PROYECCIONES",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "Plasma",
+    "color": "rgb(211, 214, 217)"
+   },
+   {
+    "text": "Especial",
+    "color": "rgb(250, 250, 250)"
+   }
+  ],
+  "flushText": [
+   {
+    "tag": "h3",
+    "text": "CONDUCCIÓN DE ÚLTIMA GENERAC",
+    "left": -686
+   },
+   {
+    "tag": "p",
+    "text": "Integración tecnológica perf",
+    "left": -686
+   },
+   {
+    "tag": "h3",
+    "text": "MÁS SEGURIDAD",
+    "left": -429
+   },
+   {
+    "tag": "p",
+    "text": "Emergency Assist está ahí pa",
+    "left": -429
+   },
+   {
+    "tag": "h3",
+    "text": "LUCES CON PROPÓSITO",
+    "left": -172
+   },
+   {
+    "tag": "p",
+    "text": "Las luces Matrix LED ilumina",
+    "left": -172
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "cmp-cw-hero__price-container",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-cw-hero-scroll-indicator",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "cmp-scrollytelling-section__info",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-scrollytelling-section__info",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-scrollytelling-highlight__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "cmp-scrollytelling-highlight__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "cmp-scrollytelling-highlight__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "cmp-scrollytelling-highlight__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "cmp-scrollytelling-highlight__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "cmp-scrollytelling-highlight__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "title",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 23575,
+  "textLen": 3459,
+  "images": [
+   {
+    "src": "logo-cupra.svg",
+    "natural": "284x48",
+    "rendered": "237x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-euroncap-2026.png",
+    "natural": "151x116",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "8D8D_V30-m.png",
+    "natural": "704x396",
+    "rendered": "328x185",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plasma.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "manganesse-matt.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "century-bronze-matt.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "magnetic-tech.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "midnight-black.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "glacial-white.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "fiord-blue.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-19-vandal-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-19-rebel-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-19-icon-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-19-maverick-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-18-defier-machined-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-raval-available-with-18-defier-alloy-wheel.png",
+    "natural": "100x100",
+    "rendered": "40x40",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-plus-versions.png",
+    "natural": "953x536",
+    "rendered": "262x147",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-endurance-versions.png",
+    "natural": "953x536",
+    "rendered": "262x147",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-versions.png",
+    "natural": "953x536",
+    "rendered": "262x147",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-side-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-rear-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-icon-custom-wheel.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-side-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-rear-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-icon-custom-wheel.jpg",
+    "natural": "1200x1200",
+    "rendered": "237x237",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-side-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-rear-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "237x237",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-icon-custom-wheel.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-side-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-rear-view-custom-pack.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-icon-custom-wheel.jpg",
+    "natural": "1200x1200",
+    "rendered": "300x300",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-door-edge-pack-with-digital-key.jpg",
+    "natural": "1440x1080",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-with-drive-pack.jpg",
+    "natural": "1440x1080",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-light-and-sound-pack.jpg",
+    "natural": "1440x1080",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-rebel-pack-exterior-chassis-view.jpg",
+    "natural": "1440x1080",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-accessories-towing-hook.jpg",
+    "natural": "720x540",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-protection-accessories-boot-mat.jpg",
+    "natural": "1440x1080",
+    "rendered": "288x216",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-plus-dimensions.png",
+    "natural": "780x552",
+    "rendered": "328x232",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-charging.jpg",
+    "natural": "960x642",
+    "rendered": "328x246",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-digital-cockpit-with-emergency-assist.jpg",
+    "natural": "960x642",
+    "rendered": "222x125",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-manganesse-mat-matrix-led.jpg",
+    "natural": "1920x1080",
+    "rendered": "222x125",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-euro-NCAP-safety.jpg",
+    "natural": "1920x1286",
+    "rendered": "222x125",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-manganesse-mat-semi-autonomous-drive.jpg",
+    "natural": "1920x1286",
+    "rendered": "222x125",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-digital-cockpit-with-emergency-assist.jpg",
+    "natural": "960x642",
+    "rendered": "222x125",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-manganesse-mat-matrix-led.jpg",
+    "natural": "1920x1080",
+    "rendered": "222x125",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-euro-NCAP-safety.jpg",
+    "natural": "1920x1286",
+    "rendered": "222x125",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-manganesse-mat-semi-autonomous-drive.jpg",
+    "natural": "1920x1286",
+    "rendered": "222x125",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mockup-climatization-xl.png",
+    "natural": "472x976",
+    "rendered": "200x430",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mockup-battery-xl.png",
+    "natural": "472x976",
+    "rendered": "200x430",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mockup-driving-data-xl.png",
+    "natural": "472x976",
+    "rendered": "200x430",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "noretina.jpeg",
+    "natural": "935x701",
+    "rendered": "304x304",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "spain.png",
+    "natural": "33x19",
+    "rendered": "20x11",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "NUEVO CUPRA RAVAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "EMOCIONANTE, REBELDE, ICÓNICO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DISEÑO INTERIOR ENVOLVENTE DEL C",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DISEÑO DE ILUMINACIÓN EXTERIOR",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "INNOVACIÓN AL ALCANCE DE TU MANO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN VANDAL DE 48",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ILUMINACIÓN AMBIENTAL Y SONIDO S",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "INTERIOR CON VISTA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "PROYECCIONES DE LAS PUERTAS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "PERSONALIZA TU CUPRA RAVAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "PARA TI, POR TI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "COLORES²",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS²",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "VERSIONES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA RAVAL PLUS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA RAVAL ENDURANCE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CUPRA RAVAL VZ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "14px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "CUSTOM CUPRA BY ABT",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ESTILO VANGUARDISTA DE ALTA GAMA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DETALLES QUE MARCAN LA DIFERENCI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN DE 48 CM (19",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ESTILO VANGUARDISTA DE ALTA GAMA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DETALLES QUE MARCAN LA DIFERENCI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN DE 48 CM (19",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ESTILO VANGUARDISTA DE ALTA GAMA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DETALLES QUE MARCAN LA DIFERENCI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN DE 48 CM (19",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ESTILO VANGUARDISTA DE ALTA GAMA",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "DETALLES QUE MARCAN LA DIFERENCI",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLANTAS DE ALEACIÓN DE 48 CM (19",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "EQUIPAMIENTO Y EXTRAS",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LLAVE DIGITAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CONDUCE INTELIGENTE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "SIENTE EL IMPULSO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CONEXIÓN PERFECTA CON LA CARRETE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCESORIOS DE TRANSPORTE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "ACCESORIOS DE PROTECCIÓN",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "DIMENSIONES",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AJUSTE PERFECTO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "URBANO, REBELDE, 100 % ELÉCTRICO",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "POTENTE, EFICIENTE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "TECNOLOGÍA Y TRANQUILIDAD",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "40px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "MÁS SEGURIDAD",
+    "color": "rgb(174, 174, 183)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LUCES CON PROPÓSITO",
+    "color": "rgb(174, 174, 183)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CALIFICACIÓN DE 5 ESTRELLAS EURO",
+    "color": "rgb(174, 174, 183)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CONDUCCIÓN DE ÚLTIMA GENERACIÓN",
+    "color": "rgb(174, 174, 183)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "MÁS SEGURIDAD",
+    "color": "rgb(174, 174, 183)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "LUCES CON PROPÓSITO",
+    "color": "rgb(174, 174, 183)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CALIFICACIÓN DE 5 ESTRELLAS EURO",
+    "color": "rgb(174, 174, 183)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "CONDUCCIÓN DE ÚLTIMA GENERACIÓN",
+    "color": "rgb(174, 174, 183)",
+    "fontSize": "18px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "My Cupra App",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Gestiona el control de la climat",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Controla la carga del vehículo",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Revisa toda la información",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "SOLUCIONES CUPRA E-CARE",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¿Y AHORA QUÉ?",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Ofertas y flotas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Ofertas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Red CUPRA",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Propietarios",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Desliza",
+    "color": "rgb(211, 214, 217)"
+   },
+   {
+    "text": "PROYECCIONES",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "Plasma",
+    "color": "rgb(211, 214, 217)"
+   },
+   {
+    "text": "Especial",
+    "color": "rgb(250, 250, 250)"
+   }
+  ],
+  "flushText": [
+   {
+    "tag": "h3",
+    "text": "LUCES CON PROPÓSITO",
+    "left": -213
+   },
+   {
+    "tag": "p",
+    "text": "Las luces Matrix LED ilumina",
+    "left": -213
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "cwhero__price",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cwhero__scroll",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "scrolly-sec__info",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "scrolly-sec__info",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "scrolly-hl__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "scrolly-hl__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "scrolly-hl__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "scrolly-hl__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "scrolly-hl__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "scrolly-hl__info",
+    "width": 256,
+    "left": 16
+   },
+   {
+    "sel": "cclite__texts",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "pick__selected",
+    "width": 304,
+    "left": 28
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "offers",
+  "title": "Offers",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".offers-top",
+      "description": "Section title + lede (a stripped clone shows while pinned)."
+    },
+    {
+      "part": "pin",
+      "selector": ".offers-pin",
+      "description": "Pinned one viewport; the active image collapses into its card on scroll."
+    },
+    {
+      "part": "card",
+      "selector": ".offer-card",
+      "description": "Image (desktop / mobile) + glass panel with title, text, button.",
+      "repeats": true
+    },
+    {
+      "part": "indicator",
+      "selector": ".indicator",
+      "description": "Slide indicator bars."
+    },
+    {
+      "part": "cta",
+      "selector": ".offers-btn",
+      "description": "All-offers button under the slider."
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "head"
+    },
+    {
+      "name": "lede",
+      "type": "richtext",
+      "part": "head"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "mobile-image",
+          "type": "image"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext"
+        },
+        {
+          "name": "cta",
+          "type": "link"
+        }
+      ]
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "part": "cta"
+    }
+  ]
+}

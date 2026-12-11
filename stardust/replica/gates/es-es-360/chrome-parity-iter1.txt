@@ -1,0 +1,68 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.cupra.com/es-es/ (live side from cache stardust/replica/gates/es-es-360/chrome-live.json, probed 2026-12-11T09:21:24.621Z — delete the file to re-probe)
+  build: http://localhost:8791/es-es-proposed.html
+
+■ header: ✓ parity — 0 paired of 0/0 texts, 1/1 icons
+  region live:  header.cmp-global-top — outermost <header>, box 0,0 360×72; selector body > div:nth-of-type(3) > div > div:nth-of-type(6) > div > header
+  region build: header.site-header — outermost <header>, box 0,0 360×72; selector body > div:nth-of-type(1) > header
+
+■ footer: 55 delta(s) — 66 paired of 66/66 texts, 1/1 icons
+  region live:  footer.cmp-global-footer.section — outermost <footer>, box 0,12388 360×3599; selector body > div:nth-of-type(6) > div > footer
+  region build: footer.site-footer — outermost <footer>, box 0,12388 360×3544; selector body > footer
+  REGION BOX   Δh -55px (3599→3544)
+  PAIR         "Descubre CUPRA"  Δy -11px (629→618)
+  PAIR         "Puntos de venta y talleres CUPRA cerca d"  Δy -11px (669→658)
+  PAIR         "Beneficios CUPRA Approved"  Δy -11px (725→714)
+  PAIR         "Coches de ocasión en stock"  Δy -11px (781→770)
+  PAIR         "Ofertas de coches nuevos CUPRA"  Δy -11px (837→826)
+  PAIR         "Configura tu próximo CUPRA"  Δy -11px (893→882)
+  PAIR         "Coches nuevos en stock con entrega inmed"  Δy -11px (939→928)
+  PAIR         "CUPRA For Business"  Δy -11px (1005→994)
+  PAIR         "Financiación CUPRA"  Δy -11px (1061→1050)
+  PAIR         "CUPRA SHOP"  Δy -11px (1117→1106)
+  PAIR         "CUPRA Canarias"  Δy -11px (1173→1162)
+  PAIR         "Coches Eléctricos e Híbridos"  Δy -22px (1226→1204)
+  PAIR         "Planifica tu ruta - Estaciones de recarg"  Δy -22px (1254→1232)
+  PAIR         "Tarifas de carga para coches híbridos en"  Δy -22px (1310→1288)
+  PAIR         "Carga tu CUPRA en casa"  Δy -22px (1376→1354)
+  PAIR         "Calculadora ahorro coche eléctrico"  Δy -22px (1432→1410)
+  PAIR         "Calculadora de autonomía y consumo coche"  Δy -22px (1478→1456)
+  PAIR         "Calculadora tiempos de carga de eléctric"  Δy -22px (1544→1522)
+  PAIR         "Incentivos y beneficios"  Δy -22px (1600→1578)
+  PAIR         "Programa Auto+"  Δy -22px (1656→1634)
+  PAIR         "Propietarios CUPRA"  Δy -33px (1709→1676)
+  PAIR         "Pide cita taller online para tu CUPRA"  Δy -33px (1747→1714)
+  PAIR         "Calcula el mantenimiento de tu CUPRA"  Δy -33px (1803→1770)
+  PAIR         "Ofertas Posventa"  Δy -33px (1859→1826)
+  PAIR         "Atención al cliente y asistencia en carr"  Δy -33px (1905→1872)
+  PAIR         "Servicos oficiales CUPRA"  Δy -33px (1971→1938)
+  PAIR         "Manuales CUPRA"  Δy -33px (2027→1994)
+  PAIR         "Conectividad"  Δy -33px (2083→2050)
+  PAIR         "Consejos y Guías"  Δy -33px (2139→2106)
+  PAIR         "Plan de mantenimiento CUPRA Long Drive"  Δy -33px (2195→2162)
+  PAIR         "Compatibilidad Bluetooth"  Δy -33px (2251→2218)
+  PAIR         "Hoja de rescate en caso de emergencias"  Δy -33px (2307→2274)
+  PAIR         "Vehículos al final de su vida útil"  Δy -33px (2363→2330)
+  PAIR         "Más información"  Δy -44px (2414→2370)
+  PAIR         "Mantenme informado"  Δy -44px (2454→2410)
+  PAIR         "Universo CUPRA"  Δy -44px (2510→2466)
+  PAIR         "Concept Cars CUPRA"  Δy -44px (2566→2522)
+  PAIR         "Preguntas Frecuentes"  Δy -44px (2622→2578)
+  PAIR         "Noticias"  Δy -44px (2678→2634)
+  PAIR         "Trabaja con Nosotros"  Δy -44px (2734→2690)
+  PAIR         "Sobre CUPRA"  Δy -44px (2790→2746)
+  PAIR         "Coches CUPRA"  Δy -44px (2846→2802)
+  PAIR         "Accesibilidad"  Δy -44px (2902→2858)
+  PAIR         "Ley de datos de la UE"  Δy -44px (2958→2914)
+  PAIR         "Política Medioambiental"  Δy -44px (3014→2970)
+  PAIR         "Política de Privacidad ADAS"  Δy -44px (3070→3026)
+  PAIR         "Canales de denuncia"  Δy -44px (3126→3082)
+  PAIR         "Charge for Good"  Δy -44px (3182→3138)
+  PAIR         "Sobre Nosotros"  Δy -55px (3331→3276)
+  PAIR         "Integridad y Compliance"  Δy -55px (3367→3312)
+  PAIR         "Política de Privacidad"  Δy -55px (3403→3348)
+  PAIR         "Política de Cookies"  Δy -55px (3439→3384)
+  PAIR         "Nota Legal"  Δy -55px (3475→3420)
+  PAIR         "© SEAT, S.A.U 2026 - Todos los derechos "  Δy -55px (3527→3472)
+
+✗ 55 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

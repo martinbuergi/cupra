@@ -1,0 +1,126 @@
+{
+  "a": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/live.png",
+  "b": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/build.png",
+  "compared": {
+    "width": 1440,
+    "height": 2939,
+    "mode": "overlap"
+  },
+  "heightDelta": -24,
+  "differingPixels": 238733,
+  "pct": 5.79,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/diff-iter1.png",
+  "masks": [
+    {
+      "yA": 632,
+      "h": 76,
+      "yB": 632
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 10.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 16
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 3.9
+    },
+    {
+      "y0": 2500,
+      "y1": 2939,
+      "pct": 1.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 5.65,
+    "differingPixels": 234788,
+    "compared": {
+      "width": 1440,
+      "height": 2887,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1984,
+        "shift": 24,
+        "cumulative": 24
+      }
+    ],
+    "maxOffset": 24,
+    "totalShift": 24,
+    "insertedRows": 24,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 10.4,
+        "unaligned": 10.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 18.9,
+        "unaligned": 16
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 5.9,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 2500,
+        "y1": 2939,
+        "pct": 0,
+        "unaligned": 1.6
+      }
+    ],
+    "diff": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/diff-iter1-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 8,
+    "totalShift": 24,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 24px total — +24px at y=1984 (bound 8px)"
+}

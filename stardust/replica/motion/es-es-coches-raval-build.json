@@ -1,0 +1,1623 @@
+{
+  "url": "http://localhost:8791/es-es-coches-raval-proposed.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 3600,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 4800,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 6000,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 7200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 8400,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 9600,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 10800,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 12000,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 13200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 14400,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 15600,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 16800,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 18000,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 19200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 20400,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 21600,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 22800,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 24000,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 25200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 24285,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 22785,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".pick__btn[aria-label='Manganese mate']",
+      "frames": [
+        {
+          "t": 20032.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 20236.10000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 20439.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 20643.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".specs__nav--next",
+      "frames": [
+        {
+          "t": 21657.19999999553,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 21860.29999999702,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 22063.89999999851,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 22267.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".hcard",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.hcard__poster",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h3.hcard__title",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.hcard__poster",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h3.hcard__title",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".trim",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.trim__image",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h3.trim__title",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(9, 9, 11)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "img.trim__image",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "h3.trim__title",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          },
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(9, 9, 11)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".short__item",
+      "changed": [
+        "a.short__link.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "border-bottom 0.3s"
+        },
+        "subs": [
+          {
+            "el": "a.short__link",
+            "transform": "none",
+            "color": "rgb(174, 174, 183)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "color 0.3s"
+          },
+          {
+            "el": "span.short__icon",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "border-bottom 0.3s"
+        },
+        "subs": [
+          {
+            "el": "a.short__link",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "color 0.3s"
+          },
+          {
+            "el": "span.short__icon",
+            "transform": "none",
+            "color": "rgb(250, 250, 250)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    }
+  ],
+  "media": {
+    "videos": [
+      {
+        "src": "http://localhost:8791/assets/raval/hero/desktop/cupra-logo-and-cupra-raval-vz-exterior-design.mp4",
+        "autoplay": true,
+        "loop": false,
+        "muted": true,
+        "paused": false,
+        "currentTime": 2.2104,
+        "readyState": 4,
+        "inViewport": true,
+        "currentTimeAfter": 3.04,
+        "playing": false
+      },
+      {
+        "src": "http://localhost:8791/assets/raval/hs-raval-digitalkey-capsula-no-text.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      },
+      {
+        "src": "http://localhost:8791/assets/raval/hs-cupra-raval-vz-with-drive-pack.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      },
+      {
+        "src": "http://localhost:8791/assets/raval/hs-cupra-raval-vz-light-and-sound-pack.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      },
+      {
+        "src": "http://localhost:8791/assets/raval/hs-cupra-raval-vz-pack-exterior-chassis-view.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      },
+      {
+        "src": "http://localhost:8791/assets/raval/cupra-raval-matrix-led-headlamps.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      },
+      {
+        "src": "http://localhost:8791/assets/raval/cupra-raval-vz-manganesse-mat-semi-autonomous-drive.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      },
+      {
+        "src": "http://localhost:8791/assets/raval/cupra-raval-matrix-led-headlamps.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      },
+      {
+        "src": "http://localhost:8791/assets/raval/cupra-raval-vz-manganesse-mat-semi-autonomous-drive.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": true,
+        "currentTime": 0,
+        "readyState": 4,
+        "inViewport": false,
+        "currentTimeAfter": 0,
+        "playing": false
+      }
+    ],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "transform",
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "section.short > div.shell.short__container > ul.short__list > li.short__item > a.short__link",
+        "y": 23512,
+        "dur": "0.3s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "is-scrolled"
+        ],
+        "el": "html > body.bg-raval > div.container-body > nav.anav.is-scrolled",
+        "y": 1200
+      },
+      {
+        "added": [
+          "is-selected"
+        ],
+        "el": "body.bg-raval > div.container-body > nav.anav.is-scrolled > div.anav__bar > a.anav__link.is-selected",
+        "y": 12000
+      },
+      {
+        "added": [
+          "is-pinned"
+        ],
+        "el": "html > body.bg-raval > div.container-body > div.cclite-pin > section.cclite.is-pinned",
+        "y": 12400
+      },
+      {
+        "added": [
+          "is-pinned-end"
+        ],
+        "el": "html > body.bg-raval > div.container-body > div.cclite-pin > section.cclite.is-pinned-end",
+        "y": 12800
+      },
+      {
+        "added": [
+          "is-pinned-end"
+        ],
+        "el": "html > body.bg-raval > div.container-body > div.cclite-pin > section.cclite.is-pinned-end",
+        "y": 12800
+      },
+      {
+        "added": [
+          "is-selected"
+        ],
+        "el": "body.bg-raval > div.container-body > nav.anav.is-scrolled > div.anav__bar > a.anav__link.is-selected",
+        "y": 13600
+      },
+      {
+        "added": [
+          "is-pinned",
+          "is-revealed"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > div.hscroll-pin > section.hscroll.is-pinned.is-revealed",
+        "y": 15600
+      },
+      {
+        "added": [
+          "is-revealed"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > div.hscroll-pin > section.hscroll.is-pinned.is-revealed",
+        "y": 15600
+      },
+      {
+        "added": [
+          "is-pinned-end"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > div.hscroll-pin > section.hscroll.is-revealed.is-pinned-end",
+        "y": 18000
+      },
+      {
+        "added": [
+          "is-pinned-end"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > div.hscroll-pin > section.hscroll.is-revealed.is-pinned-end",
+        "y": 18000
+      },
+      {
+        "added": [
+          "is-selected"
+        ],
+        "el": "body.bg-raval > div.container-body > nav.anav.is-scrolled > div.anav__bar > a.anav__link.is-selected",
+        "y": 20000
+      },
+      {
+        "added": [
+          "is-pinned"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > section.mca > div.mca__pin.is-pinned",
+        "y": 21200
+      },
+      {
+        "added": [
+          "is-pinned-end"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > section.mca > div.mca__pin.is-pinned-end",
+        "y": 22400
+      },
+      {
+        "added": [
+          "is-pinned-end"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > section.mca > div.mca__pin.is-pinned-end",
+        "y": 22400
+      },
+      {
+        "added": [
+          "is-in"
+        ],
+        "el": "html > body.bg-raval > div.container-body > section.rdisc > div.rdisc__item.is-in",
+        "y": 24000
+      },
+      {
+        "added": [
+          "is-in"
+        ],
+        "el": "html > body.bg-raval > div.container-body > section.rdisc > div.rdisc__item.is-in",
+        "y": 24400
+      },
+      {
+        "added": [
+          "is-selected"
+        ],
+        "el": "body.bg-raval > div.container-body > nav.anav.is-scrolled > div.anav__bar > a.anav__link.is-selected",
+        "y": 2400
+      },
+      {
+        "added": [
+          "is-scrolled"
+        ],
+        "el": "html > body.bg-raval > div.container-body > nav.anav.is-scrolled",
+        "y": 11872
+      },
+      {
+        "added": [
+          "is-selected"
+        ],
+        "el": "body.bg-raval > div.container-body > nav.anav.is-scrolled > div.anav__bar > a.anav__link.is-selected",
+        "y": 11872
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "div.pick > fieldset.pick__fs > ul.pick__options > li.pick__item > button.pick__btn.is-active",
+        "y": 11872
+      },
+      {
+        "added": [
+          "is-pinned-end"
+        ],
+        "el": "html > body.bg-raval > div.container-body > div.cclite-pin > section.cclite.is-pinned-end",
+        "y": 20249
+      },
+      {
+        "added": [
+          "is-pinned-end",
+          "is-revealed"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > div.hscroll-pin > section.hscroll.is-pinned-end.is-revealed",
+        "y": 20249
+      },
+      {
+        "added": [
+          "is-revealed"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > div.hscroll-pin > section.hscroll.is-pinned-end.is-revealed",
+        "y": 20249
+      },
+      {
+        "added": [
+          "is-selected"
+        ],
+        "el": "body.bg-raval > div.container-body > nav.anav.is-scrolled > div.anav__bar > a.anav__link.is-selected",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n5"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n5",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n5"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n5",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n5"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n5",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n5"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n5",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n5"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n5",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n5"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n5",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n5"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n5",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n5"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n5",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n5"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n5",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p1",
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p1",
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p1",
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p1",
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p1",
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p1",
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p1",
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p1",
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--p1",
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "mod__active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--p1.mod__active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n1"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n1"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n1"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n1"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n1"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n1"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n1"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n1"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n1"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n1",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n2"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n2",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n3"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n3",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n4"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n4",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n4"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n4",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n4"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n4",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n4"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n4",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n4"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n4",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n4"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n4",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n4"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n4",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n4"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n4",
+        "y": 20249
+      },
+      {
+        "added": [
+          "spec--n4"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__track > article.spec.spec--n4",
+        "y": 20249
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "div.responsivegrid > section.specs > div.specs__viewport > div.specs__dots > span.is-active",
+        "y": 20249
+      },
+      {
+        "added": [
+          "is-selected"
+        ],
+        "el": "body.bg-raval > div.container-body > nav.anav.is-scrolled > div.anav__bar > a.anav__link.is-selected",
+        "y": 17658
+      },
+      {
+        "added": [
+          "is-pinned-end",
+          "is-revealed"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > div.hscroll-pin > section.hscroll.is-pinned-end.is-revealed",
+        "y": 23512
+      },
+      {
+        "added": [
+          "is-pinned-end"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > section.mca > div.mca__pin.is-pinned-end",
+        "y": 23512
+      },
+      {
+        "added": [
+          "is-revealed"
+        ],
+        "el": "body.bg-raval > div.container-body > div.responsivegrid > div.hscroll-pin > section.hscroll.is-pinned-end.is-revealed",
+        "y": 23512
+      },
+      {
+        "added": [
+          "is-selected"
+        ],
+        "el": "body.bg-raval > div.container-body > nav.anav.is-scrolled > div.anav__bar > a.anav__link.is-selected",
+        "y": 23512
+      }
+    ]
+  }
+}

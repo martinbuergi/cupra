@@ -1,0 +1,209 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-11T13:28:39.957Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-11T13:28:39.957Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "es-es-coches-raval-caracteristicas-raval-endurance",
+    "es-es-coches-raval-caracteristicas-raval-vz",
+    "es-es",
+    "es-es-coches-raval",
+    "es-es-coches-raval-caracteristicas-raval-plus",
+    "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+    "en"
+  ],
+  "steps": [
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+      "path": "/es-es/coches/raval/caracteristicas-raval-endurance",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+      "path": "/es-es/coches/raval/caracteristicas-raval-vz",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-es",
+      "path": "/es-es",
+      "templateId": "es-es",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero"
+        },
+        {
+          "id": "offers",
+          "edsBlockName": "offers"
+        },
+        {
+          "id": "stock",
+          "edsBlockName": "stock"
+        },
+        {
+          "id": "discover",
+          "edsBlockName": "discover"
+        },
+        {
+          "id": "mosaic",
+          "edsBlockName": "mosaic"
+        },
+        {
+          "id": "universe",
+          "edsBlockName": "universe"
+        },
+        {
+          "id": "disc",
+          "edsBlockName": "disc"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "es-es-coches-raval",
+      "path": "/es-es/coches/raval",
+      "templateId": "es-es-coches-raval",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "anav",
+          "edsBlockName": "anav"
+        },
+        {
+          "id": "cwhero",
+          "edsBlockName": "cwhero"
+        },
+        {
+          "id": "scrolly",
+          "edsBlockName": "scrolly"
+        },
+        {
+          "id": "cclite",
+          "edsBlockName": "cclite"
+        },
+        {
+          "id": "trims",
+          "edsBlockName": "trims"
+        },
+        {
+          "id": "abt",
+          "edsBlockName": "abt"
+        },
+        {
+          "id": "hscroll",
+          "edsBlockName": "hscroll"
+        },
+        {
+          "id": "dims",
+          "edsBlockName": "dims"
+        },
+        {
+          "id": "esum",
+          "edsBlockName": "esum"
+        },
+        {
+          "id": "specs",
+          "edsBlockName": "specs"
+        },
+        {
+          "id": "mca",
+          "edsBlockName": "mca"
+        },
+        {
+          "id": "cmedia",
+          "edsBlockName": "cmedia"
+        },
+        {
+          "id": "short",
+          "edsBlockName": "short"
+        },
+        {
+          "id": "rdisc",
+          "edsBlockName": "rdisc"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+      "path": "/es-es/coches/raval/caracteristicas-raval-plus",
+      "templateId": "es-es-coches-raval-caracteristicas-raval-plus",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hspecs",
+          "edsBlockName": "hspecs"
+        },
+        {
+          "id": "ficons",
+          "edsBlockName": "ficons"
+        },
+        {
+          "id": "edata",
+          "edsBlockName": "edata"
+        },
+        {
+          "id": "pdisc",
+          "edsBlockName": "pdisc"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "dims",
+          "edsBlockName": "dims",
+          "convertedBy": "es-es-coches-raval"
+        },
+        {
+          "id": "short",
+          "edsBlockName": "short",
+          "convertedBy": "es-es-coches-raval"
+        }
+      ]
+    },
+    {
+      "slug": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "path": "/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "templateId": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "fhero",
+          "edsBlockName": "fhero"
+        },
+        {
+          "id": "dform",
+          "edsBlockName": "dform"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "en",
+      "path": "/en/",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    }
+  ]
+}

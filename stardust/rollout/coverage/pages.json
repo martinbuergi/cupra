@@ -1,0 +1,345 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-11T13:28:31.752Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-11T17:08:48.714Z",
+  "pages": [
+    {
+      "slug": "en",
+      "path": "/en/",
+      "title": "A New Generation of E-Hybrid and Electric Cars | CUPRA",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f24387f77d4b49a2c81821d3d02da4255368d1d74c22eca7f77d17c6ddb400a7",
+        "currentStatePath": "stardust/current/pages/en.json",
+        "sourceUrl": "https://www.cupra.com/en/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--8535ca2b--aemcoder.aem.page/en/",
+        "deployedAt": "2026-12-11T15:23:32.409Z",
+        "verifiedAt": "2026-12-11T17:08:48.714Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 12.62,
+          "heightDelta": -48,
+          "clipped": 1,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": [
+              ".cmp-image-title-cards__slider-container=.universe-rail"
+            ]
+          },
+          "reasons": [
+            "pixel aligned 11.79% (unaligned 12.62%) > 10%"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-11T17:03:18.266Z"
+        }
+      }
+    },
+    {
+      "slug": "es-es",
+      "path": "/es-es/",
+      "title": "CUPRA: Una nueva generación de coches híbridos y eléctricos | CUPRA España",
+      "templateId": "es-es",
+      "source": {
+        "migratedHtml": "stardust/migrated/es-es/index.html",
+        "metaJson": "stardust/migrated/es-es/_meta.json",
+        "sourceHash": "sha256:6eb9e8a557a4d9efcb322b36f63b583c7d20baf22e0a23934ac50ae6f75a58aa",
+        "sourceUrl": "https://www.cupra.com/es-es/"
+      },
+      "blocks": [
+        "hero",
+        "offers",
+        "stock",
+        "discover",
+        "mosaic",
+        "universe",
+        "disc"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--8535ca2b--aemcoder.aem.page/es-es/",
+        "deployedAt": "2026-12-11T14:45:16.226Z",
+        "verifiedAt": "2026-12-11T17:08:48.714Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.5,
+          "heightDelta": -80,
+          "clipped": 0,
+          "content": {
+            "missing": 3,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": [
+              ".cmp-campaigns-notifications=.cmp-campaigns-notifications",
+              ".cmp-image-title-cards__slider-container=.universe-rail"
+            ]
+          },
+          "reasons": [
+            "content MISSING 3 / HIDDEN 0"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-11T17:03:18.266Z"
+        }
+      }
+    },
+    {
+      "slug": "es-es-coches-raval",
+      "path": "/es-es/coches/raval",
+      "title": "Nuevo CUPRA Raval 2027: Nuestro coche eléctrico urbano, diseño interior y exterior | CUPRA España",
+      "templateId": "es-es-coches-raval",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/es-es/coches/raval/_meta.json",
+        "sourceHash": "sha256:8a463f63a8f253361d3ab92be3a90be845ca631eaf150adac131bea9d83c277a",
+        "sourceUrl": "https://www.cupra.com/es-es/coches/raval",
+        "migratedTreeHtml": "stardust/migrated/es-es/coches/raval/index.html"
+      },
+      "blocks": [
+        "anav",
+        "cwhero",
+        "scrolly",
+        "cclite",
+        "trims",
+        "abt",
+        "hscroll",
+        "dims",
+        "esum",
+        "specs",
+        "mca",
+        "cmedia",
+        "short",
+        "rdisc"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--8535ca2b--aemcoder.aem.page/es-es/coches/raval",
+        "deployedAt": "2026-12-11T14:49:32.755Z",
+        "verifiedAt": "2026-12-11T17:08:48.714Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.26,
+          "heightDelta": -1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-11T17:03:18.266Z"
+        }
+      }
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+      "path": "/es-es/coches/raval/caracteristicas-raval-endurance",
+      "title": "Especificaciones del CUPRA Raval Endurance: luz ambiente interior, asientos deportivos Pulse y volante con levas | CUPRA",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0fa08c61e0e9735cf4315a0f1b16b2dd92605e6c40961835800e361741853b75",
+        "currentStatePath": "stardust/current/pages/es-es-coches-raval-caracteristicas-raval-endurance.json",
+        "sourceUrl": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-endurance"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--8535ca2b--aemcoder.aem.page/es-es/coches/raval/caracteristicas-raval-endurance",
+        "deployedAt": "2026-12-11T15:34:42.480Z",
+        "verifiedAt": "2026-12-11T17:08:48.714Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.31,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-11T17:03:18.266Z"
+        }
+      }
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+      "path": "/es-es/coches/raval/caracteristicas-raval-plus",
+      "title": "Especificaciones del CUPRA Raval Plus: Batería, volante multifunción y control de distancia de aparcamiento | CUPRA",
+      "templateId": "es-es-coches-raval-caracteristicas-raval-plus",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/es-es/coches/raval/caracteristicas-raval-plus/_meta.json",
+        "sourceHash": "sha256:987e2a23c85673fbe33a7d1e6204d946a0633f5cdf8e1771cb55d1508f219fa4",
+        "sourceUrl": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+        "migratedTreeHtml": "stardust/migrated/es-es/coches/raval/caracteristicas-raval-plus/index.html"
+      },
+      "blocks": [
+        "hspecs",
+        "ficons",
+        "edata",
+        "dims",
+        "short",
+        "pdisc"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--8535ca2b--aemcoder.aem.page/es-es/coches/raval/caracteristicas-raval-plus",
+        "deployedAt": "2026-12-11T15:17:11.126Z",
+        "verifiedAt": "2026-12-11T17:08:48.714Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.51,
+          "heightDelta": -10,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-11T17:03:18.266Z"
+        }
+      }
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+      "path": "/es-es/coches/raval/caracteristicas-raval-vz",
+      "title": "Especificaciones del CUPRA Raval VZ: Edge Pack, DCC Sport, eLSD y Matrix LED | CUPRA",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:586f783cefd2eff11813102c174c2249455a4b551d0222a258eeea2551e8df9c",
+        "currentStatePath": "stardust/current/pages/es-es-coches-raval-caracteristicas-raval-vz.json",
+        "sourceUrl": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-vz"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--8535ca2b--aemcoder.aem.page/es-es/coches/raval/caracteristicas-raval-vz",
+        "deployedAt": "2026-12-11T15:34:42.547Z",
+        "verifiedAt": "2026-12-11T17:08:48.714Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.86,
+          "heightDelta": -60,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-11T17:03:18.266Z"
+        }
+      }
+    },
+    {
+      "slug": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "path": "/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "title": "Solicita una oferta para el nuevo CUPRA Raval 2026 | CUPRA España",
+      "templateId": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": "stardust/migrated/es-es/coches/raval-cw/solicita-oferta-cupra-raval/_meta.json",
+        "sourceHash": "sha256:53dd9000f825358afc0f1fb58110311fffb9d927d2abbc3ac5f10c97798ec3c1",
+        "sourceUrl": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+        "migratedTreeHtml": "stardust/migrated/es-es/coches/raval-cw/solicita-oferta-cupra-raval/index.html"
+      },
+      "blocks": [
+        "fhero",
+        "dform"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--8535ca2b--aemcoder.aem.page/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+        "deployedAt": "2026-12-11T15:27:40.210Z",
+        "verifiedAt": "2026-12-11T17:08:48.714Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.21,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-11T17:03:18.266Z"
+        }
+      }
+    }
+  ]
+}

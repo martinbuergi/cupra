@@ -1,0 +1,2406 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-11T09:02:52.688Z",
+    "waitMode": "slow",
+    "waitMs": 5000,
+    "httpStatus": 200
+  },
+  "slug": "es-es",
+  "url": "https://www.cupra.com/es-es/",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-11T09:02:52.688Z",
+  "finalUrl": "https://www.cupra.com/es-es/",
+  "title": "CUPRA: Una nueva generación de coches híbridos y eléctricos | CUPRA España",
+  "description": "Descubre los nuevos modelos de CUPRA: la combinación perfecta de electrificación y deportividad, creada para desafiar lo convencional.",
+  "og": {
+    "title": "Home ",
+    "description": "Descubre los nuevos modelos de CUPRA: la combinación perfecta de electrificación y deportividad, creada para desafiar lo convencional.",
+    "image": "/etc.clientlibs/cupra-website/components/clientlibs/resources/images/logo-cupra.png",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "Nuevo CUPRA"
+    },
+    {
+      "tag": "h2",
+      "text": "RAVAL"
+    },
+    {
+      "tag": "h2",
+      "text": "Las últimas ofertas de coches CUPRA"
+    },
+    {
+      "tag": "h2",
+      "text": "Las últimas ofertas de coches CUPRA"
+    },
+    {
+      "tag": "h3",
+      "text": "Ofertas de coches eléctricos"
+    },
+    {
+      "tag": "h3",
+      "text": "Ofertas de coches híbridos:"
+    },
+    {
+      "tag": "h3",
+      "text": "Ofertas de coches nuevos"
+    },
+    {
+      "tag": "h3",
+      "text": "Ofertas de coches eléctricos"
+    },
+    {
+      "tag": "h3",
+      "text": "Ofertas de coches híbridos:"
+    },
+    {
+      "tag": "h3",
+      "text": "Ofertas de coches nuevos"
+    },
+    {
+      "tag": "h2",
+      "text": "Vehículos EN STOCK"
+    },
+    {
+      "tag": "h2",
+      "text": "DESCUBRE CUPRA"
+    },
+    {
+      "tag": "h3",
+      "text": "Vehículos de ocasión"
+    },
+    {
+      "tag": "h3",
+      "text": "Reservar Cita Taller"
+    },
+    {
+      "tag": "h3",
+      "text": "Cupra for business"
+    },
+    {
+      "tag": "h3",
+      "text": "Propietarios"
+    },
+    {
+      "tag": "h2",
+      "text": "CUPRA APPROVED"
+    },
+    {
+      "tag": "h3",
+      "text": "Vehículos de ocasión"
+    },
+    {
+      "tag": "h3",
+      "text": "Reservar Cita Taller"
+    },
+    {
+      "tag": "h3",
+      "text": "Cupra for business"
+    },
+    {
+      "tag": "h3",
+      "text": "Propietarios"
+    },
+    {
+      "tag": "h2",
+      "text": "CUPRA APPROVED"
+    },
+    {
+      "tag": "h3",
+      "text": "Vehículos de ocasión"
+    },
+    {
+      "tag": "h3",
+      "text": "Reservar Cita Taller"
+    },
+    {
+      "tag": "h3",
+      "text": "Cupra for business"
+    },
+    {
+      "tag": "h3",
+      "text": "Propietarios"
+    },
+    {
+      "tag": "h2",
+      "text": "CUPRA APPROVED"
+    },
+    {
+      "tag": "h1",
+      "text": "Descubre nuestra gama de coches eléctricos e híbridos enchufables"
+    },
+    {
+      "tag": "h2",
+      "text": "Enchufa y recarga"
+    },
+    {
+      "tag": "h2",
+      "text": "Descubre la carga pública"
+    },
+    {
+      "tag": "h2",
+      "text": "¿Dudas sobre pasarte al eléctrico?"
+    },
+    {
+      "tag": "h2",
+      "text": "Ventajas e incentivos para coches eléctricos"
+    },
+    {
+      "tag": "h2",
+      "text": "Explora el universo CUPRA"
+    },
+    {
+      "tag": "h3",
+      "text": "CUPRA SHOP"
+    },
+    {
+      "tag": "h3",
+      "text": "KINGS LEAGUE"
+    },
+    {
+      "tag": "h3",
+      "text": "CUPRA SOUND MAKERS"
+    },
+    {
+      "tag": "h3",
+      "text": "EMBAJADORES"
+    },
+    {
+      "tag": "h3",
+      "text": "BEYOND REBEL, RAVAL"
+    },
+    {
+      "tag": "h3",
+      "text": "CUPRA Raval VZ CUSTOM CUPRA by ABT"
+    },
+    {
+      "tag": "h3",
+      "text": "CUPRA MUSIC"
+    },
+    {
+      "tag": "h3",
+      "text": "PÁDEL"
+    },
+    {
+      "tag": "h2",
+      "text": "Modelos"
+    },
+    {
+      "tag": "h2",
+      "text": "Descubre CUPRA"
+    },
+    {
+      "tag": "h2",
+      "text": "Coches Eléctricos e Híbridos"
+    },
+    {
+      "tag": "h2",
+      "text": "Propietarios CUPRA"
+    },
+    {
+      "tag": "h2",
+      "text": "Más información"
+    }
+  ],
+  "body": [
+    "Nacido de un auténtico impulso. Sé testigo del poder rebelde del CUPRA Raval.",
+    "Desde",
+    "Entrada: 11.350,89 € | 48 meses | Cuota final en mes 48: 17.167,28 €*",
+    "TERRAMAR",
+    "BORN",
+    "FORMENTOR",
+    "LEÓN",
+    "LEÓN SPORTSTOURER",
+    "TAVASCAN",
+    "Un ADN. Distintas formas de conducir. Descubre las últimas ofertas disponibles y elige tu CUPRA ideal de toda nuestra gama.",
+    "Un ADN. Distintas formas de conducir. Descubre las últimas ofertas disponibles y elige tu CUPRA ideal de toda nuestra gama.",
+    "Una inspiración para quienes buscan emociones fuertes.",
+    "Disfruta del rendimiento CUPRA con las ofertas de híbridos enchufables.",
+    "Descubre una selección de ofertas de toda nuestra gama.",
+    "Una inspiración para quienes buscan emociones fuertes.",
+    "Disfruta del rendimiento CUPRA con las ofertas de híbridos enchufables.",
+    "Descubre una selección de ofertas de toda nuestra gama.",
+    "Descubre nuestros coches disponibles en stock y listos para su entrega inmediata en uno de nuestros puntos de venta.",
+    "1249 vehículos en stock",
+    "Reestrena un CUPRA revisado, con garantía oficial y al mejor precio.",
+    "Pide cita en tu taller más cercano para recibir asesoramiento personalizado.",
+    "Descubre soluciones para flotas de vehículos de empresa adaptadas a tus necesidades.",
+    "Aprovecha los servicios exclusivos de mantenimiento que ofrecemos para tu CUPRA",
+    "Explora nuestra selección de vehículos de ocasión certificados, minuciosamente inspeccionados y respaldados por una garantía oficial.",
+    "Reestrena un CUPRA revisado, con garantía oficial y al mejor precio.",
+    "Pide cita en tu taller más cercano para recibir asesoramiento personalizado.",
+    "Descubre soluciones para flotas de vehículos de empresa adaptadas a tus necesidades.",
+    "Aprovecha los servicios exclusivos de mantenimiento que ofrecemos para tu CUPRA",
+    "Explora nuestra selección de vehículos de ocasión certificados, minuciosamente inspeccionados y respaldados por una garantía oficial.",
+    "Reestrena un CUPRA revisado, con garantía oficial y al mejor precio.",
+    "Pide cita en tu taller más cercano para recibir asesoramiento personalizado.",
+    "Descubre soluciones para flotas de vehículos de empresa adaptadas a tus necesidades.",
+    "Aprovecha los servicios exclusivos de mantenimiento que ofrecemos para tu CUPRA",
+    "Explora nuestra selección de vehículos de ocasión certificados, minuciosamente inspeccionados y respaldados por una garantía oficial.",
+    "La electrificación se une al espíritu deportivo. Explora la gama completa de coches eléctricos e híbridos enchufables de CUPRA, diseñados para desafiar lo convencional.",
+    "Oferta para un CUPRA Raval Endurance 155kW (210CV) 51,5kWh con un PVP recomendado financiando en Península y Baleares de 32.029,23€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos). Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Ejemplo: 48 cuotas de 200,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 17.167,28€ (calculada con 10.000 km anuales). TAE: 9,33%. Entrada: 11.350,89€. Importe total financiado: 20.678,35€. Comisión de apertura CONTADO: 2,99% (618,28€). TIN: 7,99%. Importe de los intereses: 6.088,93€. Coste total del crédito: 6.707,21€. Importe total adeudado: 27.385,56€. Precio total a plazos: 38.736,45€. Precio al contado: 32.800,48€. Precio financiando 32.029,23€. Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 13,6 a 16,2 kWh/100km Emisiones ponderadas de CO2 de 0 g/km (Valores WLTP). Imagen acabado Cupra Raval con opcionales.",
+    "Oferta para un CUPRA Terramar 1.5 eTSI 110kW (150CV) DSG MY7 con un PVP recomendado financiando en Península y Baleares de 38.758,86€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos). Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Ejemplo: 48 cuotas de 250,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 26.957,57€ (calculada con 10.000 km anuales). TAE: 9,29%. Entrada: 8.912,45€. Importe total financiado: 29.846,41€. Comisión de apertura CONTADO: 2,99% (892,41€). TIN: 7,99%. Importe de los intereses: 9.111,16€. Coste total del crédito: 10.003,57€. Importe total adeudado: 39.849,98€. Precio total a plazos: 48.762,43€. Precio al contado: 39.530,11€. Precio financiando 38.758,86€. Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 6 a 6,4 l/100km. Emisiones ponderadas de CO2 de 136 a 145 g/km (Valores WLTP). Imagen acabado Cupra Terramar con opcionales.",
+    "Oferta para un CUPRA Born + (190CV) 59kWh MY27 con un PVP recomendado financiando en Península y Baleares de 36.439,28€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos). Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Ejemplo: 48 cuotas de 210,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 17.030,14€ (calculada con 10.000 km anuales). TAE: 9,34%. Entrada: 15.451,25€. Importe total financiado: 20.988,03€. Comisión de apertura CONTADO: 2,99% (627,54€). TIN: 7,99%. Importe de los intereses: 6.122,11€. Coste total del crédito: 6.749,65€. Importe total adeudado: 27.737,68€. Precio total a plazos: 43.188,93€. Precio al contado: 37.210,53€. Precio financiando 36.439,28€. Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 14,2 a 16,7 kWh/100km Emisiones ponderadas de CO2 de 0 g/km (Valores WLTP). Imagen acabado Cupra Born con opcionales.",
+    "Oferta para un CUPRA Formentor 1.5 eTSI 110 KW (150 CV) DSG MY 27 con un PVP recomendado financiando en Península y Baleares de 35.210,12€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos). Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Ejemplo: 48 cuotas de 220,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 23.062,45€ (calculada con 10.000 km anuales). TAE: 9,30%. Entrada: 9.425,68€. Importe total financiado: 25.784,44€. Comisión de apertura CONTADO: 2,99% (770,95€). TIN: 7,99%. Importe de los intereses: 7.838,01€. Coste total del crédito: 8.608,96€. Importe total adeudado: 34.393,40€. Precio total a plazos: 43.819,08€. Precio al contado: 35.981,37€. Precio financiando 35.210,12€. Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 5,8 a 6,4 l/100km. Emisiones ponderadas de CO2 de 132 a 144 g/km (Valores WLTP). Imagen acabado Cupra Formentor con opcionales.",
+    "Oferta para un CUPRA Leon 1.5 TSI 110 KW (150 CV) Man MY 27 con un PVP recomendado financiando en Península y Baleares de 30.916,09€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos). Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Ejemplo: 48 cuotas de 170,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 21.307,41€ (calculada con 10.000 km anuales). TAE: 9,27%. Entrada: 8.456,42€. Importe total financiado: 22.459,68€. Comisión de apertura CONTADO: 2,99% (671,54€). TIN: 7,99%. Importe de los intereses: 7.007,73€. Coste total del crédito: 7.679,27€. Importe total adeudado: 30.138,95€. Precio total a plazos: 38.595,37€. Precio al contado: 31.687,34€. Precio financiando 30.916,09€. Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 5,7 a 6,1 l/100km. Emisiones ponderadas de CO2 de 131 a 140 g/km (Valores WLTP). Imagen acabado Cupra Leon 5D con opcionales.",
+    "Oferta para un CUPRA Leon 1.5 TSI 110 KW (150 CV) Man MY 27 con un PVP recomendado financiando en Península y Baleares de 31.905,69€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos). Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Ejemplo: 48 cuotas de 190,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 21.366,22€ (calculada con 10.000 km anuales). TAE: 9,29%. Entrada: 8.583,73€. Importe total financiado: 23.321,96€. Comisión de apertura CONTADO: 2,99% (697,33€). TIN: 7,99%. Importe de los intereses: 7.164,26€. Coste total del crédito: 7.861,59€. Importe total adeudado: 31.183,55€. Precio total a plazos: 39.767,28€. Precio al contado: 32.676,94€. Precio financiando 31.905,69€. Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 5,8 a 6,2 l/100km. Emisiones ponderadas de CO2 de 133 a 142 g/km (Valores WLTP). Imagen acabado Cupra Leon SP con opcionales.",
+    "Oferta para un CUPRA Tavascan 58kWh 140kW (190CV) MY27 con un PVP recomendado financiando en Península y Baleares de 36.843,44€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos). Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Ejemplo: 48 cuotas de 260,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 20.021,16€ (calculada con 10.000 km anuales). TAE: 9,35%. Entrada: 11.631,80€. Importe total financiado: 25.211,64€. Comisión de apertura CONTADO: 2,99% (753,83€). TIN: 7,99%. Importe de los intereses: 7.289,52€. Coste total del crédito: 8.043,35€. Importe total adeudado: 33.254,99€. Precio total a plazos: 44.886,79€. Precio al contado: 37.614,69€. Precio financiando 36.843,44€. Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 15,4 a 17,2 kWh/100km Emisiones ponderadas de CO2 de 0 g/km (Valores WLTP). Imagen acabado Cupra Tavascan con opcionales.",
+    "* Utilizamos un método estándar para estimar los costos de combustible y electricidad. Puedes ingresar tus propios precios si están disponibles. Nuestros cálculos se basan en el consumo eléctrico medio según el ciclo WLTP. Esto no tiene en cuenta factores como el equipamiento actual del coche, el estilo de conducción, los neumáticos y su estado, el tráfico, las condiciones de la carretera, la antigüedad y el estado de la batería, el clima, el terreno y otros factores. El resultado es una estimación basada en el consumo WLTP. Para recorridos superiores a la autonomía eléctrica homologada del vehículo, la estimación de ahorro mostrada puede diferir del ahorro real obtenido.",
+    "Spain",
+    "Español",
+    "Nuevo CUPRA Raval",
+    "Nuevo CUPRA Born",
+    "Nuevo CUPRA Tavascan - SUV eléctrico",
+    "CUPRA Terramar - SUV híbrido enchufable",
+    "CUPRA Formentor e-Hybrid",
+    "CUPRA León e-HYBRID",
+    "CUPRA León Sportstourer",
+    "CUPRA Ateca - SUV compacto",
+    "Gama CUPRA e-HYBRID - coches híbridos enchufables",
+    "Puntos de venta y talleres CUPRA cerca de ti",
+    "Beneficios CUPRA Approved",
+    "Coches de ocasión en stock",
+    "Ofertas de coches nuevos CUPRA",
+    "Configura tu próximo CUPRA",
+    "Coches nuevos en stock con entrega inmediata",
+    "CUPRA For Business",
+    "Financiación CUPRA",
+    "CUPRA SHOP",
+    "CUPRA Canarias",
+    "Planifica tu ruta - Estaciones de recarga eléctrica",
+    "Tarifas de carga para coches híbridos enchufables y eléctricos",
+    "Carga tu CUPRA en casa",
+    "Calculadora ahorro coche eléctrico",
+    "Calculadora de autonomía y consumo coche eléctrico",
+    "Calculadora tiempos de carga de eléctricos",
+    "Incentivos y beneficios",
+    "Programa Auto+",
+    "Pide cita taller online para tu CUPRA",
+    "Calcula el mantenimiento de tu CUPRA",
+    "Ofertas Posventa",
+    "Atención al cliente y asistencia en carretera CUPRA",
+    "Servicos oficiales CUPRA",
+    "Manuales CUPRA",
+    "Conectividad",
+    "Consejos y Guías",
+    "Plan de mantenimiento CUPRA Long Drive",
+    "Compatibilidad Bluetooth",
+    "Hoja de rescate en caso de emergencias",
+    "Vehículos al final de su vida útil",
+    "Mantenme informado",
+    "Universo CUPRA",
+    "Concept Cars CUPRA",
+    "Preguntas Frecuentes",
+    "Noticias",
+    "Trabaja con Nosotros",
+    "Sobre CUPRA",
+    "Coches CUPRA",
+    "Accesibilidad",
+    "Ley de datos de la UE",
+    "Política Medioambiental",
+    "Política de Privacidad ADAS",
+    "Canales de denuncia",
+    "Charge for Good",
+    "Sobre Nosotros",
+    "Integridad y Compliance",
+    "Política de Privacidad",
+    "Política de Cookies",
+    "Nota Legal",
+    "© SEAT, S.A.U 2026 - Todos los derechos reservados"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Encuéntranos",
+      "href": "https://www.cupra.com/es-es/red"
+    },
+    {
+      "label": "Configurador",
+      "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es"
+    },
+    {
+      "label": "Descúbrelo",
+      "href": "https://www.cupra.com/es-es/coches/raval"
+    },
+    {
+      "label": "VER OFERTA",
+      "href": "https://www.cupra.com/es-es/ofertas/cupra-raval-endurance-155kw-210cv-51-5kwh"
+    },
+    {
+      "label": "RAVAL",
+      "href": "https://www.cupra.com/es-es/coches/raval"
+    },
+    {
+      "label": "Descubre la selección",
+      "href": "https://www.cupra.com/es-es/ofertas?engine=electrico"
+    },
+    {
+      "label": "Encuentra el tuyo",
+      "href": "https://www.cupra.com/es-es/ofertas?engine=hibrido-enchufable&engine=hibrido"
+    },
+    {
+      "label": "Ver todas las ofertas",
+      "href": "https://www.cupra.com/es-es/ofertas"
+    },
+    {
+      "label": "Descubre la selección",
+      "href": "https://www.cupra.com/es-es/ofertas?engine=electrico"
+    },
+    {
+      "label": "Encuentra el tuyo",
+      "href": "https://www.cupra.com/es-es/ofertas?engine=hibrido-enchufable&engine=hibrido"
+    },
+    {
+      "label": "Ver todas las ofertas",
+      "href": "https://www.cupra.com/es-es/ofertas"
+    },
+    {
+      "label": "Ver Ofertas",
+      "href": "https://www.cupra.com/es-es/ofertas"
+    },
+    {
+      "label": "Ver",
+      "href": "https://www.cupra.com/es-es/localizador-stock"
+    },
+    {
+      "label": "MÁS INFORMACIÓN",
+      "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+    },
+    {
+      "label": "Pide Cita",
+      "href": "https://www.cupra.com/es-es/propietarios/red"
+    },
+    {
+      "label": "Más Información",
+      "href": "https://www.cupra.com/es-es/cupra-for-business"
+    },
+    {
+      "label": "Más información",
+      "href": "https://www.cupra.com/es-es/propietarios"
+    },
+    {
+      "label": "Más información",
+      "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+    },
+    {
+      "label": "MÁS INFORMACIÓN",
+      "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+    },
+    {
+      "label": "Pide Cita",
+      "href": "https://www.cupra.com/es-es/propietarios/red"
+    },
+    {
+      "label": "Más Información",
+      "href": "https://www.cupra.com/es-es/cupra-for-business"
+    },
+    {
+      "label": "Más información",
+      "href": "https://www.cupra.com/es-es/propietarios"
+    },
+    {
+      "label": "Más información",
+      "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+    },
+    {
+      "label": "MÁS INFORMACIÓN",
+      "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+    },
+    {
+      "label": "Pide Cita",
+      "href": "https://www.cupra.com/es-es/propietarios/red"
+    },
+    {
+      "label": "Más Información",
+      "href": "https://www.cupra.com/es-es/cupra-for-business"
+    },
+    {
+      "label": "Más información",
+      "href": "https://www.cupra.com/es-es/propietarios"
+    },
+    {
+      "label": "Más información",
+      "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+    },
+    {
+      "label": "CUPRA SHOP",
+      "href": "http://shop.cupraofficial.com/es-es/pages/cuprashop-landing"
+    },
+    {
+      "label": "KINGS LEAGUE",
+      "href": "https://www.cupra.com/es-es/universo-cupra/next-gen/kings-league"
+    },
+    {
+      "label": "CUPRA SOUND MAKERS",
+      "href": "https://www.cupra.com/es-es/cupra-sound-makers"
+    },
+    {
+      "label": "EMBAJADORES",
+      "href": "https://www.cupra.com/es-es/universo-cupra/tribu-cupra"
+    },
+    {
+      "label": "BEYOND REBEL, RAVAL",
+      "href": "https://www.cupra.com/es-es/universo-cupra/musica/cupra-raval-car-launch-event"
+    },
+    {
+      "label": "CUPRA Raval VZ CUSTOM CUPRA by ABT",
+      "href": "https://www.cupra.com/es-es/universo-cupra/lanzamiento-mundial-paquete-cupra-raval-custom-abt"
+    },
+    {
+      "label": "CUPRA MUSIC",
+      "href": "https://www.cupra.com/es-es/universo-cupra/musica/descubre-cupra-music"
+    },
+    {
+      "label": "PÁDEL",
+      "href": "https://www.cupra.com/es-es/universo-cupra/padel"
+    },
+    {
+      "label": "Spain",
+      "href": null
+    },
+    {
+      "label": "Modelos",
+      "href": "https://www.cupra.com/es-es/coches"
+    },
+    {
+      "label": "Nuevo CUPRA Raval",
+      "href": "https://www.cupra.com/es-es/coches/raval"
+    },
+    {
+      "label": "Nuevo CUPRA Born",
+      "href": "https://www.cupra.com/es-es/coches/born"
+    },
+    {
+      "label": "Nuevo CUPRA Tavascan - SUV eléctrico",
+      "href": "https://www.cupra.com/es-es/coches/tavascan"
+    },
+    {
+      "label": "CUPRA Terramar - SUV híbrido enchufable",
+      "href": "https://www.cupra.com/es-es/coches/terramar"
+    },
+    {
+      "label": "CUPRA Formentor e-Hybrid",
+      "href": "https://www.cupra.com/es-es/coches/formentor"
+    },
+    {
+      "label": "CUPRA León e-HYBRID",
+      "href": "https://www.cupra.com/es-es/coches/leon"
+    },
+    {
+      "label": "CUPRA León Sportstourer",
+      "href": "https://www.cupra.com/es-es/coches/leon-sportstourer"
+    },
+    {
+      "label": "CUPRA Ateca - SUV compacto",
+      "href": "https://www.cupra.com/es-es/coches/ateca"
+    },
+    {
+      "label": "Gama CUPRA e-HYBRID - coches híbridos enchufables",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/coches-hibridos-enchufables-cupra"
+    },
+    {
+      "label": "Puntos de venta y talleres CUPRA cerca de ti",
+      "href": "https://www.cupra.com/es-es/red"
+    },
+    {
+      "label": "Beneficios CUPRA Approved",
+      "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+    },
+    {
+      "label": "Coches de ocasión en stock",
+      "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+    },
+    {
+      "label": "Ofertas de coches nuevos CUPRA",
+      "href": "https://www.cupra.com/es-es/ofertas"
+    },
+    {
+      "label": "Configura tu próximo CUPRA",
+      "href": "https://www.cupra.com/es-es/configurador/w/model?wf=cupra-es"
+    },
+    {
+      "label": "Coches nuevos en stock con entrega inmediata",
+      "href": "https://www.cupra.com/es-es/localizador-stock"
+    },
+    {
+      "label": "CUPRA For Business",
+      "href": "https://www.cupra.com/es-es/cupra-for-business"
+    },
+    {
+      "label": "Financiación CUPRA",
+      "href": "https://www.cupra.com/es-es/servicios/servicios-financieros"
+    },
+    {
+      "label": "CUPRA SHOP",
+      "href": "http://shop.cupraofficial.com/es-es/pages/cuprashop-landing"
+    },
+    {
+      "label": "CUPRA Canarias",
+      "href": "https://www.cupra.com/es-es/canarias"
+    },
+    {
+      "label": "Coches Eléctricos e Híbridos",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos"
+    },
+    {
+      "label": "Planifica tu ruta - Estaciones de recarga eléctrica",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica"
+    },
+    {
+      "label": "Tarifas de carga para coches híbridos enchufables y eléctricos",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/tarifas-recarga"
+    },
+    {
+      "label": "Carga tu CUPRA en casa",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa"
+    },
+    {
+      "label": "Calculadora ahorro coche eléctrico",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-ahorro"
+    },
+    {
+      "label": "Calculadora de autonomía y consumo coche eléctrico",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-autonomia"
+    },
+    {
+      "label": "Calculadora tiempos de carga de eléctricos",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-tiempos-carga"
+    },
+    {
+      "label": "Incentivos y beneficios",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios"
+    },
+    {
+      "label": "Programa Auto+",
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios/plan-auto-plus"
+    },
+    {
+      "label": "Propietarios CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios"
+    },
+    {
+      "label": "Pide cita taller online para tu CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios/red"
+    },
+    {
+      "label": "Calcula el mantenimiento de tu CUPRA",
+      "href": "https://calculadoramantenimiento.cupraofficial.es/home"
+    },
+    {
+      "label": "Ofertas Posventa",
+      "href": "https://www.cupra.com/es-es/propietarios/ofertas-posventa"
+    },
+    {
+      "label": "Atención al cliente y asistencia en carretera CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra"
+    },
+    {
+      "label": "Servicos oficiales CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra"
+    },
+    {
+      "label": "Manuales CUPRA",
+      "href": "https://www.cupra.com/es-es/propietarios/manuales-cupra"
+    },
+    {
+      "label": "Conectividad",
+      "href": "https://www.cupra.com/es-es/propietarios/cupra-connect"
+    },
+    {
+      "label": "Consejos y Guías",
+      "href": "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche"
+    },
+    {
+      "label": "Plan de mantenimiento CUPRA Long Drive",
+      "href": "https://www.cupra.com/es-es/propietarios/long-drive"
+    },
+    {
+      "label": "Compatibilidad Bluetooth",
+      "href": "https://www.cupra.com/es-es/propietarios/compatibilidad-bluetooth"
+    },
+    {
+      "label": "Hoja de rescate en caso de emergencias",
+      "href": "https://www.cupra.com/es-es/propietarios/hojas-de-rescate"
+    },
+    {
+      "label": "Vehículos al final de su vida útil",
+      "href": "https://www.cupra.com/es-es/propietarios/soporte-tecnico/vehiculos-fuera-de-uso"
+    },
+    {
+      "label": "Mantenme informado",
+      "href": "https://www.cupra.com/es-es/formulario/mantenme-informado"
+    },
+    {
+      "label": "Universo CUPRA",
+      "href": "https://www.cupra.com/es-es/universo-cupra"
+    },
+    {
+      "label": "Concept Cars CUPRA",
+      "href": "https://www.cupra.com/es-es/concept-cars"
+    },
+    {
+      "label": "Preguntas Frecuentes",
+      "href": "https://www.cupra.com/es-es/faqs"
+    },
+    {
+      "label": "Noticias",
+      "href": "https://www.cupra.com/es-es/universo-cupra/noticias"
+    },
+    {
+      "label": "Trabaja con Nosotros",
+      "href": "https://www.cupra.com/es-es/trabaja-con-nosotros"
+    },
+    {
+      "label": "Sobre CUPRA",
+      "href": "https://www.cupra.com/es-es/sobre-cupra"
+    },
+    {
+      "label": "Coches CUPRA",
+      "href": "https://www.cupra.com/es-es/coches-cupra"
+    },
+    {
+      "label": "Accesibilidad",
+      "href": "https://www.cupra.com/es-es/nota-legal/accesibilidad"
+    },
+    {
+      "label": "Ley de datos de la UE",
+      "href": "https://www.cupra.com/es-es/eu-data-act"
+    },
+    {
+      "label": "Política Medioambiental",
+      "href": "https://www.cupra.com/es-es/nota-legal/politica-ambiental"
+    },
+    {
+      "label": "Política de Privacidad ADAS",
+      "href": "https://www.cupra.com/es-es/nota-legal/politica-privacidad-adas"
+    },
+    {
+      "label": "Canales de denuncia",
+      "href": "https://www.cupra.com/es-es/canales-de-denuncia"
+    },
+    {
+      "label": "Charge for Good",
+      "href": "https://www.cupra.com/es-es/charge-for-good"
+    },
+    {
+      "label": "Sobre Nosotros",
+      "href": "https://www.cupra.com/es-es/sobre-cupra"
+    },
+    {
+      "label": "Integridad y Compliance",
+      "href": "https://www.cupra.com/es-es/integridad-compliance"
+    },
+    {
+      "label": "Política de Privacidad",
+      "href": "https://www.cupra.com/es-es/politica-privacidad"
+    },
+    {
+      "label": "Política de Cookies",
+      "href": "https://www.cupra.com/es-es/nota-legal/politica-cookies"
+    },
+    {
+      "label": "Nota Legal",
+      "href": "https://www.cupra.com/es-es/nota-legal"
+    }
+  ],
+  "links": [
+    "https://www.google.com/intl/en_en/chrome/",
+    "https://support.apple.com/en_US/downloads/safari",
+    "https://www.microsoft.com/en-us/edge",
+    "https://www.mozilla.org/en-US/firefox/new/",
+    "https://www.opera.com/download",
+    "https://www.cupra.com/es-es/",
+    "https://www.cupra.com/es-es/red",
+    "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es",
+    "https://www.cupra.com/es-es/coches/raval",
+    "https://www.cupra.com/es-es/coches/born",
+    "https://www.cupra.com/es-es/coches/terramar",
+    "https://www.cupra.com/es-es/coches/formentor",
+    "https://www.cupra.com/es-es/coches/leon",
+    "https://www.cupra.com/es-es/coches/leon-sportstourer",
+    "https://www.cupra.com/es-es/coches/tavascan",
+    "https://www.cupra.com/es-es/ofertas-formentor?model=formentor",
+    "https://www.cupra.com/es-es/ofertas-terramar?model=terramar",
+    "https://www.cupra.com/es-es/ofertas-leon?model=le%C3%B3n",
+    "https://www.cupra.com/es-es/ofertas-leon-sportstourer?model=le%C3%B3n-sportstourer",
+    "https://www.cupra.com/es-es/ofertas-tavascan?model=tavascan",
+    "https://www.cupra.com/es-es/ofertas-born?model=born",
+    "https://www.cupra.com/es-es/ofertas-raval?model=raval",
+    "https://www.cupra.com/es-es/ofertas",
+    "https://www.cupra.com/es-es/localizador-stock",
+    "https://www.cupra.com/es-es/servicios-financieros",
+    "https://www.cupra.com/es-es/localizador-stock?t_cartype=used",
+    "https://www.cupraofficial.es/localizador-stock?t_cartype=used",
+    "https://www.cupra.com/es-es/coches/coches-ocasion-certificados",
+    "https://www.cupra.com/es-es/propietarios",
+    "https://www.cupra.com/es-es/propietarios/informacion-del-coche",
+    "https://www.cupra.com/es-es/propietarios/manuales-cupra",
+    "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
+    "https://www.cupra.com/es-es/propietarios/asistencia-carretera-cupra",
+    "https://www.cupra.com/es-es/propietarios/seguro-coche-cupra",
+    "https://www.cupra.com/es-es/propietarios/accesorios-de-coche",
+    "https://www.cupra.com/es-es/propietarios/actualizaciones-ota",
+    "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra",
+    "https://www.cupra.com/es-es/propietarios/cupra-connect",
+    "https://www.cupra.com/es-es/propietarios/membresia-tribu-cupra",
+    "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche",
+    "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra",
+    "https://www.cupra.com/es-es/propietarios/ofertas-posventa",
+    "https://calculadoramantenimiento.cupraofficial.es/home",
+    "https://www.cupra.com/es-es/propietarios/red",
+    "https://www.cupra.com/es-es/universo-cupra",
+    "https://www.cupra.com/es-es/universo-cupra/tribu-cupra",
+    "https://www.cupra.com/es-es/universo-cupra/padel",
+    "https://www.cupra.com/es-es/universo-cupra/next-gen",
+    "https://www.cupra.com/es-es/universo-cupra/musica",
+    "https://www.cupra.com/es-es/universo-cupra/patrocinios-y-colaboraciones/fc-barcelona",
+    "https://www.cupra.com/es-es/universo-cupra/noticias/coches/cupra-tindaya-showcar-iaa-mobility-2025",
+    "https://www.cupra.com/es-es/universo-cupra/noticias/coches/el-cupra-darkrebel-desvelado-como-concept-car-en-la-volkswagen-group-night-durante-el-salon-iaa-de-munich",
+    "https://www.cupra.com/es-es/concept-cars/urbanrebel-racing",
+    "https://www.cupra.com/es-es/concept-cars/tavascan-extrem-e",
+    "https://www.cupra.com/es-es/coches/leon-vz-tcr",
+    "https://www.cupra.com/es-es/coches/leon-e-racer",
+    "https://www.cupra.com/es-es/universo-cupra/racing/formula-e",
+    "https://www.cupra.com/es-es/universo-cupra/sobre-cupra/sobre-nosotros",
+    "https://www.cupra.com/es-es/faqs",
+    "https://www.cupra.com/es-es/universo-cupra/noticias",
+    "https://www.cupra.com/es-es/trabaja-con-nosotros",
+    "https://www.cupra.com/es-es/integridad-compliance",
+    "https://www.cupra.com/es-es/cupra-design-house",
+    "http://shop.cupraofficial.com/es-es/pages/cuprashop-landing",
+    "https://www.cupra.com/es-es/hibridos-y-electricos",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/tips",
+    "https://www.cupra.com/es-es/cupra-for-business",
+    "https://www.cupra.com/es-es/canarias",
+    "https://www.cupra.com/es-es/contacto",
+    "https://www.cupra.com/es-es/ofertas/cupra-raval-endurance-155kw-210cv-51-5kwh",
+    "https://www.cupra.com/es-es/ofertas?model=terramar",
+    "https://www.cupra.com/es-es/ofertas/cupra-born-140kw-190cv-59kwh",
+    "https://www.cupra.com/es-es/ofertas?model=formentor",
+    "https://www.cupra.com/es-es/ofertas?model=le%C3%B3n",
+    "https://www.cupra.com/es-es/ofertas?model=le%C3%B3n-sportstourer",
+    "https://www.cupra.com/es-es/ofertas/cupra-tavascan-58kwh-140kw-190-cv",
+    "https://www.cupra.com/es-es/ofertas?engine=electrico",
+    "https://www.cupra.com/es-es/ofertas?engine=hibrido-enchufable&engine=hibrido",
+    "https://www.cupra.com/es-es/universo-cupra/next-gen/kings-league",
+    "https://www.cupra.com/es-es/cupra-sound-makers",
+    "https://www.cupra.com/es-es/universo-cupra/musica/cupra-raval-car-launch-event",
+    "https://www.cupra.com/es-es/universo-cupra/lanzamiento-mundial-paquete-cupra-raval-custom-abt",
+    "https://www.cupra.com/es-es/universo-cupra/musica/descubre-cupra-music",
+    "https://www.cupra.com/es-es/formulario/mantenme-informado",
+    "https://www.cupra.com/es-es/coches",
+    "https://www.cupra.com/es-es/coches/ateca",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/coches-hibridos-enchufables-cupra",
+    "https://www.cupra.com/es-es/configurador/w/model?wf=cupra-es",
+    "https://www.cupra.com/es-es/servicios/servicios-financieros",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/tarifas-recarga",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-ahorro",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-autonomia",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-tiempos-carga",
+    "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios/plan-auto-plus",
+    "https://www.cupra.com/es-es/propietarios/long-drive",
+    "https://www.cupra.com/es-es/propietarios/compatibilidad-bluetooth",
+    "https://www.cupra.com/es-es/propietarios/hojas-de-rescate",
+    "https://www.cupra.com/es-es/propietarios/soporte-tecnico/vehiculos-fuera-de-uso",
+    "https://www.cupra.com/es-es/concept-cars",
+    "https://www.cupra.com/es-es/sobre-cupra",
+    "https://www.cupra.com/es-es/coches-cupra",
+    "https://www.cupra.com/es-es/nota-legal/accesibilidad",
+    "https://www.cupra.com/es-es/eu-data-act",
+    "https://www.cupra.com/es-es/nota-legal/politica-ambiental",
+    "https://www.cupra.com/es-es/nota-legal/politica-privacidad-adas",
+    "https://www.cupra.com/es-es/canales-de-denuncia",
+    "https://www.cupra.com/es-es/charge-for-good",
+    "https://www.instagram.com/cupra_esp/",
+    "https://youtube.com/@cupra_esp",
+    "https://wa.me/message/UCVVSJW43EWKL1",
+    "https://www.cupra.com/es-es/politica-privacidad",
+    "https://www.cupra.com/es-es/nota-legal/politica-cookies",
+    "https://www.cupra.com/es-es/nota-legal"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.cupra.com/etc.clientlibs/cupra-website/components/clientlibs/resources/cupra-diagonal/icons/logo-cupra.svg",
+        "alt": "Cupra",
+        "w": 284,
+        "h": 48
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range/nuevo-cupra-raval-2026-0.png",
+        "alt": "RAVAL",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range/nuevo-cupra-born-2026-0.png",
+        "alt": "BORN",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+        "alt": "TERRAMAR",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+        "alt": "FORMENTOR",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+        "alt": "LEÓN",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+        "alt": "LEÓN SPORTSTOURER",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/cupra-tavascan-century-bronze-matt-0.png",
+        "alt": "TAVASCAN",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range/nuevo-cupra-raval-2026-0.png",
+        "alt": "Cupra RAVAL",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+        "alt": "Cupra TERRAMAR",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range/nuevo-cupra-born-2026-0.png",
+        "alt": "Cupra BORN",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+        "alt": "Cupra FORMENTOR",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+        "alt": "Cupra LEÓN",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+        "alt": "Cupra LEÓN SPORTSTOURER",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/car-range-rotated-images/cupra-tavascan-century-bronze-matt-0.png",
+        "alt": "Cupra TAVASCAN",
+        "w": 1745,
+        "h": 982
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/immersive-asset-scroll/cards/x-large/cupra-electric-cars-offers.jpg",
+        "alt": "Una persona conectando un cargador a un CUPRA Tavascan en un garaje moderno.",
+        "w": 2880,
+        "h": 1534
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/immersive-asset-scroll/cards/test/hibrido/xl/cupra-terramar-offer.jpg",
+        "alt": "Vista trasera de un CUPRA Terramar que una mujer conecta a una estación de carga doméstica con su smartphone.",
+        "w": 2880,
+        "h": 1534
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/immersive-asset-scroll/cards/x-large/fleet-offer.jpg",
+        "alt": "Una mujer camina entre dos coches CUPRA, uno está conectado a una estación de carga pública, con edificios al fondo.",
+        "w": 2880,
+        "h": 1534
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/immersive-asset-scroll/cards/x-large/cupra-electric-cars-offers.jpg",
+        "alt": "Una persona conectando un cargador a un CUPRA Tavascan en un garaje moderno.",
+        "w": 2880,
+        "h": 1534
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/immersive-asset-scroll/cards/test/hibrido/xl/cupra-terramar-offer.jpg",
+        "alt": "Vista trasera de un CUPRA Terramar que una mujer conecta a una estación de carga doméstica con su smartphone.",
+        "w": 2880,
+        "h": 1534
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/immersive-asset-scroll/cards/x-large/fleet-offer.jpg",
+        "alt": "Una mujer camina entre dos coches CUPRA, uno está conectado a una estación de carga pública, con edificios al fondo.",
+        "w": 2880,
+        "h": 1534
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/commons/cars/coverCar.png",
+        "alt": "Cover Car",
+        "w": 960,
+        "h": 643
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-connect.jpg",
+        "alt": "Imagen de un hombre mirando un móvil.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-book-appointment.jpg",
+        "alt": "Imagen de una mujer hablando por teléfono con un CUPRA Terramar de fondo.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-for-business.jpg",
+        "alt": "Imagen de un hombre con un CUPRA Tavascan en una composición modernista.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-owners.jpg",
+        "alt": "Imagen desde arriba de un taller con un CUPRA Tavascan.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/cupra-approved.jpg/_jcr_content/renditions/noretina.jpeg",
+        "alt": "Imagen nocturna de CUPRA Formentor.",
+        "w": 336,
+        "h": 336
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-connect.jpg",
+        "alt": "Imagen de un hombre mirando un móvil.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-book-appointment.jpg",
+        "alt": "Imagen de una mujer hablando por teléfono con un CUPRA Terramar de fondo.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-for-business.jpg",
+        "alt": "Imagen de un hombre con un CUPRA Tavascan en una composición modernista.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-owners.jpg",
+        "alt": "Imagen desde arriba de un taller con un CUPRA Tavascan.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/cupra-approved.jpg/_jcr_content/renditions/noretina.jpeg",
+        "alt": "Imagen nocturna de CUPRA Formentor.",
+        "w": 336,
+        "h": 336
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-connect.jpg",
+        "alt": "Imagen de un hombre mirando un móvil.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-book-appointment.jpg",
+        "alt": "Imagen de una mujer hablando por teléfono con un CUPRA Terramar de fondo.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-for-business.jpg",
+        "alt": "Imagen de un hombre con un CUPRA Tavascan en una composición modernista.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/large/cupra-owners.jpg",
+        "alt": "Imagen desde arriba de un taller con un CUPRA Tavascan.",
+        "w": 940,
+        "h": 940
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/slider-cards/cupra-approved.jpg/_jcr_content/renditions/noretina.jpeg",
+        "alt": "Imagen nocturna de CUPRA Formentor.",
+        "w": 336,
+        "h": 336
+      },
+      {
+        "src": "https://render.seat.es/SEA/RENDER/PRD/render/fast/v3_y2STYgbdRjG__vLzGRmdjJjukxqERYEG-tHu0m22Z09hEq7S_WgLa0UtWL4b_JPMm4yyU4mu92DWKgIpdWi4AceRGxlL21Fl7aCVkGk9KAHD8WTIIgfh6qFXsQ91KkI7-WB93le3off-T-EPooFR_eev731b8N8-ieEODYQIjMvMoOoPSaEaGKFPdlWU6neum2oZLKz1xlMNUaDWE7FckV2pyqlyqwnsumyyAiRPS6EFtwVwnVHcXcgY9nbtRo2k05-R7W6GLQCNReooBLIcjlo7p5rTM8uzs6Uq3KmXJ4LGjMVVQm2pO5zIiO7XeHJlYE6ltRfXKy34n6UiNzSsCxLrfZaYy0dod09j3EE_xLic7Qf0W6j34--E_8i1insQ9gh9iv4G7hX0QP0PejPYIQY6xQexP8CcwJrgLdK_gL5zxAx_g2yn2J_hf0d7j60t9D-Ifsr2auMX0fM47yLuwfvOcQBRAPxGobE2UXuXuyHcFwmHsN6HXeTLd_g3CR_i8LD2Ot403g3KGzH3MR6GWcSZxrnJLn9mNfTtnHfxv0LfQz3Tewm9ns4p_DG8E4jNrCqOG1yFv4J3BXcO3hP4K2T_xDtJsYJjK8xj2K-gH2GwqPkNHIBue1oxzFOU9iB_zHOb_hXyH6JfRL7Ct4G96Qvn0O7hX4Q_wL-ZYyXcOt49yHSlh5AS5PPYHyP-RHmD5i_Y72B_wn2nzjL5PLkJnGv4R3A-wCRRxQRr6K7FA5hnMVqYHmM13Du4C4hJjHewbiGHZMzMX_B0nHGsZ7F2sT_lrHnMRewf6bwCMb7KQ5nVbQSpgD0VJTUFp46Uj-cjJphv74_VmvF__CqlecqpWJHhe1OUiuXglJRdgcdWUvikSo2ZE_Fsrb3cH1fP2qF7fpCylS1KKOU7iTsR8NacZgoFYdRW0btrqqlUcNGf5CaVpfU2lAtj1TUULXdxVhFTRUvj2Q3TNYGsRqqpDavWnLUTSYyTz5-cFv2f_UvqafxCl8DAAA?width=2344",
+        "alt": "",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://dynamic-media.cupra.com/adobe/assets/urn:aaid:aem:0cdd3dff-0bef-4685-968e-3c6732bc4b47/as/CUPRA+TAVASCAN+VZ+-+Detailed+view+of+the+Car+Charging+with+the+CUPRA+Charger.webp?sharpen=true&preferwebp=true&width=944&max-quality=85&smartcrop=horizontal-3-2&height=605",
+        "alt": "Un CUPRA Tavascan en Bronce Century conectado a una estación de carga montada en la pared. ",
+        "w": 944,
+        "h": 605
+      },
+      {
+        "src": "https://dynamic-media.cupra.com/adobe/assets/urn:aaid:aem:7e8bdc0d-0507-47c7-a75b-f1a9d4d7a697/as/cupra-raval-electric-charging.webp?sharpen=true&preferwebp=true&width=401&max-quality=85&smartcrop=vertical-2-3&height=605",
+        "alt": "Primer plano de un coche eléctrico CUPRA Raval cargándose, con un conector blanco y un cable amarillo neón enchufados al puerto lateral abierto. Al fondo, un rascacielos de cristal se eleva hacia un cielo parcialmente nublado.  ",
+        "w": 401,
+        "h": 605
+      },
+      {
+        "src": "https://dynamic-media.cupra.com/adobe/assets/urn:aaid:aem:f5007efa-8985-4680-8b91-c9781ab3d6fc/as/FLEET+-+CUPRA+RAVAL+-+Business+location+front+and+rear+design+charging+-+cenital+view.webp?sharpen=true&preferwebp=true&width=902&max-quality=85&smartcrop=horizontal-3-2&height=605",
+        "alt": "Vista aérea de dos coches CUPRA Raval aparcados en estaciones de carga en una plaza adoquinada, junto a un edificio de cristal.",
+        "w": 902,
+        "h": 605
+      },
+      {
+        "src": "https://dynamic-media.cupra.com/adobe/assets/urn:aaid:aem:b5bcc235-db27-4059-8a9b-d0ae09e308db/as/CUPRA+LEON+PA+5D+-+Charging+and+Connectivity+Wood+house.webp?sharpen=true&preferwebp=true&width=902&max-quality=85&smartcrop=horizontal-3-2&height=605",
+        "alt": "Una persona usa un smartphone apoyado en su CUPRA, conectado a una estación de carga en el exterior de una casa de hormigón y madera.",
+        "w": 902,
+        "h": 605
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/horitzontal-slider-cards/x-large/cupra-shop.jpg",
+        "alt": "Imagen de un hombre y una mujer vistiendo atuendos oscuros con detalles metálicos en un fondo negro.",
+        "w": 614,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/cards/x-large/cupra-kings-league.jpg",
+        "alt": "Fotografía desde la banda del CUPRA Arena de Kings y Queens League con iluminación ambiente de color azul y potentes focos blancos en el techo",
+        "w": 614,
+        "h": 1110
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/cupra-sound-makers/home/cupra-sound-makers.jpg",
+        "alt": "Cupra sound makers",
+        "w": 614,
+        "h": 1100
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/countries/es/cupra-website/new-home/cards/x-large/alexia-putellas-tribu-cupra-junto-born.jpg",
+        "alt": "Fotografía de Alexia Putellas junto a un CUPRA.",
+        "w": 614,
+        "h": 1110
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/horizontal-slider-cards/cupra-raval-beyond-rebel.jpg",
+        "alt": "Un plano general del CUPRA Raval, un coche eléctrico urbano, rodeado de gente.",
+        "w": 704,
+        "h": 1254
+      },
+      {
+        "src": "https://dynamic-media.cupra.com/adobe/assets/urn:aaid:aem:dc1668e0-d832-49b8-8c27-1ed79c974b9b/as/cupra-raval-vz-custom-cupra-by-abt.webp?width=307&sharpen=true&max-quality=100&smartcrop=vertical-9-16&height=550",
+        "alt": "Vehículo CUPRA Raval con un paquete de personalización ABT, en un callejón industrial de ladrillo por la noche, bajo una luz cálida.",
+        "w": 307,
+        "h": 550
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/horizontal-slider-cards/x-large/cupra-music.jpg",
+        "alt": "Imagen desenfocada de un DJ con equipamiento, rodeado por franjas de luz brillantes de color rojo y azul con un evento musical frente a él.",
+        "w": 614,
+        "h": 1100
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/home-2025/horizontal-slider-cards/x-large/cupra-padel.jpg",
+        "alt": "Una pista de pádel iluminada por luces azules, vista desde arriba durante un partido dentro de un gran estadio lleno de espectadores. Dos parejas de jugadores se encuentran en la pista con un gran marcador en el fondo",
+        "w": 614,
+        "h": 1100
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/flags/europe/spain.png",
+        "alt": "Bandera de España",
+        "w": 33,
+        "h": 19
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/piramide.svg",
+        "alt": "Icono del asistente",
+        "w": 32,
+        "h": 32
+      },
+      {
+        "src": "https://www.cupra.com/content/dam/public/cupra-website/piramide.svg",
+        "alt": "Icono de cabecera del asistente",
+        "w": 32,
+        "h": 32
+      }
+    ],
+    "allImgCount": 68,
+    "cssBackgrounds": [
+      "https://ds-assets.cupra.com/backgrounds/cupra-diagonal/default-xl.svg"
+    ],
+    "modals": [
+      "¿Iniciar una nueva conversación? Esto cerrará la conversación actual y abrirá un chat nuevo. Cancelar Iniciar un chat nuevo"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--swiper-theme-color": "#007aff",
+    "--swiper-navigation-size": "44px",
+    "--black": "#000",
+    "--black2": "#242221",
+    "--black3": "#1b1b1b",
+    "--black4": "#0f0f0f",
+    "--grey": "#666",
+    "--grey2": "#a3a3a3",
+    "--grey3": "#d1d1d1",
+    "--greyborder": "#75787b",
+    "--greyhover": "#fafafa",
+    "--greyresults": "hsla(0,0%,6%,.6)",
+    "--greyborder2": "#f4f4f3",
+    "--white": "#fff",
+    "--cardOpen": "#008a96",
+    "--cardClose": "#e34343",
+    "--cream": "#ece9e1",
+    "--cream2": "#dbd3cb",
+    "--cardDistinction": "#003e51"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 32,
+    "mainTextLen": 77068,
+    "realImageCount": 53,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 9154
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/person-open-arms.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 696,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/person-open-arms.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-down.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 254,
+        "hits": 2,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-down.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/arrow-right.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 256,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/arrow-right.svg",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "seatsa.tt.omtrdc.net",
+        "path": "/rest/v1/delivery",
+        "query": [
+          "client",
+          "sessionId",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://seatsa.tt.omtrdc.net/rest/v1/delivery",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/019d66d7-b110-73d1-8647-4a262184faee/019d66d7-b110-73d1-8647-4a262184faee.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/icons/cupra-diagonal/pause.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 261,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/icons/cupra-diagonal/pause.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "vtpapi.seat.com",
+        "path": "/restapi/v1/cuesnwb/search/car/criteria",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://vtpapi.seat.com/restapi/v1/cuesnwb/search/car/criteria",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "vtpapi.seat.com",
+        "path": "/restapi/v1/cuesnwb/configuration/car/criteria/t_model",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://vtpapi.seat.com/restapi/v1/cuesnwb/configuration/car/criteria/t_model",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "vtpapi.seat.com",
+        "path": "/restapi/v1/cuesnwb/configuration/car/criteria/t_petr",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://vtpapi.seat.com/restapi/v1/cuesnwb/configuration/car/criteria/t_petr",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/consent/{uuid}/{uuid}/es-es.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/consent/019d66d7-b110-73d1-8647-4a262184faee/019e967b-d70d-7d7f-9690-3c34d149ab26/es-es.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/data/methods.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/data/methods.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202605.1.0/assets/otCenterRounded.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2706,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202605.1.0/assets/otCenterRounded.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202605.1.0/assets/v2/otPcTab.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 13925,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202605.1.0/assets/v2/otPcTab.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/scripttemplates/202605.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/scripttemplates/202605.1.0/assets/otCommonStyles.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/data/lang.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/data/lang.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.cookielaw.org",
+        "path": "/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/style/shadow_style.src.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": 4624,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/style/shadow_style.src.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/locale/es.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/locale/es.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/scripts/classManager.src.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/javascript",
+        "status": 200,
+        "bytes": 1400,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/scripts/classManager.src.js",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/style/btncolor.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/style/btncolor.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.equalweb.com",
+        "path": "/assets/images/11.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.equalweb.com/assets/images/11.svg",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "l.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 8,
+        "example": "https://l.clarity.ms/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "_tu",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft",
+          "tid",
+          "tids"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 6,
+        "example": "https://www.google.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "did",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gdid",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url",
+          "userId"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 4,
+        "example": "https://www.google.com/rmkt/collect/814513056/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_ee",
+          "_eu",
+          "_p",
+          "_s",
+          "_tu",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "ec_mode",
+          "ecid",
+          "en",
+          "ep.ads_data_redaction",
+          "ep.eVar108_dealer_name",
+          "ep.eVar10_brand",
+          "ep.eVar135_cta_label",
+          "ep.eVar150_eventName",
+          "ep.eVar188_transactionID",
+          "ep.eVar21_car_name",
+          "ep.eVar22_car_code",
+          "ep.eVar24_currency",
+          "ep.eVar27_market",
+          "ep.eVar47_car_wheels_code",
+          "ep.eVar48_car_fuel",
+          "ep.eVar54_car_exterior_color_code",
+          "ep.eVar55_car_interior_design_code",
+          "ep.eVar59_car_engine",
+          "ep.eVar5_full_url",
+          "ep.eVar82_linkURL",
+          "ep.eVar85_applicationType",
+          "ep.eVar86_applicationName",
+          "ep.eVar87_applicationStep",
+          "ep.eVar90_genericItemListOne",
+          "ep.eVar99_generic",
+          "ep.eVar9_page_name",
+          "ep.page_channel",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "uid",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://analytics.google.com/g/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "ad.doubleclick.net",
+        "path": "/activity;src=4505273;rcb=13;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115938465~115938468~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979728_kohycqrdWdDmDyo2hXKalaROm38Tn5KHnQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2F",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 42,
+        "hits": 1,
+        "example": "https://ad.doubleclick.net/activity;src=4505273;rcb=13;npa=0;auiddc=439332007.1796979290;gdid=dYWJhMj;uaa=x86;uab=;uafvl=;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=CCA;gtm=45fe6c91v9181660923za200zd9181660923xecxf1;gcs=G111;gcd=13r3r3r3r5l1;dma=0;dc_fmt=6;tag_exp=115938465~115938468~120213116~120385423~123322203~124706729~124706737;epver=2;dc_random=1796979728_kohycqrdWdDmDyo2hXKalaROm38Tn5KHnQ;~oref=https%3A%2F%2Fwww.cupra.com%2Fes-es%2F",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.googleadservices.com",
+        "path": "/pagead/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "category",
+          "cv",
+          "data",
+          "did",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "ga_uid",
+          "gap.last_label",
+          "gap.last_random",
+          "gcd",
+          "gcl_ctr",
+          "gcs",
+          "gdid",
+          "gtm",
+          "gtm_ee",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url",
+          "userId"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1219,
+        "hits": 1,
+        "example": "https://www.googleadservices.com/pagead/conversion/10992323325/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "c.amazon-adsystem.com",
+        "path": "/aat/amzn.js",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://c.amazon-adsystem.com/aat/amzn.js",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "tr.outbrain.com",
+        "path": "/unifiedPixel",
+        "query": [
+          "au",
+          "bust",
+          "dl",
+          "g",
+          "marketerId",
+          "name",
+          "obApiVersion",
+          "obtpVersion",
+          "pRef",
+          "pld",
+          "referrer",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 54,
+        "hits": 4,
+        "example": "https://tr.outbrain.com/unifiedPixel",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "c.amazon-adsystem.com",
+        "path": "/aat/allowlist/allowlist.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 251,
+        "hits": 1,
+        "example": "https://c.amazon-adsystem.com/aat/allowlist/allowlist.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cm.teads.tv",
+        "path": "/v2/advertiser",
+        "query": [
+          "buyer_pixel_id",
+          "consent_checked",
+          "referer",
+          "tag_version",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 361,
+        "hits": 1,
+        "example": "https://cm.teads.tv/v2/advertiser",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "pixels.spotify.com",
+        "path": "/v1/config/{hash}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://pixels.spotify.com/v1/config/6649366f17c54751a44590fe44f5e435",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "pixels.spotify.com",
+        "path": "/v1/ingest",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://pixels.spotify.com/v1/ingest",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "p1.outbrain.com",
+        "path": "/v2/p/js/{n}/PAGE_VIEW/",
+        "query": [
+          "au",
+          "bust",
+          "dl",
+          "g",
+          "pRef",
+          "referrer",
+          "url_referer",
+          "zcptVersion",
+          "zemApiVersion",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 26,
+        "hits": 1,
+        "example": "https://p1.outbrain.com/v2/p/js/59128/PAGE_VIEW/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "alb.reddit.com",
+        "path": "/rp",
+        "query": [
+          "event",
+          "id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://alb.reddit.com/rp",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "events.newsroom.bi",
+        "path": "/ingest.php",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 108,
+        "hits": 4,
+        "example": "https://events.newsroom.bi/ingest.php",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "p.teads.tv",
+        "path": "/obtr/unifiedPixel",
+        "query": [
+          "au",
+          "bust",
+          "cht",
+          "dl",
+          "marketerId",
+          "name",
+          "obApiVersion",
+          "pld",
+          "referrer",
+          "zone"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 63,
+        "hits": 3,
+        "example": "https://p.teads.tv/obtr/unifiedPixel",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "t.teads.tv",
+        "path": "/track",
+        "query": [
+          "action",
+          "buyer_pixel_id",
+          "cht",
+          "env",
+          "hasConsent",
+          "provider",
+          "referer",
+          "tag_version",
+          "user_session_id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "status": 200,
+        "bytes": 23,
+        "hits": 1,
+        "example": "https://t.teads.tv/track",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "pips.taboola.com",
+        "path": "/",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 200,
+        "bytes": 64,
+        "hits": 1,
+        "example": "https://pips.taboola.com/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "mpc2-prod-23-is5qnl632q-ue.a.run.app",
+        "path": "/events",
+        "query": [
+          "cee"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://mpc2-prod-23-is5qnl632q-ue.a.run.app/events",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "events.newsroom.bi",
+        "path": "/data/rfv.php",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 27,
+        "hits": 1,
+        "example": "https://events.newsroom.bi/data/rfv.php",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "insight.adsrvr.org",
+        "path": "/track/realtimeconversion",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://insight.adsrvr.org/track/realtimeconversion",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "c.az.contentsquare.net",
+        "path": "/pageview",
+        "query": [
+          "ct",
+          "cvarp",
+          "cvars",
+          "dh",
+          "dr",
+          "dw",
+          "ex",
+          "hd",
+          "la",
+          "pid",
+          "pn",
+          "pvt",
+          "sh",
+          "sn",
+          "sw",
+          "uc",
+          "url",
+          "uu",
+          "v",
+          "wh",
+          "ww"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://c.az.contentsquare.net/pageview",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cds.taboola.com",
+        "path": "/",
+        "query": [
+          "bnd",
+          "bndv",
+          "dc",
+          "mbl",
+          "ptf",
+          "uad",
+          "uid"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cds.taboola.com/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "icu.newsroom.bi",
+        "path": "/ingest.php",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 108,
+        "hits": 1,
+        "example": "https://icu.newsroom.bi/ingest.php",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "mambo-be.prod.pcc.seat.cloud.vwgroup.com",
+        "path": "/v1/workflows/cupra-es-es/project/evees",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 166,
+        "hits": 1,
+        "example": "https://mambo-be.prod.pcc.seat.cloud.vwgroup.com/v1/workflows/cupra-es-es/project/evees",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "mambo-be.prod.pcc.seat.cloud.vwgroup.com",
+        "path": "/v1/features/projects/evees/brands/cupra/countries/es/languages/es/workflows/cupra-es-es",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 844,
+        "hits": 1,
+        "example": "https://mambo-be.prod.pcc.seat.cloud.vwgroup.com/v1/features/projects/evees/brands/cupra/countries/es/languages/es/workflows/cupra-es-es",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "mambo-be.prod.pcc.seat.cloud.vwgroup.com",
+        "path": "/v2/translations/dictionary/evees/cupra/es/es",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 4748,
+        "hits": 1,
+        "example": "https://mambo-be.prod.pcc.seat.cloud.vwgroup.com/v2/translations/dictionary/evees/cupra/es/es",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "ds-assets.cupra.com",
+        "path": "/animations/cupra-diagonal/car-skeleton.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1944,
+        "hits": 1,
+        "example": "https://ds-assets.cupra.com/animations/cupra-diagonal/car-skeleton.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "mambo-be.prod.pcc.seat.cloud.vwgroup.com",
+        "path": "/v1/projects/evees/brands/cupra/countries/es/languages/es/disclaimers",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1551,
+        "hits": 1,
+        "example": "https://mambo-be.prod.pcc.seat.cloud.vwgroup.com/v1/projects/evees/brands/cupra/countries/es/languages/es/disclaimers",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "fincalc-api.prod.websites.seat.cloud.vwgroup.com",
+        "path": "/energy-savings-defaults",
+        "query": [
+          "locale",
+          "market",
+          "workflow"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 580,
+        "hits": 1,
+        "example": "https://fincalc-api.prod.websites.seat.cloud.vwgroup.com/energy-savings-defaults",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "fincalc-api.prod.websites.seat.cloud.vwgroup.com",
+        "path": "/models",
+        "query": [
+          "locale",
+          "market",
+          "workflow"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 657,
+        "hits": 1,
+        "example": "https://fincalc-api.prod.websites.seat.cloud.vwgroup.com/models",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "fincalc-api.prod.websites.seat.cloud.vwgroup.com",
+        "path": "/electrified-engines",
+        "query": [
+          "locale",
+          "market",
+          "model_id",
+          "workflow"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 4591,
+        "hits": 1,
+        "example": "https://fincalc-api.prod.websites.seat.cloud.vwgroup.com/electrified-engines",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net",
+        "path": "/_stcore/host-config",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 715,
+        "hits": 1,
+        "example": "https://app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net/_stcore/host-config",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net",
+        "path": "/_stcore/health",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 2,
+        "hits": 1,
+        "example": "https://app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net/_stcore/health",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "fincalc-api.prod.websites.seat.cloud.vwgroup.com",
+        "path": "/monthly-savings",
+        "query": [
+          "base_car_consumption",
+          "configuration_id",
+          "daily_mileage",
+          "electricity_price",
+          "fuel_price",
+          "locale",
+          "market",
+          "workflow"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 61,
+        "hits": 1,
+        "example": "https://fincalc-api.prod.websites.seat.cloud.vwgroup.com/monthly-savings",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "data.streamlit.io",
+        "path": "/metrics.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 91,
+        "hits": 1,
+        "example": "https://data.streamlit.io/metrics.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "webhooks.fivetran.com",
+        "path": "/webhooks/{uuid}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 53,
+        "hits": 3,
+        "example": "https://webhooks.fivetran.com/webhooks/615b5e5c-9fde-4c75-a034-f642dba74c1f",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "count": 15
+      },
+      {
+        "host": "app-sea-vx3-cupravirtualassist-esp-test.azurewebsites.net",
+        "count": 11
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 5
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "count": 4
+      },
+      {
+        "host": "p.teads.tv",
+        "count": 3
+      },
+      {
+        "host": "analytics.tiktok.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.taboola.com",
+        "count": 3
+      },
+      {
+        "host": "cdn.cookielaw.org",
+        "count": 2
+      },
+      {
+        "host": "js.adsrvr.org",
+        "count": 2
+      },
+      {
+        "host": "bat.bing.com",
+        "count": 2
+      },
+      {
+        "host": "t.contentsquare.net",
+        "count": 2
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 2
+      },
+      {
+        "host": "cdn.equalweb.com",
+        "count": 1
+      },
+      {
+        "host": "www.clarity.ms",
+        "count": 1
+      },
+      {
+        "host": "scripts.clarity.ms",
+        "count": 1
+      },
+      {
+        "host": "static.hotjar.com",
+        "count": 1
+      },
+      {
+        "host": "script.hotjar.com",
+        "count": 1
+      },
+      {
+        "host": "c.amazon-adsystem.com",
+        "count": 1
+      },
+      {
+        "host": "amplify.outbrain.com",
+        "count": 1
+      },
+      {
+        "host": "js-tag.zemanta.com",
+        "count": 1
+      },
+      {
+        "host": "pixel.byspotify.com",
+        "count": 1
+      },
+      {
+        "host": "snap.licdn.com",
+        "count": 1
+      },
+      {
+        "host": "sdk.mrf.io",
+        "count": 1
+      },
+      {
+        "host": "wave.outbrain.com",
+        "count": 1
+      },
+      {
+        "host": "tr.outbrain.com",
+        "count": 1
+      },
+      {
+        "host": "www.redditstatic.com",
+        "count": 1
+      },
+      {
+        "host": "trc.taboola.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "aem-sites"
+    ],
+    "forms": [],
+    "ariaLiveRegions": 7,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 54,
+      "thirdPartyScriptHosts": 27,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/es-es.png",
+  "renderedHtml": "pages/es-es.html",
+  "type": "landing",
+  "slots": {
+    "hero": {
+      "eyebrow": "Nuevo CUPRA",
+      "headline": "RAVAL",
+      "medium": "video",
+      "module": "car-range-hero"
+    },
+    "sections": [
+      "prefooter",
+      "disclaimer",
+      "slide-cards-center-click",
+      "car-range-hero",
+      "mosaic-cards",
+      "image-title-cards"
+    ],
+    "cta-band": "prefooter"
+  }
+}

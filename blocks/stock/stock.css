@@ -1,0 +1,232 @@
+/* stock — car stock search card (prototype section.stock, settled-DOM snapshot) */
+
+/* stylelint-disable no-descending-specificity -- prototype cascade order kept as gated */
+
+.stock {
+  padding: 40px 0;
+}
+
+.stock .stock-top {
+  margin-bottom: 111px;
+  text-align: center;
+}
+
+.stock .stock-title {
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.stock .stock-text {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+}
+
+.stock .stock-content {
+  display: flex;
+  flex-direction: column;
+  padding: 32px 12px 24px;
+  border-radius: 12px;
+  background: var(--card-bg);
+}
+
+.stock .stock-image {
+  height: 184px;
+  margin: -160px 20px -28px;
+  clip-path: inset(0 -80px);
+}
+
+.stock .stock-image picture {
+  display: block;
+}
+
+.stock .stock-image img {
+  width: 100%;
+  height: auto;
+}
+
+.stock .stock-filters {
+  display: contents;
+}
+
+.stock .stock-filters .select + .select {
+  margin-top: 20px;
+}
+
+.stock .stock-available {
+  order: 2;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.stock .stock-btn {
+  order: 3;
+  display: flex;
+  align-self: center;
+  margin-top: 12px;
+}
+
+.stock .stock-btn p {
+  display: flex;
+}
+
+.stock .stock-btn a.button {
+  flex: 1;
+  height: 40px;
+  padding: 8px 12px;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+}
+
+.stock .stock-btn-d {
+  display: none;
+}
+
+/* ds-select, closed state */
+.stock .select {
+  position: relative;
+  display: block;
+}
+
+.stock .select-label {
+  display: block;
+  height: 24px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  color: var(--c-label);
+}
+
+.stock .select-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  height: 48px;
+  margin-top: 4px;
+  padding: 0 16px;
+  border: 1px solid rgb(250 250 250 / 60%);
+  border-radius: 6px;
+  background: rgb(250 250 250 / 10%);
+  color: var(--c-text);
+  cursor: pointer;
+}
+
+.stock .select-box ul {
+  flex: 1;
+  min-width: 0;
+}
+
+.stock .select-box li {
+  display: none;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+}
+
+.stock .select-box li.is-selected {
+  display: block;
+}
+
+.stock .select.is-open .select-box ul {
+  position: absolute;
+  z-index: 3;
+  top: 76px;
+  left: 0;
+  right: 0;
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: var(--c-bg);
+}
+
+.stock .select.is-open .select-box li {
+  display: block;
+  padding: 4px 0;
+}
+
+.stock .select-chev {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  background: currentcolor;
+  mask: url('/icons/arrow-down.svg') no-repeat center / contain;
+}
+
+@media (width >= 768px) {
+  .stock .stock-title {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .stock .stock-filters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: end;
+    gap: 32px;
+  }
+
+  .stock .stock-filters .select + .select {
+    margin-top: 0;
+  }
+
+  .stock .stock-btn-d {
+    display: flex;
+  }
+
+  .stock .stock-btn-m {
+    display: none;
+  }
+
+  .stock .stock-btn {
+    align-self: end;
+    margin-top: 0;
+  }
+
+  .stock .stock-btn a.button {
+    height: 48px;
+    padding: 12px 16px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .stock .stock-available {
+    margin-top: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .stock {
+    padding: 88px 0;
+  }
+
+  .stock .stock-top {
+    margin-bottom: 168px;
+  }
+
+  .stock .stock-content {
+    margin: 0 156px;
+    padding: 48px 32px 32px;
+  }
+
+  .stock .stock-image {
+    width: 400px;
+    height: 268px;
+    margin: -240px auto 0;
+  }
+}
+

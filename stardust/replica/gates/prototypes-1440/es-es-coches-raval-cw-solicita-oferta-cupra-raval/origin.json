@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+  "reference": {
+    "dir": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440",
+    "capturedAt": "2026-12-11T13:05:41.869Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.03,
+    "variableRows": 76,
+    "maskArg": "632:76"
+  },
+  "note": "reused stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-11T13:22:53.756Z"
+}

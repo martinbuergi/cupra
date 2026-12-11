@@ -1,0 +1,381 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-11T10:38:38.247Z",
+  "url": "https://www.cupra.com/es-es/coches/raval",
+  "width": 1440,
+  "main": ".container-body",
+  "locale": "es-ES"
+ },
+ "page": {
+  "url": "https://www.cupra.com/es-es/coches/raval",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 26286,
+  "scrollWidth": 1440,
+  "root": ".container-body",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "cupra-screen",
+    "n": 86
+   }
+  ],
+  "loadedFaces": [
+   "cupra-screen 300 normal",
+   "cupra-screen 350 normal",
+   "cupra-screen 400 normal",
+   "cupra-screen 500 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/20 400 cupra-screen",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "cupra-screen",
+    "textTransform": "none",
+    "n": 55,
+    "roles": {
+     "link": 53,
+     "h2": 2
+    },
+    "sample": "Nuevo CUPRA Raval"
+   },
+   {
+    "key": "14/20 350 cupra-screen",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "350",
+    "fontFamily": "cupra-screen",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 5,
+     "p": 1
+    },
+    "sample": "Sobre Nosotros"
+   },
+   {
+    "key": "16/24 500 cupra-screen uppercase",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "cupra-screen",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "link": 5
+    },
+    "sample": "Encuéntranos"
+   },
+   {
+    "key": "14/20 350 cupra-screen uppercase",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "350",
+    "fontFamily": "cupra-screen",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "p": 1,
+     "h2": 1,
+     "h3": 2
+    },
+    "sample": "Desde"
+   },
+   {
+    "key": "14/20 400 cupra-screen uppercase",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "cupra-screen",
+    "textTransform": "uppercase",
+    "n": 4,
+    "roles": {
+     "p": 3,
+     "div": 1
+    },
+    "sample": "Desliza"
+   },
+   {
+    "key": "14/20 500 cupra-screen",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "500",
+    "fontFamily": "cupra-screen",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "Modelos"
+   },
+   {
+    "key": "16/24 500 cupra-screen",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "cupra-screen",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "link": 1,
+     "span": 1
+    },
+    "sample": "Spain"
+   },
+   {
+    "key": "112/134 300 cupra-screen uppercase",
+    "fontSize": 112,
+    "lineHeight": 134,
+    "fontWeight": "300",
+    "fontFamily": "cupra-screen",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "RAVAL"
+   },
+   {
+    "key": "40/48 400 cupra-screen",
+    "fontSize": 40,
+    "lineHeight": 48,
+    "fontWeight": "400",
+    "fontFamily": "cupra-screen",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "200 €/mes 1"
+   },
+   {
+    "key": "40/48 300 cupra-screen uppercase",
+    "fontSize": 40,
+    "lineHeight": 48,
+    "fontWeight": "300",
+    "fontFamily": "cupra-screen",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "PARA TI, POR TI"
+   },
+   {
+    "key": "24/32 300 cupra-screen uppercase",
+    "fontSize": 24,
+    "lineHeight": 32,
+    "fontWeight": "300",
+    "fontFamily": "cupra-screen",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "NUEVO CUPRA"
+   },
+   {
+    "key": "16/24 400 cupra-screen",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "cupra-screen",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Hay un nuevo rebelde en la ciudad: un coche eléctrico 100 % urbano con un diseñ…"
+   },
+   {
+    "key": "16/24 350 cupra-screen",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "350",
+    "fontFamily": "cupra-screen",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Encuentra tu estilo: personaliza los colores y las llantas."
+   },
+   {
+    "key": "12/16 350 cupra-screen",
+    "fontSize": 12,
+    "lineHeight": 16,
+    "fontWeight": "350",
+    "fontFamily": "cupra-screen",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Entrada: 11.350,89 € | 48 meses | Cuota final en mes 48: 17.167,28 €*"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(174, 174, 183)",
+    "n": 53
+   },
+   {
+    "color": "rgb(250, 250, 250)",
+    "n": 22
+   },
+   {
+    "color": "rgb(211, 214, 217)",
+    "n": 8
+   },
+   {
+    "color": "rgb(9, 9, 11)",
+    "n": 3
+   }
+  ],
+  "container": {
+   "left": 40,
+   "right": 61,
+   "content": 1339,
+   "leftCommon": {
+    "x": 40,
+    "n": 9
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":96,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.cmp-global-top","firstText":"Encuéntranos"},
+  {"i":1,"region":"main","y":0,"h":810,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.cw-hero.base-container","firstText":"NUEVO CUPRA"},
+  {"i":2,"region":"main","y":810,"h":11306,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.scrollytelling.base-container","firstText":""},
+  {"i":3,"region":"main","y":12116,"h":1582,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.cc-lite.base-container","firstText":"PERSONALIZA TU CUPRA RAVAL"},
+  {"i":4,"region":"main","y":13786,"h":10855,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.responsivegrid","firstText":""},
+  {"i":5,"region":"main","y":24641,"h":544,"background":"rgb(21, 24, 30)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.disclaimer","firstText":""},
+  {"i":6,"region":"footer","y":25265,"h":1020,"background":"none","paddingTop":48,"paddingBottom":48,"selectorHint":"footer.cmp-global-footer.section","firstText":"Spain"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"Cupra","x":40,"y":24,"w":284,"h":48,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[284,48],"src":"https://www.cupra.com/etc.clientlibs/cupra-website/components/clientlibs/resources/cupra-diagonal/icons/logo-cupra.svg","href":"https://www.cupra.com/es-es/"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Encuéntranos","x":762,"y":36,"w":139,"h":24,"fontFamily":"cupra-screen","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1,"href":"https://www.cupra.com/es-es/red"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Configurador","x":951,"y":36,"w":139,"h":24,"fontFamily":"cupra-screen","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(9, 9, 11)","lines":1,"href":"https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":null,"text":"","x":1273,"y":38,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"h1","text":"NUEVO CUPRA","x":40,"y":230,"w":575,"h":32,"fontFamily":"cupra-screen","fontSize":24,"lineHeight":32,"fontWeight":"300","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":"h1","text":"RAVAL","x":40,"y":264,"w":331,"h":129,"fontFamily":"cupra-screen","fontSize":112,"lineHeight":134,"fontWeight":"300","letterSpacing":1,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Hay un nuevo rebelde en la ciudad: un coche eléctrico 100 % urbano con un diseñ…","x":40,"y":396,"w":575,"h":48,"fontFamily":"cupra-screen","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":2,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Desde","x":40,"y":480,"w":233,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"200 €/mes 1","x":40,"y":505,"w":233,"h":48,"fontFamily":"cupra-screen","fontSize":40,"lineHeight":48,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Entrada: 11.350,89 € | 48 meses | Cuota final en mes 48: 17.167,28 €*","x":40,"y":557,"w":394,"h":16,"fontFamily":"cupra-screen","fontSize":12,"lineHeight":16,"fontWeight":"350","letterSpacing":0.5,"textTransform":"none","textAlign":"left","color":"rgb(250, 250, 250)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"CONFIGÚRALO","x":58,"y":635,"w":256,"h":24,"fontFamily":"cupra-screen","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1,"href":"https://www.cupra.com/es-es/carshop/w/trim?wf=cupra-es-es&id=FczBDcMwCADAZfJFwgZsMw4GLPWXzpAFoo7QTJVtmv5Pd3xfcW_JuJyqgdFkEJUCWopAVRu1cnZreOV7_9ybDLdJs0LrYiDJDpodoYf5UsVgfsLg5s-FUBIHCDX8qwDCmIVZZBFf4fv5Aw&carline=CARLINE-GROUP-KS1","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"VER OFERTA","x":364,"y":635,"w":235,"h":24,"fontFamily":"cupra-screen","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(9, 9, 11)","lines":1,"href":"https://www.cupra.com/es-es/ofertas/cupra-raval-endurance-155kw-210cv-51-5kwh","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"EuroNcap Test 2026","x":1250,"y":769,"w":150,"h":115,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[151,116],"src":"https://www.cupra.com/etc.clientlibs/cupra-website/components/clientlibs/resources/cupra-diagonal/hero-cw/logo-euroncap-2026.png","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"video","role":null,"text":"","x":0,"y":0,"w":1440,"h":900,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[1920,1080],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/Hero/desktop/cupra-logo-and-cupra-raval-vz-exterior-design.mp4","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Desliza","x":690,"y":766,"w":59,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(211, 214, 217)","lines":1,"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":708,"y":790,"w":24,"h":24,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"fixed 0"},
+  {"section":2,"region":"main","kind":"image","tag":"canvas","role":null,"text":"","x":-80,"y":810,"w":1600,"h":900,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"sticky 0"},
+  {"section":3,"region":"main","kind":"image","tag":"section","role":null,"text":"","x":0,"y":12116,"w":1440,"h":904,"bg":true,"fit":"cover","src":"https://www.cupra.com/etc.clientlibs/cupra-website/components/clientlibs/resources/cupra-diagonal/cc-lite/bg-raval_l-xxl.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"PERSONALIZA TU CUPRA RAVAL","x":40,"y":12242,"w":650,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"PARA TI, POR TI","x":40,"y":12266,"w":650,"h":48,"fontFamily":"cupra-screen","fontSize":40,"lineHeight":48,"fontWeight":"300","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Encuentra tu estilo: personaliza los colores y las llantas.","x":40,"y":12330,"w":650,"h":24,"fontFamily":"cupra-screen","fontSize":16,"lineHeight":24,"fontWeight":"350","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"CUPRA - RAVAL - Plasma - VANDAL de 48 cm (19\")","x":40,"y":12354,"w":974,"h":548,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1354,762],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/cc-lite-myco-48/desktop/8D8D_V30.png"},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"COLORES²","x":1075,"y":12263,"w":304,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval en Plasma","x":1083,"y":12303,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/colours-thumbnails/plasma.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval en Manganese mate","x":1135,"y":12303,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/colours-thumbnails/manganesse-matt.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval en Bronce Century Mate.","x":1187,"y":12303,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/colours-thumbnails/century-bronze-matt.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval en gris Magnetic","x":1239,"y":12303,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/colours-thumbnails/magnetic-tech.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval en negro Midnight","x":1291,"y":12303,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/colours-thumbnails/midnight-black.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval en color Glacial White.","x":1083,"y":12355,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/editorial/cupra-website/cars/formentor-new/equipment/exterior-colours/glacial-white.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval en azul Fiord","x":1135,"y":12355,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/formentor-new/equipment/exterior-colours/fiord-blue.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Plasma","x":1075,"y":12419,"w":57,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(211, 214, 217)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"div","role":null,"text":"Especial","x":1075,"y":12439,"w":67,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":3,"region":"main","kind":"text","tag":"h3","role":"h3","text":"LLANTAS²","x":1075,"y":12496,"w":304,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval con llanta de aleación Vandal de 48 cm (19”)","x":1083,"y":12536,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/wheels-thumbnails/new-cupra-raval-available-with-19-vandal-alloy-wheel.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval con llanta de aleación Rebel de 48 cm (19”)","x":1135,"y":12536,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/wheels-thumbnails/new-cupra-raval-available-with-19-rebel-alloy-wheel.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval con llanta de aleación Icon de 48 cm (19”)","x":1187,"y":12536,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/wheels-thumbnails/new-cupra-raval-available-with-19-icon-alloy-wheel.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval con llanta de aleación Maverick de 48 cm (19”)","x":1239,"y":12536,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/wheels-thumbnails/new-cupra-raval-available-with-19-maverick-alloy-wheel.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval con llanta de aleación Defier Machined de 46 cm (18”)","x":1291,"y":12536,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/wheels-thumbnails/new-cupra-raval-available-with-18-defier-machined-alloy-wheel.png"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"CUPRA Raval con llanta de aleación Defier de 48 cm (18”)","x":1083,"y":12588,"w":40,"h":40,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[100,100],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/equipment/wheels-thumbnails/new-cupra-raval-available-with-18-defier-alloy-wheel.png"},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"VANDAL de 48 cm (19\")","x":1075,"y":12662,"w":162,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(211, 214, 217)","lines":1},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"CONFIGÚRALO","x":1091,"y":12724,"w":272,"h":24,"fontFamily":"cupra-screen","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0.5,"textTransform":"uppercase","textAlign":"start","color":"rgb(9, 9, 11)","lines":1,"href":"https://www.cupra.com/es-es/carshop/w/trim?wf=cupra-es-es&id=FczBDcMwCADAZfJFwgZsMw4GLPWXzpAFoo7QTJVtmv5Pd3xfcW_JuJyqgdFkEJUCWopAVRu1cnZreOV7_9ybDLdJs0LrYiDJDpodoYf5UsVgfsLg5s-FUBIHCDX8qwDCmIVZZBFf4fv5Aw&carline=CARLINE-GROUP-KS1"},
+  {"section":4,"region":"main","kind":"image","tag":"section","role":null,"text":"","x":0,"y":21128,"w":1440,"h":1800,"bg":true,"fit":"cover","src":"https://www.cupra.com/etc.clientlibs/cupra-website/components/clientlibs/resources/cupra-diagonal/my-cupra-app/bg.jpg"},
+  {"section":4,"region":"main","kind":"image","tag":"img","role":null,"text":"Plano desde arriba del CUPRA Raval VZ circulando por la ciudad de noche.","x":0,"y":23016,"w":705,"h":705,"fit":"cover","shape":{"pos":"50% 50%","r":"0px 20px 20px 0px","by":[705,705]},"natural":[935,701],"src":"https://www.cupra.com/content/dam/public/cupra-website/cars/cw-raval/content-media/cupra-raval-vz-plasma-with-manhattan-grey-roof-driving.jpg/_jcr_content/renditions/noretina.jpeg"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Spain","x":609,"y":25325,"w":78,"h":24,"fontFamily":"cupra-screen","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":6,"region":"footer","kind":"image","tag":"img","role":"link","text":"Bandera de España","x":609,"y":25332,"w":20,"h":11,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[33,19],"src":"https://www.cupra.com/content/dam/public/flags/europe/spain.png"},
+  {"section":6,"region":"footer","kind":"text","tag":"span","role":null,"text":"Español","x":767,"y":25325,"w":64,"h":24,"fontFamily":"cupra-screen","fontSize":16,"lineHeight":24,"fontWeight":"500","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"h2","text":"Modelos","x":40,"y":25419,"w":61,"h":16,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1,"href":"https://www.cupra.com/es-es/coches"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Nuevo CUPRA Raval","x":40,"y":25469,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/coches/raval"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Nuevo CUPRA Born","x":40,"y":25509,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/coches/born"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Nuevo CUPRA Tavascan - SUV eléctrico","x":40,"y":25549,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/coches/tavascan"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"CUPRA Terramar - SUV híbrido enchufable","x":40,"y":25609,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/coches/terramar"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"CUPRA Formentor e-Hybrid","x":40,"y":25669,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/coches/formentor"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"CUPRA León e-HYBRID","x":40,"y":25709,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/coches/leon"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"CUPRA León Sportstourer","x":40,"y":25749,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/coches/leon-sportstourer"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"CUPRA Ateca - SUV compacto","x":40,"y":25789,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/coches/ateca"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Gama CUPRA e-HYBRID - coches híbridos enchufables","x":40,"y":25829,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/hibridos-y-electricos/coches-hibridos-enchufables-cupra"},
+  {"section":6,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Descubre CUPRA","x":317,"y":25417,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Puntos de venta y talleres CUPRA cerca de ti","x":317,"y":25469,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/red"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Beneficios CUPRA Approved","x":317,"y":25529,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/coches/coches-ocasion-certificados"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Coches de ocasión en stock","x":317,"y":25569,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/localizador-stock?t_cartype=used"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Ofertas de coches nuevos CUPRA","x":317,"y":25609,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/ofertas"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Configura tu próximo CUPRA","x":317,"y":25649,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/configurador/w/model?wf=cupra-es"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Coches nuevos en stock con entrega inmediata","x":317,"y":25689,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/localizador-stock"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"CUPRA For Business","x":317,"y":25749,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/cupra-for-business"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Financiación CUPRA","x":317,"y":25789,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/servicios/servicios-financieros"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"CUPRA SHOP","x":317,"y":25829,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"http://shop.cupraofficial.com/es-es/pages/cuprashop-landing"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"CUPRA Canarias","x":317,"y":25869,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/canarias"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"h2","text":"Coches Eléctricos e Híbridos","x":594,"y":25419,"w":206,"h":16,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1,"href":"https://www.cupra.com/es-es/hibridos-y-electricos"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Planifica tu ruta - Estaciones de recarga eléctrica","x":594,"y":25469,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Tarifas de carga para coches híbridos enchufables y eléctricos","x":594,"y":25529,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/hibridos-y-electricos/tarifas-recarga"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Carga tu CUPRA en casa","x":594,"y":25589,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Calculadora ahorro coche eléctrico","x":594,"y":25629,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-ahorro"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Calculadora de autonomía y consumo coche eléctrico","x":594,"y":25669,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-autonomia"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Calculadora tiempos de carga de eléctricos","x":594,"y":25729,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-tiempos-carga"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Incentivos y beneficios","x":594,"y":25789,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Programa Auto+","x":594,"y":25829,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios/plan-auto-plus"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"h2","text":"Propietarios CUPRA","x":870,"y":25419,"w":144,"h":16,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1,"href":"https://www.cupra.com/es-es/propietarios"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Pide cita taller online para tu CUPRA","x":870,"y":25469,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/propietarios/red"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Calcula el mantenimiento de tu CUPRA","x":870,"y":25509,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://calculadoramantenimiento.cupraofficial.es/home"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Ofertas Posventa","x":870,"y":25569,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/propietarios/ofertas-posventa"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Atención al cliente y asistencia en carretera CUPRA","x":870,"y":25609,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Servicos oficiales CUPRA","x":870,"y":25669,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Manuales CUPRA","x":870,"y":25709,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/propietarios/manuales-cupra"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Conectividad","x":870,"y":25749,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/propietarios/cupra-connect"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Consejos y Guías","x":870,"y":25789,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Plan de mantenimiento CUPRA Long Drive","x":870,"y":25829,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/propietarios/long-drive"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Compatibilidad Bluetooth","x":870,"y":25889,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/propietarios/compatibilidad-bluetooth"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Hoja de rescate en caso de emergencias","x":870,"y":25929,"w":253,"h":40,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":2,"href":"https://www.cupra.com/es-es/propietarios/hojas-de-rescate"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Vehículos al final de su vida útil","x":870,"y":25989,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/propietarios/soporte-tecnico/vehiculos-fuera-de-uso"},
+  {"section":6,"region":"footer","kind":"text","tag":"h2","role":"h2","text":"Más información","x":1147,"y":25417,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(250, 250, 250)","lines":1},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Mantenme informado","x":1147,"y":25469,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/formulario/mantenme-informado"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Universo CUPRA","x":1147,"y":25509,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/universo-cupra"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Concept Cars CUPRA","x":1147,"y":25549,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/concept-cars"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Preguntas Frecuentes","x":1147,"y":25589,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/faqs"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Noticias","x":1147,"y":25629,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/universo-cupra/noticias"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Trabaja con Nosotros","x":1147,"y":25669,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/trabaja-con-nosotros"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sobre CUPRA","x":1147,"y":25709,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/sobre-cupra"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Coches CUPRA","x":1147,"y":25749,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/coches-cupra"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accesibilidad","x":1147,"y":25789,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/nota-legal/accesibilidad"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Ley de datos de la UE","x":1147,"y":25829,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/eu-data-act"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Política Medioambiental","x":1147,"y":25869,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/nota-legal/politica-ambiental"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Política de Privacidad ADAS","x":1147,"y":25909,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/nota-legal/politica-privacidad-adas"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Canales de denuncia","x":1147,"y":25949,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/canales-de-denuncia"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Charge for Good","x":1147,"y":25989,"w":253,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"400","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(174, 174, 183)","lines":1,"href":"https://www.cupra.com/es-es/charge-for-good"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sobre Nosotros","x":348,"y":26165,"w":105,"h":16,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(211, 214, 217)","lines":1,"href":"https://www.cupra.com/es-es/sobre-cupra"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Integridad y Compliance","x":486,"y":26165,"w":166,"h":16,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(211, 214, 217)","lines":1,"href":"https://www.cupra.com/es-es/integridad-compliance"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Política de Privacidad","x":683,"y":26165,"w":144,"h":16,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(211, 214, 217)","lines":1,"href":"https://www.cupra.com/es-es/politica-privacidad"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Política de Cookies","x":859,"y":26165,"w":129,"h":16,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(211, 214, 217)","lines":1,"href":"https://www.cupra.com/es-es/nota-legal/politica-cookies"},
+  {"section":6,"region":"footer","kind":"control","tag":"a","role":"link","text":"Nota Legal","x":1021,"y":26165,"w":71,"h":16,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"none","textAlign":"start","color":"rgb(211, 214, 217)","lines":1,"href":"https://www.cupra.com/es-es/nota-legal"},
+  {"section":6,"region":"footer","kind":"text","tag":"p","role":null,"text":"© SEAT, S.A.U 2026 - Todos los derechos reservados","x":40,"y":26217,"w":1360,"h":20,"fontFamily":"cupra-screen","fontSize":14,"lineHeight":20,"fontWeight":"350","letterSpacing":0.5,"textTransform":"none","textAlign":"center","color":"rgb(250, 250, 250)","lines":1}
+ ]
+}

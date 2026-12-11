@@ -1,0 +1,18 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-a98b0d",
+  "title": "disclaimer",
+  "properties": [
+    {
+      "name": "notes",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

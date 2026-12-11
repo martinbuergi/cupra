@@ -1,0 +1,581 @@
+{
+  "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hspecs",
+    "ficons",
+    "edata",
+    "dims",
+    "short",
+    "pdisc"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hspecs",
+    "responsivegrid",
+    "pdisc"
+  ],
+  "canonShas": {
+    "header": "05076535fde9",
+    "footer": "1249d1a5fcd6",
+    "css": "a0abbed0c5aa"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Especificaciones del CUPRA Raval Plus: Batería, volante multifunción y control de distancia de aparcamiento | CUPRA",
+    "description": "Una edición con batería pequeña realmente eficiente. Descubre más detalles de las características del CUPRA Raval Plus: básico, ampliable y listo para ayudarte a avanzar.",
+    "canonical": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+    "lang": "es-ES"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Especificaciones del CUPRA Raval Plus: Batería, volante multifunción y control de distancia de aparcamiento | CUPRA",
+    "description": "Una edición con batería pequeña realmente eficiente. Descubre más detalles de las características del CUPRA Raval Plus: básico, ampliable y listo para ayudarte a avanzar.",
+    "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus"
+  },
+  "migratedAt": "2026-12-11T13:27:39Z",
+  "designSha": "b7f26c8738d7",
+  "migrationJsonSha": "ad79782e53a5",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "650b4eea42cb",
+  "sourceProposedSha": "492d976abfe4",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 29,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.cupra.com/es-es/red",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/born",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/terramar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/formentor",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/leon",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/leon-sportstourer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/tavascan",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas-formentor?model=formentor",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas-terramar?model=terramar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas-leon?model=león",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas-leon-sportstourer?model=león-sportstourer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas-tavascan?model=tavascan",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas-born?model=born",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas-raval?model=raval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/localizador-stock",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/servicios-financieros",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/red",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/informacion-del-coche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/manuales-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/garantias-de-coche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/asistencia-carretera-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/seguro-coche-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/accesorios-de-coche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/actualizaciones-ota",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/cupra-connect",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/membresia-tribu-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/ofertas-posventa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/red",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/tribu-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/padel",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/next-gen",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/musica",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/patrocinios-y-colaboraciones/fc-barcelona",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/noticias/coches/cupra-tindaya-showcar-iaa-mobility-2025",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/noticias/coches/el-cupra-darkrebel-desvelado-como-concept-car-en-la-volkswagen-group-night-durante-el-salon-iaa-de-munich",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/concept-cars/urbanrebel-racing",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/concept-cars/tavascan-extrem-e",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/leon-vz-tcr",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/leon-e-racer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/racing/formula-e",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/sobre-cupra/sobre-nosotros",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/faqs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/noticias",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/trabaja-con-nosotros",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/integridad-compliance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/cupra-design-house",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/tips",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/cupra-for-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/canarias",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/red",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/red",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/contacto",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/red",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/carshop/w/trim?id=ePl9IIpVjZLNCsMgEIRfJS-w2E1U4jExRooi_TmEHI2xb9F37_TQQ2kpXT4YhmUPO8zHw3a4xGNydKvl0NZsqOiqSVa1kdmKIYnC5J27rKp8C2eIkcKVx94JFv7kLIAuDKBdC6A9A-GXkYHwq13BqzZf0p1ZNiaYgO2sdPMcn2B8otRNdObpR_7_HN8fi5lFvA&carline=CARLINE-GROUP-KS1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/red",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas?model=raval",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/carshop/w/trim?id=ePl9IIpVjZLNCsMgEIRfJS-w2E1U4jExRooi_TmEHI2xb9F37_TQQ2kpXT4YhmUPO8zHw3a4xGNydKvl0NZsqOiqSVa1kdmKIYnC5J27rKp8C2eIkcKVx94JFv7kLIAuDKBdC6A9A-GXkYHwq13BqzZf0p1ZNiaYgO2sdPMcn2B8otRNdObpR_7_HN8fi5lFvA&carline=CARLINE-GROUP-KS1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/contacto",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/born",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/tavascan",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/terramar",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/formentor",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/leon",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/leon-sportstourer",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/ateca",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/coches-hibridos-enchufables-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/red",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/ofertas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/configurador/w/model?wf=cupra-es",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/localizador-stock",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/cupra-for-business",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/servicios/servicios-financieros",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/canarias",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-publica",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/tarifas-recarga",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/carga-en-casa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-ahorro",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-autonomia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-tiempos-carga",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/hibridos-y-electricos/incentivos-y-beneficios/plan-auto-plus",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/red",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/ofertas-posventa",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/asistencia-y-atencion-cliente-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/servicios-oficial-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/manuales-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/cupra-connect",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/guias-y-consejos-coche",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/long-drive",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/compatibilidad-bluetooth",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/hojas-de-rescate",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/propietarios/soporte-tecnico/vehiculos-fuera-de-uso",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/formulario/mantenme-informado",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/concept-cars",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/faqs",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/universo-cupra/noticias",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/trabaja-con-nosotros",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/sobre-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/coches-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/nota-legal/accesibilidad",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/eu-data-act",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/nota-legal/politica-ambiental",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/nota-legal/politica-privacidad-adas",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/canales-de-denuncia",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/charge-for-good",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/sobre-cupra",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/integridad-compliance",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/politica-privacidad",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/nota-legal/politica-cookies",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cupra.com/es-es/nota-legal",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "es-es/coches/raval/caracteristicas-raval-plus/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "es-es/coches/raval/caracteristicas-raval-plus/_meta.json",
+  "driverVersion": "1"
+}

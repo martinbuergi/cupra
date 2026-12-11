@@ -1,0 +1,619 @@
+[live-session] waiting to pace live navigations to www.cupra.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 954 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-360/vdiff-iter1/
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 26 images, build renders 11. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+  • HEADING FACE ×5: "cupra-screen" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "¡Gracias, ph{{customer.firstName" is 24px Liberation Sans in build vs 18px cupra-screen in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h3> "Vaya..." is 24px Liberation Sans in build vs 18px cupra-screen in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1813,
+  "textLen": 11399,
+  "images": [
+   {
+    "src": "track?action=pageView&env=js-web&tag_version=8.17.19_945815a&provider=tag&buyer_pixel_id=3938&referer=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval-cw%2Fsolicita-oferta-cupra-raval&user_session_id=7d306aa3-6a2d-48d2-932e-9680b215ed57&hasConsent=true&cht=timeout&page_view_id=d8c47c7115a2a9be&nav_type=navigate&rsrc=none&clk=0&frm=0&cl_sent=0&cls=none&zone=usCanada",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "chrome.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "safari.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "edge.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "firefox.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "opera.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "firefox.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "chrome.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "opera.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "edge.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "safari.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "logo-cupra.svg",
+    "natural": "284x48",
+    "rendered": "237x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-raval-vz-plasma-with-manhattan-grey-roof-rear.jpg",
+    "natural": "960x1640",
+    "rendered": "360x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "spain.png",
+    "natural": "33x19",
+    "rendered": "20x11",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "thumbnail_LOGO_RGB_OXYGEN-WHITE_v2.png",
+    "natural": "696x99",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=30000770&Ver=2&mid=52e0ce08-e55e-49c8-a4a8-164c9e3566be&bo=2&sid=86979a60f54011f1965e19cde1a79b12&vid=8697f620f54011f1ac5b79775665a664&vids=0&msclkid=N&clxid=N&pi=918639831&lg=es-ES&sw=360&sh=1000&sc=24&tl=Solicita%20una%20oferta%20para%20el%20nuevo%20CUPRA%20Raval%202026%20%7C%20CUPRA%20Espa%C3%B1a&p=https%3A%2F%2Fwww.cupra.com%2Fes-es%2Fcoches%2Fraval-cw%2Fsolicita-oferta-cupra-raval&r=&lt=3290&evt=pageLoad&sv=2&asc=G&cdb=AQET&rn=849302",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Nuevo CUPRA Raval 2026 \n    \n\n  ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Pide una oferta",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "CUPRA RAVAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¡Gracias, ph{{customer.firstName",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¿Como valorarías tu experiencia ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Vaya...",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "18px",
+    "family": "cupra-screen",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Ofertas y flotas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Ofertas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Red CUPRA",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Propietarios",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "DALMAU MOTOR",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "COPERSA",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "MOTOR 7 ISLAS",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "NAVARRO SEGURA",
+    "color": "rgb(250, 250, 250)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "ds-typography",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-df-form__fieldset",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-options-group",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "text",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "ds-typography",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-df-form__fieldset",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-options-group",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "ds-typography",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-options-group",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "cmp-options-group",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 1813,
+  "textLen": 11399,
+  "images": [
+   {
+    "src": "logo-cupra.svg",
+    "natural": "284x48",
+    "rendered": "237x40",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-born-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "new-cupra-terramar-century-bronze-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-formentor-crossover-hibrido-enceladus-mate-dgt-o-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-compacto-deportivo-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-leon-sportstourer-familiar-etiquetas-dgt-0-eco-c.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "cupra-tavascan-century-bronze-matt-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "hero-small.jpg",
+    "natural": "960x1640",
+    "rendered": "372x1033",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "nuevo-cupra-raval-2026-0.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "spain.png",
+    "natural": "33x19",
+    "rendered": "20x11",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Nuevo CUPRA Raval 2026 SOLICITA ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Pide una oferta",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "CUPRA RAVAL",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¡Gracias, ph{{customer.firstName",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "¿Como valorarías tu experiencia ",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Vaya...",
+    "color": "rgb(250, 250, 250)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Ofertas y flotas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Ofertas",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Red CUPRA",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "Propietarios",
+    "color": "rgb(174, 174, 183)"
+   },
+   {
+    "text": "DALMAU MOTOR",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "COPERSA",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "MOTOR 7 ISLAS",
+    "color": "rgb(250, 250, 250)"
+   },
+   {
+    "text": "NAVARRO SEGURA",
+    "color": "rgb(250, 250, 250)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "fhero__text",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "df-steps__top",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "df-steps__title",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "dform__fieldset",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "opts",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "dform__text",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "dform__text",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "dform__fieldset",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "opts",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "dform__text",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "opts",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "opts",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ }
+}

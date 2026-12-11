@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-endurance",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/es-es-coches-raval-caracteristicas-raval-endurance",
+    "capturedAt": "2026-12-11T15:38:47.586Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-1440/es-es-coches-raval-caracteristicas-raval-endurance/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-11T16:57:41.779Z"
+}

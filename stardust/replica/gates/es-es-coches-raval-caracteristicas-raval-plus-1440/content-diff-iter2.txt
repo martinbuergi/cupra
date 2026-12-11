@@ -1,0 +1,33 @@
+[live-session] waiting to pace live navigations to www.cupra.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 802 ms
+
+Content diff @ 1440px (profile "generic", roots: .container-body, header, footer)
+root ".container-body"
+  source: 67 text nodes — 7 headings, 1 eyebrows, 5 CTAs, 54 body; 2 img
+  build: 67 text nodes — 7 headings, 1 eyebrows, 5 CTAs, 54 body; 2 img
+  editable texts (outermost h*/p/ul/ol): source 18 / build 19
+  attributes (placeholder/aria-label/title): source 4 / build 2; icons: source 4 / build 10
+root "header"
+  source: 3 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 1 body; 1 img
+  build: 3 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 1 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 6 / build 6; icons: source 0 / build 0
+root "footer"
+  source: 66 text nodes — 2 headings, 0 eyebrows, 62 CTAs, 2 body; 1 img
+  build: 66 text nodes — 2 headings, 0 eyebrows, 62 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 13 / build 13
+  attributes (placeholder/aria-label/title): source 8 / build 8; icons: source 1 / build 1
+
+Findings: 12 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 12
+  🟡 MISSING TITLE [.container-body]: source <img> title="CUPRA RAVAL PLUS" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [.container-body]: source <img> title="Detalles de las dimensiones del CUPRA Raval Plus" has no build <img> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 ICON KIND [.container-body]: source empty icon box (72×32) vs build inline svg 0 0 24 24 / 1 shape(s) (32×32) at "concesionarios". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [.container-body]: source empty icon box (72×32) vs build inline svg 0 0 24 24 / 1 shape(s) (32×32) at "ver ofertas". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [.container-body]: source empty icon box (72×32) vs build inline svg 0 0 24 24 / 1 shape(s) (32×32) at "configúralo". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 ICON KIND [.container-body]: source empty icon box (72×32) vs build inline svg 0 0 24 24 / 1 shape(s) (32×32) at "asistencia". Same anchor, different technique (icon-font glyph vs inline svg vs image) — the pixel probe judges equivalence; confirm, never assume.
+  🟡 EXTRA ICON [.container-body]: build inline svg 0 0 24 24 / 3 shape(s) (48×48) at "llantas de aleación de 46 cm (18'')" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.container-body]: build inline svg 0 0 24 24 / 2 shape(s) (48×48) at "asientos deportivos pulse" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.container-body]: build inline svg 0 0 24 24 / 2 shape(s) (48×48) at "pantalla de 32,8 cm (12,9")" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.container-body]: build inline svg 0 0 24 24 / 2 shape(s) (48×48) at "faros led" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.container-body]: build inline svg 0 0 32 32 / 2 shape(s) (48×48) at "volante multifunción" has no source source. Build-only icon — confirm it is intended.
+  🟡 EXTRA ICON [.container-body]: build inline svg 0 0 24 24 / 4 shape(s) (48×48) at "control de distancia de aparcamiento" has no source source. Build-only icon — confirm it is intended.

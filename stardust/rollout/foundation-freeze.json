@@ -1,0 +1,39 @@
+{
+  "frozenAt": "2026-12-11T15:54:00.418Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "de80e9e6e6a929aec237699c45fdf63fae1a51c79dd85d96efca2272d48e4f35",
+    "blocks/footer/footer.js": "b6634b29c07aa285e361e9720181140d5eed0533860769806c1a996d344fc5ad",
+    "blocks/header/header.css": "68ca74c725d8f7e097730f12acd5d7d2b81527d035abd9318c3d8c37c60c669a",
+    "blocks/header/header.js": "e76579deaf3025e460fd1333951c8ae6bfbefd74b36bcf0ca1a1edc4468edba0",
+    "fonts/LICENSING.md": "effdea1aa8859298169a514f581101f017086fb568852689490a6c834affae13",
+    "fonts/cupra-screen-book.woff2": "7288450d7afe06414f6ab78eaa1b791aa4ea43e4147ac08d11add79c09bd85ab",
+    "fonts/cupra-screen-light.woff2": "654ea654bf864e557e042ccddee0bc8c2d8892bc71643565c0ac3ada816b685c",
+    "fonts/cupra-screen-medium.woff2": "ece2a28f9dec08182e6dfd1d8bd63f35e9c1163db74f5a8f82a1b86ccfb92636",
+    "fonts/cupra-screen-regular.woff2": "ecc46aad3b21899c31047e395d0833fa4c8abf7c031c509a4ce262e2ed943947",
+    "head.html": "0baaff0f55e47242b3a393346340033a9ee4d9f407c3c15444808afb7ea4a65b",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/consent-check.js": "5774ca341acde710323fd5246169287236b45f04049b3c97a759bf3e3d6b0a8c",
+    "scripts/consented.js": "8a6e80585bf898985ae3fa0012dc370a19f4e366ca6922d92b80b319bcf281aa",
+    "scripts/martech.js": "d8827d733208725a72d881cb0c3ec791082bb34c14fbf9d649dd7eabf423adfd",
+    "scripts/scripts.js": "88c886cb7983f99576eef4f93680d9d64d963bc4acaf90eefc859dd44d3b2e90",
+    "styles/bg/default-l.svg": "d5ac85f89812c1e9e4a4bc1e5c678d2e7959c327b905e3bf78c5d5cc9a9d147c",
+    "styles/bg/default-m.svg": "296824c0c69719b1313fe3e128182fa99428761d2eabdb6f1d3a0cd1bfc971fd",
+    "styles/bg/default-s.svg": "9b9ae678498c7147310ab616dac9cd54db0b12c97591ab44a4df0e0f9c7aa3c5",
+    "styles/bg/default-xl.svg": "be5ebe12c622b349968ebff039c6eb6c4945a3bae23cd94b157bf7010a09b695",
+    "styles/bg/default-xs.svg": "595b55ca2a12cc026e40a63be678bd8e60eb768b187daa201ad49d3f9cec6077",
+    "styles/bg/default-xxl.svg": "a13398918e350e2ae91dc957139e8d0d95b1aefe96668bdf44f65f418c42436e",
+    "styles/fonts.css": "c6dd5cffb2d4f6d8177db8169f8b849638d2fd051dd62b0780aad2a28b9042d9",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "2fc50d9421397c935faceb8c15b2d8be072e8d035a751c0692844b30be3ecb21",
+    "styles/tokens.css": "cea6a33c328af87fbbd824edc95eeb059a57db1506126d16479b3371137389ed"
+  }
+}

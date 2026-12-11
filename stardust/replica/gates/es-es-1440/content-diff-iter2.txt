@@ -1,0 +1,22 @@
+
+Content diff @ 1440px (profile "generic", roots: .container-body, header, footer)
+root ".container-body"
+  source: 236 text nodes — 53 headings, 15 eyebrows, 45 CTAs, 123 body; 44 img
+  build: 236 text nodes — 53 headings, 15 eyebrows, 45 CTAs, 123 body; 45 img
+  editable texts (outermost h*/p/ul/ol): source 115 / build 115
+  attributes (placeholder/aria-label/title): source 162 / build 162; icons: source 0 / build 0
+root "header"
+  source: 3 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 1 body; 1 img
+  build: 3 text nodes — 0 headings, 0 eyebrows, 2 CTAs, 1 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 0 / build 0
+  attributes (placeholder/aria-label/title): source 6 / build 4; icons: source 0 / build 0
+root "footer"
+  source: 66 text nodes — 2 headings, 0 eyebrows, 62 CTAs, 2 body; 1 img
+  build: 66 text nodes — 2 headings, 0 eyebrows, 62 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 13 / build 13
+  attributes (placeholder/aria-label/title): source 8 / build 8; icons: source 1 / build 1
+
+Findings: 2 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 2
+  🟡 MISSING TITLE [header]: source <a> title="Encuéntranos" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <a> title="Configurador" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.

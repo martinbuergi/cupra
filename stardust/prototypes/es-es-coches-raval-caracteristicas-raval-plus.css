@@ -1,0 +1,113 @@
+/* ==========================================================================
+   CUPRA Raval trim/specs page (/es-es/coches/raval/caracteristicas-raval-*) — program archetype modules.
+   Builds on canon.css (chrome) + es-es-coches-raval.css (page tokens, ds-bg--raval background,
+   engine-dimensions, shortcuts-links). New modules: header-specs, model-stats, feature-icons, engine-data,
+   content-fragment disclaimer. Values lifted from the vdm header-specs / engine-data / model-stats and
+   info/feature-icons clientlibs, resolved per viewport step and measured against the live page.
+   Shared by the sibling trims (raval-endurance, raval-vz): only content differs.
+   ========================================================================== */
+
+.pg-specs .container-body { padding-bottom: 0; }
+.mi--arrow-left-line { --mi: url(assets/icons/arrow-left-line.svg); }
+.mi--wheel { --mi: url(assets/icons/wheel.svg); }
+.mi--seat-front { --mi: url(assets/icons/seat-front.svg); }
+.mi--play { --mi: url(assets/icons/play.svg); }
+.mi--headlight { --mi: url(assets/icons/headlight.svg); }
+.mi--logo-light { --mi: url(assets/icons/logo-light.svg); }
+.mi--parking { --mi: url(assets/icons/parking.svg); }
+
+/* ---------- Model stats (vdm model-stats, mod__item-small) ---------- */
+.mstats { display: flex; flex-wrap: wrap; margin: 0; }
+.mstats__item { display: flex; flex-direction: column; flex-wrap: wrap; }
+.mstats__title { margin: 0; font-size: 14px; line-height: 20px; font-weight: 350; letter-spacing: var(--ls); color: var(--c-text); }
+.mstats__display { display: flex; align-items: baseline; column-gap: 4px; margin: 0; }
+.mstats__value { display: flex; align-items: center; min-height: 42px; max-height: 60px; overflow: hidden;
+  font-size: var(--hs); line-height: var(--hs-lh); letter-spacing: 0; color: var(--c-text); }
+.mstats__units { position: relative; padding-left: 4px; font-size: 14px; line-height: 20px; font-weight: 350; letter-spacing: 0; color: var(--c-text); }
+
+/* ---------- Trim header (header-specs) ---------- */
+.hspecs { padding: calc(72px + 8px) 0 var(--sp-xxxl); }
+.hspecs__container { display: flex; flex-direction: column; gap: 32px; }
+.back-link { display: flex; align-items: flex-start; gap: 8px; padding-bottom: calc(var(--sp-xl) + 7px); font-size: 16px; line-height: 24px; font-weight: 400;
+  letter-spacing: var(--ls); text-transform: uppercase; color: var(--c-label); }
+.back-link__icon { display: block; flex: none; width: 24px; height: 24px; fill: currentColor; }
+.back-link__label { letter-spacing: 0; }
+.hspecs__title { display: flex; flex-direction: column; padding-bottom: 12px; font-size: 16px; line-height: 24px; font-weight: 400; }
+.hspecs__title > span { font-size: var(--hxs); line-height: var(--hxs-lh); font-weight: 300; letter-spacing: var(--ls); text-transform: uppercase; }
+.hspecs__text { font-size: 16px; line-height: 24px; font-weight: 350; letter-spacing: var(--ls);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.mstats--header { justify-content: space-around; gap: 16px; padding-top: var(--sp-l); min-width: 280px; }
+.mstats--header .mstats__item { text-align: center; align-items: center; }
+.mstats--header .mstats__value { font-weight: 300; }
+.hspecs__disclaimer { padding-top: var(--sp-xl); }
+.hspecs__image img { display: inline; width: 100%; height: auto; }
+@media (min-width: 480px) { .hspecs__text { -webkit-line-clamp: initial; } }
+@media (min-width: 768px) {
+  .hspecs { padding-top: calc(88px + 8px); }
+  .hspecs__text { max-width: 460px; }
+  .hspecs__disclaimer { padding-top: var(--sp-l); }
+  .mstats--header { justify-content: flex-start; gap: var(--sp-l); }
+}
+@media (min-width: 1024px) {
+  .hspecs { padding-top: calc(88px + 20px); }
+  .hspecs__container { flex-direction: row; align-items: flex-start; gap: 0; }
+  .hspecs__content { max-width: 460px; }
+  .hspecs__stats { max-width: 680px; width: auto; }
+  .hspecs__image { position: absolute; top: 0; right: 0; max-width: 548px; width: auto; }
+  .hspecs__disclaimer { width: 90vw; }
+}
+@media (min-width: 1440px) {
+  .hspecs { padding-top: calc(96px + 40px); }
+  .hspecs__container { gap: 11px; }
+  .hspecs__content { max-width: 560px; }
+  .hspecs__image { max-width: 790px; }
+}
+
+/* ---------- Aspectos destacados (feature-icons) ---------- */
+.ficons { overflow: hidden; padding: var(--sp-xxxl) 0; }
+.ficons__container { display: flex; flex-direction: column; gap: var(--sp-l); }
+.ficons__title { text-align: center; font-size: var(--hl-xl); line-height: var(--hl-xl-lh); font-weight: 300; letter-spacing: var(--ls); text-transform: uppercase; }
+.ficons__list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 20px; justify-content: center; justify-items: center; }
+.ficons__item { position: relative; max-width: 300px; text-align: center; }
+.ficons__ico { display: block; fill: var(--c-text); width: 48px; height: 48px; margin: 0 auto 16px; }
+.ficons__label { display: block; font-size: 16px; line-height: 24px; font-weight: 400; letter-spacing: var(--ls); }
+@media (min-width: 480px) { .ficons__list { grid-template-columns: repeat(auto-fit, 150px); } }
+@media (min-width: 1024px) { .ficons__list { grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); } }
+@media (min-width: 1440px) { .ficons__list:has(> :nth-child(-n+4):last-child) { grid-template-columns: repeat(auto-fit, 300px); } }
+
+/* ---------- Eléctrico (engine-data) ---------- */
+.edata { position: relative; padding: var(--sp-xxl) 0; }
+.edata__top { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 4px; padding-bottom: var(--sp-l); text-align: center; }
+.edata__title { font-size: var(--hl-xl); line-height: var(--hl-xl-lh); font-weight: 300; letter-spacing: var(--ls); text-transform: uppercase; }
+.edata__text { padding-top: 4px; font-size: 16px; line-height: 24px; font-weight: 350; letter-spacing: var(--ls); }
+.edata__list { display: flex; flex-direction: column; justify-content: flex-start; gap: var(--gutter) var(--sp-xxl); }
+.edata__block-title { padding-bottom: 12px; font-size: 16px; line-height: 24px; font-weight: 500; letter-spacing: var(--ls); }
+.mstats--data { justify-content: start; gap: var(--gutter); }
+.mstats--data .mstats__item { text-align: left; align-items: start; }
+.mstats--data .mstats__value { font-weight: 350; }
+@media (min-width: 1024px) { .edata__list { flex-direction: row; justify-content: center; flex-wrap: wrap; } }
+
+/* ---------- Dimensiones: page-specific subtitle size (ds body-l) ---------- */
+.dims__subtitle--l { font-size: 16px; line-height: 24px; }
+/* this page's engine-dimensions instance: label body-l, tighter mobile data grid (measured) */
+.pg-specs .dims__item dt { font-size: 16px; line-height: 24px; font-weight: 400; letter-spacing: 0; }
+@media (max-width: 1023px) { .pg-specs .dims__data { gap: 20px; padding: 20px 0; } }
+@media (min-width: 1440px) { .pg-specs .dims__top { padding-bottom: 48px; } .pg-specs .dims__box-top { gap: 8px; } }
+
+/* ---------- Disclaimer (content fragment, revealed on scroll) ---------- */
+.pdisc { padding: var(--margin) 20px; background: var(--c-bg); }
+.pdisc__container { width: 100%; max-width: 1920px; margin: 0 auto; padding: 0 var(--margin); text-align: justify; }
+.pdisc__container p { font-size: 14px; line-height: 20px; font-weight: 400; letter-spacing: var(--ls); color: var(--c-text-subtle); }
+.pdisc__container p + p { margin-top: 12px; }
+
+.back-host { display: block; font-size: 16px; line-height: 24px; font-weight: 400; letter-spacing: 0; text-transform: uppercase; color: var(--c-label); }
+
+/* shortcuts-links below 1024 (lifted: link text-default, weight 300; subtle + 400 only from 1024) */
+@media (max-width: 1023px) {
+  .pg-specs .short__link { font-weight: 300; color: var(--c-text); text-shadow: 0 0 3px #000; }
+  .pg-specs .short__icon { color: var(--c-text); }
+}
+/* this page's engine-dimensions box subtitle: text-default */
+.pg-specs .dims__box-subtitle { color: var(--c-text); }
+.pg-specs .short__link { text-shadow: 0 0 3px #000; }
+.pg-specs .dims__cta .btn--primary:hover > a { color: #0e0e10; }

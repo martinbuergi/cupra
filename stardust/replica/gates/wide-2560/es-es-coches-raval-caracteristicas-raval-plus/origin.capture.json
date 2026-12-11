@@ -1,0 +1,25 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/wide-2560/es-es-coches-raval-caracteristicas-raval-plus/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 13,
+    "intervals": 9,
+    "chains": 4,
+    "delays": [
+      2000,
+      5000,
+      5500,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "fontsFailed": [],
+  "deadFaces": []
+}

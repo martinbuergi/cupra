@@ -1,0 +1,64 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "universe",
+  "title": "Universe",
+  "looks": [
+    {
+      "name": "default"
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "head",
+      "selector": ".universe-top",
+      "description": "Section title."
+    },
+    {
+      "part": "rail",
+      "selector": ".universe-rail",
+      "description": "Swipeable rail; the track moves as a continuous marquee."
+    },
+    {
+      "part": "card",
+      "selector": ".ucard",
+      "description": "Card-as-link: tall masked image + title.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "head"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "mobile-image",
+          "type": "image"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "link",
+          "type": "link",
+          "required": true,
+          "description": "The title text is the link."
+        }
+      ]
+    }
+  ]
+}

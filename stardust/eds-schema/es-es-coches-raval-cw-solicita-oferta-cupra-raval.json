@@ -1,0 +1,36 @@
+{
+ "source": "http://localhost:3000/stardust/prototypes/es-es-coches-raval-cw-solicita-oferta-cupra-raval-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "fhero",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Nuevo CUPRA Raval 2026"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "SOLICITA UNA OFERTA PERSONALIZADA"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "La revolución urbana te está esperando. Rellena tus datos y solicita una oferta comercial personalizada para nuestro modelo eléctrico más rebelde jamás creado. Contacta con nuestros expertos de CUPRA para conocer los precios y las opciones de financiación, y participa en la nueva era de la conducción urbana."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Pide tu oferta",
+     "href": "#form"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

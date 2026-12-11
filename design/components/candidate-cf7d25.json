@@ -1,0 +1,39 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-cf7d25",
+  "title": "car-range-hero",
+  "properties": [
+    {
+      "name": "eyebrow",
+      "type": "text"
+    },
+    {
+      "name": "model-name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "price",
+      "type": "text"
+    },
+    {
+      "name": "background-video",
+      "type": "link"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    },
+    {
+      "name": "models",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

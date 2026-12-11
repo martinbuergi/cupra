@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+  "reference": {
+    "dir": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360",
+    "capturedAt": "2026-12-11T12:43:44.469Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 1.05,
+    "variableRows": 2688,
+    "maskArg": "4772:156,4952:36,5012:196,5232:36,5292:456,5772:396,6192:36,6252:196,6472:176,6672:196,6892:256,7172:36,7232:516"
+  },
+  "note": "reused stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-11T13:24:10.790Z"
+}

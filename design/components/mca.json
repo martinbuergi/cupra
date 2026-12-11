@@ -1,0 +1,76 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "mca",
+  "title": "App promo (phones)",
+  "anatomy": [
+    {
+      "part": "pin",
+      "selector": ".mca-pin",
+      "description": "Pinned stage on desktop over a decorative backdrop."
+    },
+    {
+      "part": "top",
+      "selector": ".mca-top",
+      "description": "Title, text, download trigger."
+    },
+    {
+      "part": "card",
+      "selector": ".mca-card",
+      "description": "Phone mock-up and caption; rises in on desktop.",
+      "repeats": true
+    },
+    {
+      "part": "dialog",
+      "selector": ".mca-dialog",
+      "description": "Download dialog."
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "top"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "top"
+    },
+    {
+      "name": "trigger",
+      "type": "text",
+      "part": "top",
+      "description": "Strong paragraph: the download trigger label."
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "description": "Rows: image | heading.",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "caption",
+          "type": "richtext"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "richtext",
+      "part": "dialog",
+      "description": "Row without heading or image."
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

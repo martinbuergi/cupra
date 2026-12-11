@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cupra.com/en/",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/en",
+    "capturedAt": "2026-12-11T16:12:20.626Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.7,
+    "variableRows": 532,
+    "maskArg": "3532:56,3652:476"
+  },
+  "note": "froze stardust/replica/gates/wide-2560/en/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-11T16:13:16.896Z"
+}

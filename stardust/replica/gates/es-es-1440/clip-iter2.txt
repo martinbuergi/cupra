@@ -1,0 +1,4 @@
+clip-probe http://localhost:8791/es-es-proposed.html @ 1440px — docH 9154, 204 text nodes, 95 controls (HTTP 200, chrome)
+  (none)
+Clipped: 0 (text clipped 0, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 8)
+json → stardust/replica/gates/es-es-1440/clip-iter2.json

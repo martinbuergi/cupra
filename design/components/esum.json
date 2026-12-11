@@ -1,0 +1,98 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "esum",
+  "title": "Engine summary",
+  "anatomy": [
+    {
+      "part": "top",
+      "selector": ".esum-top",
+      "description": "Title and subtitle."
+    },
+    {
+      "part": "image",
+      "selector": ".esum-image",
+      "description": "Image bleeding to the left edge."
+    },
+    {
+      "part": "info",
+      "selector": ".esum-info",
+      "description": "Title, text, stats box, CTAs."
+    },
+    {
+      "part": "stat",
+      "selector": ".stat",
+      "description": "Label over number + unit.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "top"
+    },
+    {
+      "name": "subtitle",
+      "type": "richtext",
+      "part": "top"
+    },
+    {
+      "name": "image",
+      "type": "image",
+      "required": true,
+      "part": "image"
+    },
+    {
+      "name": "info-title",
+      "type": "richtext",
+      "part": "info"
+    },
+    {
+      "name": "info-text",
+      "type": "richtext",
+      "part": "info"
+    },
+    {
+      "name": "box-title",
+      "type": "text",
+      "part": "info",
+      "description": "A lower heading alone in its row."
+    },
+    {
+      "name": "stats",
+      "type": "list",
+      "part": "stat",
+      "description": "Two-cell rows: label | strong number + unit.",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "value",
+          "type": "richtext",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "info",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link",
+          "description": "em link = secondary, strong link = primary"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

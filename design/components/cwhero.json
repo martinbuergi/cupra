@@ -1,0 +1,107 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cwhero",
+  "title": "Model hero (video)",
+  "anatomy": [
+    {
+      "part": "background",
+      "selector": ".cwhero-bg",
+      "description": "Fixed full-bleed video layer with scrim."
+    },
+    {
+      "part": "title",
+      "selector": ".cwhero-title",
+      "description": "h1; em = pretitle line."
+    },
+    {
+      "part": "text",
+      "selector": ".cwhero-text",
+      "description": "Intro paragraph."
+    },
+    {
+      "part": "price",
+      "selector": ".cwhero-price",
+      "description": "Label, value (sup = footnote) and conditions."
+    },
+    {
+      "part": "ctas",
+      "selector": ".cwhero-bottom",
+      "description": "Copper-divided CTA row."
+    },
+    {
+      "part": "badge",
+      "selector": ".cwhero-euroncap",
+      "description": "Rating badge image."
+    },
+    {
+      "part": "scroll",
+      "selector": ".cwhero-scroll",
+      "description": "Scroll hint text with bouncing chevron."
+    }
+  ],
+  "properties": [
+    {
+      "name": "videos",
+      "type": "list",
+      "part": "background",
+      "description": "mp4 links: desktop (>= 1024px) then small screens.",
+      "of": [
+        {
+          "name": "video",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "title"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "text"
+    },
+    {
+      "name": "price",
+      "type": "list",
+      "part": "price",
+      "description": "Three paragraphs: label, value, conditions.",
+      "of": [
+        {
+          "name": "line",
+          "type": "richtext"
+        }
+      ]
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "ctas",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link",
+          "description": "em link = secondary, strong link = primary"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "image",
+      "part": "badge"
+    },
+    {
+      "name": "scroll",
+      "type": "text",
+      "part": "scroll"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

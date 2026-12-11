@@ -1,0 +1,410 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.cupra.com/es-es/",
+ "at": "2026-12-11T10:01:21.828Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "360": {
+   "root": "body>div:nth-of-type(3)>div",
+   "controls": [
+    {
+     "name": "Go to Homepage",
+     "key": "go to homepage",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(3)>div>div:nth-of-type(6)>div>header>div>a",
+     "href": "https://www.cupra.com/es-es/",
+     "expanded": null,
+     "rect": [
+      16,
+      16,
+      56,
+      40
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Button to open the navigation menu",
+     "key": "button to open the navigation menu",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "body>div:nth-of-type(3)>div>div:nth-of-type(6)>div>header>div>div>div:nth-of-type(3)>button",
+     "expanded": null,
+     "rect": [
+      304,
+      16,
+      40,
+      40
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "CUPRA For Business",
+          "href": "https://www.cupra.com/es-es/cupra-for-business"
+         },
+         {
+          "text": "CUPRA Canarias",
+          "href": "https://www.cupra.com/es-es/canarias"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Pedir cita taller",
+          "href": "https://www.cupra.com/es-es/propietarios/red"
+         },
+         {
+          "text": "Contacto",
+          "href": "https://www.cupra.com/es-es/contacto"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Configurador",
+          "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Accesibilidad"
+        ],
+        "options": 0,
+        "rect": [
+         17,
+         399,
+         314,
+         416
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-hamburger-button__inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-hamburger-button__inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 250,
+         "delay": 120,
+         "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+         "target": "span.cmp-hamburger-button__inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "bottom",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-hamburger-button__inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "div.cmp-global-header"
+        }
+       ],
+       "shot": "360-001-Button-to-open-the-navigation-menu-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "CUPRA For Business",
+          "href": "https://www.cupra.com/es-es/cupra-for-business"
+         },
+         {
+          "text": "CUPRA Canarias",
+          "href": "https://www.cupra.com/es-es/canarias"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Pedir cita taller",
+          "href": "https://www.cupra.com/es-es/propietarios/red"
+         },
+         {
+          "text": "Contacto",
+          "href": "https://www.cupra.com/es-es/contacto"
+         },
+         {
+          "text": "Encuéntranos",
+          "href": "https://www.cupra.com/es-es/red"
+         },
+         {
+          "text": "Configurador",
+          "href": "https://www.cupra.com/es-es/carshop/w/model?wf=cupra-es-es"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Accesibilidad"
+        ],
+        "options": 0,
+        "rect": [
+         17,
+         399,
+         314,
+         416
+        ]
+       },
+       "expanded": null,
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "div.cmp-global-header"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-hamburger-button__inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-hamburger-button__inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 250,
+         "delay": 120,
+         "easing": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+         "target": "span.cmp-hamburger-button__inner"
+        },
+        {
+         "kind": "transition",
+         "prop": "bottom",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "span.cmp-hamburger-button__inner"
+        }
+       ],
+       "shot": "360-002-Button-to-open-the-navigation-menu-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 72,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 72,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 72,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 2,
+   "truncated": "request-budget",
+   "loads": 7,
+   "requests": 727,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8090,
+    "samples": 16,
+    "excluded": 1,
+    "regions": [
+     {
+      "sel": "#swiper-wrapper-aca2106c4edd7711b",
+      "rect": [
+       -402,
+       5656,
+       328,
+       381
+      ]
+     }
+    ]
+   }
+  },
+  "1440": {
+   "root": "body>div:nth-of-type(3)>div",
+   "controls": [
+    {
+     "name": "Go to Homepage",
+     "key": "go to homepage",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>div:nth-of-type(3)>div>div:nth-of-type(6)>div>header>div>a",
+     "href": "https://www.cupra.com/es-es/",
+     "expanded": null,
+     "rect": [
+      40,
+      24,
+      284,
+      48
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 3,
+       "panel": {
+        "links": [
+         {
+          "text": "CUPRA MUSIC",
+          "href": "https://www.cupra.com/es-es/universo-cupra/musica/descubre-cupra-music"
+         }
+        ],
+        "headings": [],
+        "images": 2,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         1089,
+         839,
+         307,
+         61
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-Go-to-Homepage-hover.png"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 96,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 96,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 96,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 96,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 1,
+   "truncated": "request-budget",
+   "loads": 7,
+   "requests": 708,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8268,
+    "samples": 16,
+    "excluded": 1,
+    "regions": [
+     {
+      "sel": "#swiper-wrapper-710b86177d142486a",
+      "rect": [
+       -613,
+       6081,
+       1360,
+       557
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "probe": null
+}

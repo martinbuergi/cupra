@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cupra.com/es-es/coches/raval",
+  "reference": {
+    "dir": "stardust/replica/gates/es-es-coches-raval-1440",
+    "capturedAt": "2026-12-11T10:42:36.177Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0.01,
+    "variableRows": 360,
+    "maskArg": "2752:36,3652:36,4552:36,21792:116,22072:136"
+  },
+  "note": "reused stardust/replica/gates/es-es-coches-raval-1440/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-11T16:57:41.768Z"
+}

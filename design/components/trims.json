@@ -1,0 +1,100 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "trims",
+  "title": "Versions table",
+  "anatomy": [
+    {
+      "part": "top",
+      "selector": ".trims-top",
+      "description": "Title and subtitle."
+    },
+    {
+      "part": "list",
+      "selector": ".trims-list",
+      "description": "Card row; swipeable below 1024px."
+    },
+    {
+      "part": "card",
+      "selector": ".trim",
+      "description": "Image over a glass card: name, tagline, tags, features, CTAs.",
+      "repeats": true
+    },
+    {
+      "part": "nav",
+      "selector": ".trims-nav",
+      "description": "Prev / next arrows and dots (small screens)."
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "top"
+    },
+    {
+      "name": "subtitle",
+      "type": "richtext",
+      "part": "top"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "description": "Rows: image | h3 (linked name), tagline, tag list, feature list, CTAs.",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "tagline",
+          "type": "text"
+        },
+        {
+          "name": "tags",
+          "type": "list",
+          "of": [
+            {
+              "name": "tag",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "features",
+          "type": "list",
+          "of": [
+            {
+              "name": "feature",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "ctas",
+          "type": "list",
+          "of": [
+            {
+              "name": "cta",
+              "type": "link",
+              "description": "em link = secondary, strong link = primary"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

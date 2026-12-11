@@ -1,0 +1,15 @@
+{
+ "es-es": {
+  "variable": [
+   ".cmp-campaigns-notifications=.cmp-campaigns-notifications",
+   ".cmp-image-title-cards__slider-container=.universe-rail"
+  ],
+  "reason": "session-variable on the source: the timed campaign notification pop-up (hidden in the C0 chrome gate) and the universe rail continuous marquee (swiper autoplay delay 0, speed 5000 — its phase differs per capture)"
+ },
+ "en": {
+  "variable": [
+   ".cmp-image-title-cards__slider-container=.universe-rail"
+  ],
+  "reason": "session-variable on the source: the en universe rail is the same continuous marquee as es-es (swiper autoplay delay 0, speed 5000) — which cards are on-page differs per capture (published 1440 run 15:33: origin froze CUPRA DESIGN HOUSE / Movistar, served showed other cards; stardust/replica/gates/all-1440/en/content.json). en has no campaign pop-up."
+ }
+}

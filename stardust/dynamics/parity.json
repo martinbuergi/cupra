@@ -1,0 +1,178 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics",
+    "writtenAt": "2026-12-11T17:04:50.224Z"
+  },
+  "method": "rows from stardust/dynamic-features.md; replayed against the published origin; martech rows appended from stardust/martech-contract.json (all parts disabled)",
+  "features": [
+    {
+      "id": "pages-no-errors",
+      "feature": "every delivered page loads without uncaught exceptions",
+      "class": "R",
+      "pages": 7,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "checks": [
+        {
+          "type": "no-page-errors",
+          "paths": [
+            "/es-es/",
+            "/en/",
+            "/es-es/coches/raval",
+            "/es-es/coches/raval/caracteristicas-raval-plus",
+            "/es-es/coches/raval/caracteristicas-raval-endurance",
+            "/es-es/coches/raval/caracteristicas-raval-vz",
+            "/es-es/coches/raval-cw/solicita-oferta-cupra-raval"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-request-an-offer",
+      "feature": "Lead form Solicita oferta CUPRA Raval (multi-step)",
+      "class": "F",
+      "pages": 1,
+      "disposition": "client-only",
+      "reproducibility": "self",
+      "status": "interim",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+          "selector": ".dform .dform-field",
+          "min": 8
+        }
+      ],
+      "owner": "connect a lead-intake endpoint (no backend is wired; the form refuses to send and says so)",
+      "verifiedBy": "8 .dform-field groups rendered on the published page; refuses to send (no backend)"
+    },
+    {
+      "id": "v-dealer-picker",
+      "feature": "Dealer selection step (captured dealer snapshot, map hidden)",
+      "class": "V",
+      "pages": 1,
+      "disposition": "data-fed",
+      "reproducibility": "self",
+      "status": "interim",
+      "checks": [],
+      "owner": "dealer API or sheet feed for the live dealer list"
+    },
+    {
+      "id": "v-video",
+      "feature": "Background and inline videos",
+      "class": "V",
+      "pages": 3,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "checks": [
+        {
+          "type": "video-plays",
+          "path": "/es-es/",
+          "videoSelector": ".hero-video"
+        }
+      ]
+    },
+    {
+      "id": "m-carousels",
+      "feature": "Universe rail / horizontal scroll cards",
+      "class": "M",
+      "pages": 2,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/en/",
+          "selector": ".universe .ucard",
+          "min": 6
+        }
+      ]
+    },
+    {
+      "id": "m-chrome-popups",
+      "feature": "Header menus and mobile drawer",
+      "class": "M",
+      "pages": 7,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/es-es/",
+          "selector": "header nav a",
+          "min": 10
+        }
+      ]
+    },
+    {
+      "id": "t-consent-gate",
+      "feature": "No tag request before consent (all contract parts disabled)",
+      "class": "T",
+      "pages": 7,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "scaffolded-awaiting-owner",
+      "checks": [
+        {
+          "type": "consent-gate",
+          "path": "/es-es/",
+          "forbiddenHosts": [
+            "assets.adobedtm.com",
+            "www.googletagmanager.com",
+            "smetrics.cupra.com",
+            "cdn.cookielaw.org"
+          ]
+        }
+      ],
+      "owner": "turn on the OneTrust, Launch and GTM parts of the martech contract"
+    },
+    {
+      "id": "a-finance-card",
+      "feature": "Home financial-calculator card",
+      "class": "A",
+      "pages": 1,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "interim",
+      "checks": [],
+      "owner": "finance quote API decision"
+    },
+    {
+      "id": "a-stock-search",
+      "feature": "Home car stock search card",
+      "class": "A",
+      "pages": 1,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "interim",
+      "checks": [],
+      "owner": "stock locator API decision"
+    },
+    {
+      "id": "t-virtual-assistant",
+      "feature": "Home chat assistant iframe",
+      "class": "T",
+      "pages": 1,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "scaffolded-awaiting-owner",
+      "checks": [],
+      "owner": "production assistant endpoint (source uses a test host)"
+    },
+    {
+      "id": "t-equalweb",
+      "feature": "EqualWeb accessibility overlay",
+      "class": "T",
+      "pages": 4,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "scaffolded-awaiting-owner",
+      "checks": [],
+      "owner": "EqualWeb licence for the new host"
+    }
+  ]
+}

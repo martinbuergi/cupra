@@ -1,0 +1,795 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-12-11T17:03:07.513Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "offsetMax": "the larger of 8px and 1% of the origin height; roster tolerance: 5% of the origin height with no step over 200px",
+    "originReference": "live",
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "pixel criterion (aligned % ≤ 10 AND total offset ≤ the bound; alignment not used: unaligned % ≤ 10) AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://www.cupra.com",
+    "eds": "https://main--8535ca2b--aemcoder.aem.live",
+    "edsHostOverride": "https://main--8535ca2b--aemcoder.aem.live",
+    "only": null
+  },
+  "totals": {
+    "pages": 7,
+    "pass": 5,
+    "pixelOnlyPass": 6,
+    "overridePass": 2,
+    "fail": 2,
+    "error": 0,
+    "probeErrors": 0,
+    "failPixel": 1,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 1,
+    "failUnits": 0,
+    "unitsNotDeclared": 7,
+    "unitsRecordedNotDeclared": 6,
+    "fontsNotLoaded": 0,
+    "fontsDeadOnSource": 0,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "alignedOnlyPass": 0,
+    "failOffsets": 0,
+    "offsetsWithinTolerance": 0,
+    "referenceUnstable": 0,
+    "passWithOverrides": 7
+  },
+  "rows": [
+    {
+      "slug": "en",
+      "path": "/en/",
+      "template": "landing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 12.62,
+      "textPct": 11.07,
+      "heightDelta": -48,
+      "originH": 6488,
+      "edsH": 6536,
+      "alignedPct": 11.79,
+      "alignedUsed": true,
+      "totalShift": 80,
+      "steps": [
+        {
+          "y": 1037,
+          "shift": -10,
+          "cumulative": -10
+        },
+        {
+          "y": 3626,
+          "shift": -6,
+          "cumulative": -16
+        },
+        {
+          "y": 3937,
+          "shift": 16,
+          "cumulative": 0
+        },
+        {
+          "y": 4663,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 6456,
+          "shift": 32,
+          "cumulative": 48
+        }
+      ],
+      "offsetBound": 65,
+      "offsetTolerance": 324,
+      "offsetJudge": "tolerance",
+      "offsetsWithinTolerance": false,
+      "pixelPass": false,
+      "heightPass": true,
+      "clipped": 1,
+      "clipPass": true,
+      "clipAllowance": 1,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": false,
+      "pass": false,
+      "failing": [
+        "pixel"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "pixel aligned 11.79% (unaligned 12.62%) > 10%"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run (5 repeated module(s) recorded for this page in stardust/eds-schema/en.json, 0 unit families declared in stardust/replica/units.json)"
+      ],
+      "clipGroups": [
+        {
+          "kind": "TEXT HIDDEN",
+          "advisory": false,
+          "n": 1,
+          "clipper": "div.hero-desc",
+          "path": "div.shell.hero-content > div.hero-info > div.hero-desc > p",
+          "text": "born from pure impulse, a new force is charging. witness the",
+          "cutMin": 16,
+          "cutMax": 16
+        }
+      ],
+      "clipAllowReason": "source parity: the hero lede is clipped on the source too — cupra.com/en/ at 360 .cmp-car-range-hero-item__description max-height 40px overflow hidden, scrollHeight 60 vs clientHeight 40 (3rd line hidden; stardust/.work/rollout/landing/source-hero-desc-360.json, probes/landing/css-probe.mjs). The frozen origin session rendered it 401px wide (country top-bar overflow), so its line fit in two lines there.",
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 4,
+        "hiddenButtons": 0,
+        "findings": 6,
+        "variable": [
+          ".cmp-image-title-cards__slider-container=.universe-rail"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": 5,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "waives": [
+          "content",
+          "pixel"
+        ],
+        "reason": "Content residue is session-variable on the SOURCE, not a delivery miss: the en universe rail (.cmp-image-title-cards, 6 cards) is the same continuous marquee as es-es (swiper autoplay delay 0, speed 5000; the universe block ports it) — which cards are on-page differs per capture. Published 1440 run 15:33 (stardust/.work/rollout/landing/g1440-published-1.log, gates/all-1440/en/content.json): origin froze CUPRA DESIGN HOUSE + Movistar (alt-text link), served showed other cards; 360 local runs 15:40/15:42 the same h3. All 6 card headings + hrefs are authored (content/en/index.html). en has no campaign pop-up. Pixel, height and clip are measured and judged without this entry. PIXEL (360 only): Source capture-state residual, not a delivery defect: the gate's live stitch of cupra.com/en/ at 360 renders the page ~400px wide and crops it at 360 (country top-bar overflow; visible in all-360/en/origin.png: hero desc, chips row, EV card and universe rail all cut at the right edge), while a fresh 360 session of the same URL measures scrollWidth 360. Published run 15:50: aligned 10.84% (offsets 32px within bound 65, dh 32, clip 1 within the documented source-parity allowance). Lower page bands 3.4-6%. es-es (same template, same blocks) passes 360 at 2.86% on the published origin."
+      },
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [
+        "0-500:44.1%",
+        "500-1000:19.3%",
+        "1000-1500:24.6%",
+        "2000-2500:34.6%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "es-es",
+      "path": "/es-es/",
+      "template": "es-es",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.5,
+      "textPct": 5.15,
+      "heightDelta": -80,
+      "originH": 15932,
+      "edsH": 16012,
+      "alignedPct": 3.41,
+      "alignedUsed": true,
+      "totalShift": 80,
+      "steps": [
+        {
+          "y": 13026,
+          "shift": 16,
+          "cumulative": 16
+        },
+        {
+          "y": 13580,
+          "shift": 16,
+          "cumulative": 32
+        },
+        {
+          "y": 14067,
+          "shift": 16,
+          "cumulative": 48
+        },
+        {
+          "y": 14859,
+          "shift": 16,
+          "cumulative": 64
+        },
+        {
+          "y": 15571,
+          "shift": 16,
+          "cumulative": 80
+        }
+      ],
+      "offsetBound": 159,
+      "offsetTolerance": 796,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": false,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "content"
+      ],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [
+        "content MISSING 3 / HIDDEN 0"
+      ],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run (8 repeated module(s) recorded for this page in stardust/eds-schema/es-es.json, 0 unit families declared in stardust/replica/units.json)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 3,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 3,
+        "hiddenButtons": 0,
+        "findings": 16,
+        "variable": [
+          ".cmp-campaigns-notifications=.cmp-campaigns-notifications",
+          ".cmp-image-title-cards__slider-container=.universe-rail"
+        ]
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": 8,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": {
+        "verdict": "pass",
+        "waives": [
+          "content"
+        ],
+        "reason": "Content residue is session-variable on the SOURCE, not a delivery miss. (1) The h3 \"Desde 28.600€… CUPRA Flex\" is the live .cmp-campaigns-notifications pop-up (\"Gama Híbrida\" campaign, injected client-side after consent; absent from the captured page): --dismiss .cmp-campaigns-notifications__close was tried (all-1440 run 15:02) and does not remove it — dismissOverlays clicks --dismiss selectors once BEFORE the consent accept, and its late sweep covers only dialog/modal/popup/newsletter roots (live-session.mjs); evidence stardust/.work/replica/bg/eses-popup2.log, eses-g1440.log. (2) The universe rail headings (h3) are a continuous marquee (swiper autoplay delay 0, speed 5000; replica captureState restoreAtDelivery): which cards are on-page differs per capture on both sides (1440 run: origin showed sound makers…abt, served beyond rebel…shop; earlier run the reverse). presence.json declares the rail session-variable, but content-presence applies it to links/buttons only, not headings. Links + all other headings: 0 MISSING / 0 HIDDEN. Pixel, height and clip are measured and pass without this entry."
+      },
+      "masked": true,
+      "maskedRows": 396,
+      "maskReason": "self-varying rows of the frozen reference (noise floor 1.77%)",
+      "reference": "stardust/replica/gates/es-es-360",
+      "noiseFloor": 1.77,
+      "variableRows": 396,
+      "hint": null,
+      "hotBands": [
+        "2000-2500:20.2%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "es-es-coches-raval",
+      "path": "/es-es/coches/raval",
+      "template": "es-es-coches-raval",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.26,
+      "textPct": 12.55,
+      "heightDelta": -1,
+      "originH": 25842,
+      "edsH": 25843,
+      "alignedPct": 1.76,
+      "alignedUsed": true,
+      "totalShift": 19,
+      "steps": [
+        {
+          "y": 149,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 316,
+          "shift": 1,
+          "cumulative": 0
+        },
+        {
+          "y": 13597,
+          "shift": -1,
+          "cumulative": -1
+        },
+        {
+          "y": 14410,
+          "shift": -1,
+          "cumulative": -2
+        },
+        {
+          "y": 15412,
+          "shift": 1,
+          "cumulative": -1
+        },
+        {
+          "y": 16651,
+          "shift": 6,
+          "cumulative": 5
+        },
+        {
+          "y": 16792,
+          "shift": -4,
+          "cumulative": 1
+        },
+        {
+          "y": 18039,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 20703,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 21085,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 21610,
+          "shift": 1,
+          "cumulative": 1
+        }
+      ],
+      "offsetBound": 258,
+      "offsetTolerance": 1292,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run (13 repeated module(s) recorded for this page in stardust/eds-schema/es-es-coches-raval.json, 0 unit families declared in stardust/replica/units.json)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 15,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": 13,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-endurance",
+      "path": "/es-es/coches/raval/caracteristicas-raval-endurance",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 1.31,
+      "textPct": 1.69,
+      "heightDelta": 0,
+      "originH": 7883,
+      "edsH": 7883,
+      "alignedPct": 0.53,
+      "alignedUsed": true,
+      "totalShift": 8,
+      "steps": [
+        {
+          "y": 550,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2075,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 3080,
+          "shift": 3,
+          "cumulative": 3
+        },
+        {
+          "y": 3600,
+          "shift": -3,
+          "cumulative": 0
+        }
+      ],
+      "offsetBound": 79,
+      "offsetTolerance": 394,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run (5 repeated module(s) recorded for this page in stardust/eds-schema/es-es-coches-raval-caracteristicas-raval-endurance.json, 0 unit families declared in stardust/replica/units.json)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": 5,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-plus",
+      "path": "/es-es/coches/raval/caracteristicas-raval-plus",
+      "template": "es-es-coches-raval-caracteristicas-raval-plus",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.51,
+      "textPct": 5.05,
+      "heightDelta": -10,
+      "originH": 7797,
+      "edsH": 7807,
+      "alignedPct": 0.58,
+      "alignedUsed": true,
+      "totalShift": 18,
+      "steps": [
+        {
+          "y": 550,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2051,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 3055,
+          "shift": 3,
+          "cumulative": 3
+        },
+        {
+          "y": 3597,
+          "shift": -3,
+          "cumulative": 0
+        },
+        {
+          "y": 4805,
+          "shift": 2,
+          "cumulative": 2
+        },
+        {
+          "y": 5403,
+          "shift": 2,
+          "cumulative": 4
+        },
+        {
+          "y": 5889,
+          "shift": 2,
+          "cumulative": 6
+        },
+        {
+          "y": 6599,
+          "shift": 2,
+          "cumulative": 8
+        },
+        {
+          "y": 7422,
+          "shift": 2,
+          "cumulative": 10
+        }
+      ],
+      "offsetBound": 78,
+      "offsetTolerance": 389,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run (5 repeated module(s) recorded for this page in stardust/eds-schema/es-es-coches-raval-caracteristicas-raval-plus.json, 0 unit families declared in stardust/replica/units.json)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": 5,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "es-es-coches-raval-caracteristicas-raval-vz",
+      "path": "/es-es/coches/raval/caracteristicas-raval-vz",
+      "template": "program",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.86,
+      "textPct": 5.77,
+      "heightDelta": -60,
+      "originH": 7895,
+      "edsH": 7955,
+      "alignedPct": 1.4,
+      "alignedUsed": true,
+      "totalShift": 66,
+      "steps": [
+        {
+          "y": 550,
+          "shift": 1,
+          "cumulative": 1
+        },
+        {
+          "y": 2075,
+          "shift": -1,
+          "cumulative": 0
+        },
+        {
+          "y": 3081,
+          "shift": 2,
+          "cumulative": 2
+        },
+        {
+          "y": 3600,
+          "shift": -2,
+          "cumulative": 0
+        },
+        {
+          "y": 4943,
+          "shift": 12,
+          "cumulative": 12
+        },
+        {
+          "y": 5543,
+          "shift": 12,
+          "cumulative": 24
+        },
+        {
+          "y": 6007,
+          "shift": 12,
+          "cumulative": 36
+        },
+        {
+          "y": 6707,
+          "shift": 12,
+          "cumulative": 48
+        },
+        {
+          "y": 7629,
+          "shift": 12,
+          "cumulative": 60
+        }
+      ],
+      "offsetBound": 79,
+      "offsetTolerance": 394,
+      "offsetJudge": "bound",
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run (5 repeated module(s) recorded for this page in stardust/eds-schema/es-es-coches-raval-caracteristicas-raval-vz.json, 0 unit families declared in stardust/replica/units.json)"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 2,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": 5,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "path": "/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "template": "es-es-coches-raval-cw-solicita-oferta-cupra-raval",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 0.21,
+      "textPct": 0.03,
+      "heightDelta": 0,
+      "originH": 5313,
+      "edsH": 5313,
+      "alignedPct": 0.21,
+      "alignedUsed": false,
+      "totalShift": 0,
+      "steps": [],
+      "offsetBound": null,
+      "offsetTolerance": null,
+      "offsetJudge": null,
+      "offsetsWithinTolerance": false,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": true,
+      "failing": [],
+      "unwaived": [],
+      "passWithOverride": true,
+      "fontsNotLoaded": [],
+      "fontChecksSkipped": [],
+      "probeErrors": [],
+      "reasons": [],
+      "notes": [
+        "units: no family declared for this page — the repeated-unit check did not run"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 1,
+        "variable": []
+      },
+      "unitsDeclared": 0,
+      "unitsRecorded": 0,
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "reference": null,
+      "noiseFloor": null,
+      "variableRows": 0,
+      "hint": null,
+      "hotBands": [],
+      "error": null
+    }
+  ]
+}

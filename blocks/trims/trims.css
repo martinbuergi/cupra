@@ -1,0 +1,374 @@
+/* trims — versions table (trim-table) */
+.trims {
+  --hm: 32px;
+  --hm-lh: 40px;
+  --sp-xxxl: 40px;
+  --gutter: 16px;
+  --trims-border: rgb(250 250 250 / 10%);
+  --trims-divider: linear-gradient(90deg, rgb(250 250 250 / 30%) 40%, rgb(250 250 250 / 0%) 100%);
+
+  position: relative;
+  overflow: hidden;
+  padding: var(--sp-xxxl) 0;
+}
+
+.trims > .shell {
+  position: relative;
+}
+
+.trims [data-reveal] {
+  will-change: opacity, transform;
+}
+
+.trims .trims-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.trims .trims-title {
+  font-size: var(--hm);
+  line-height: var(--hm-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.trims .trims-subtitle {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+}
+
+.trims .trims-list {
+  display: flex;
+  justify-content: flex-start;
+  gap: var(--gutter);
+  margin: 3px calc(-1 * var(--margin)) 0;
+  padding: 0 var(--margin) 45px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.trims .trim {
+  position: relative;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  width: 262px;
+}
+
+.trims .trim-image {
+  position: relative;
+  z-index: 2;
+  margin-bottom: -95px;
+  line-height: 0;
+  pointer-events: none;
+}
+
+.trims .trim-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.trims .trim-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  margin-top: 20px;
+  padding: 72px 16px 20px;
+  border: 1px solid var(--trims-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.trims .trim-content::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--card-bg);
+}
+
+.trims .trim-header {
+  display: flex;
+  flex-direction: column;
+}
+
+.trims .trim-intro {
+  padding-bottom: 12px;
+}
+
+.trims .trim-title {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.trims .trim-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.trims .trim-subtitle {
+  display: block;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  color: var(--c-text-subtlest);
+}
+
+.trims .trim-prices {
+  min-height: 21px;
+}
+
+.trims .trim-tags ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  padding: 16px 0;
+  list-style: none;
+  border-top: 1px solid transparent;
+  border-image: var(--trims-divider) 1;
+}
+
+.trims .trim-tags li {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 4px 8px;
+  border-radius: 100000px;
+  background: #1d4b4a;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  color: var(--c-text);
+}
+
+.trims .trim-info ul {
+  display: flex;
+  flex-direction: column;
+  min-height: 120px;
+  margin: 0;
+  padding: 20px 0 0;
+  list-style: none;
+  border-top: 1px solid transparent;
+  border-image: var(--trims-divider) 1;
+}
+
+.trims .trim-info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  color: var(--c-text);
+}
+
+.trims .trim-info li::before {
+  content: '';
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  background-color: currentcolor;
+  mask: url('/icons/check.svg') no-repeat center / cover;
+}
+
+.trims .trim-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.trims .trim-cta {
+  min-height: 40px;
+}
+
+.trims .trim-cta p {
+  display: contents;
+}
+
+.trims .trims-nav {
+  position: absolute;
+  top: 384px;
+  z-index: 3;
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background: var(--copper);
+  cursor: pointer;
+}
+
+.trims .trims-nav::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  background: var(--c-text);
+  mask: url('/icons/arrow-right-line.svg') no-repeat center / cover;
+}
+
+.trims .trims-nav-prev {
+  left: 32px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.trims .trims-nav-prev.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.trims .trims-nav-next.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.trims .trims-nav-prev::after {
+  transform: scaleX(-1);
+}
+
+.trims .trims-nav-next {
+  right: 32px;
+}
+
+.trims .trims-dots {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-top: -11px;
+}
+
+.trims .trims-dots span {
+  width: 40px;
+  height: 4px;
+  border-radius: 100000px;
+  background: rgb(195 195 203 / 25%);
+}
+
+.trims .trims-dots span.is-active {
+  width: 64px;
+  background: var(--copper);
+}
+
+@media (width >= 480px) {
+  .trims {
+    --sp-xxxl: 56px;
+  }
+
+  .trims .trim {
+    width: 318px;
+  }
+
+  .trims .trim-content {
+    padding: 88px 24px 24px;
+    border-radius: 12px;
+  }
+}
+
+@media (width >= 768px) {
+  .trims {
+    --sp-xxxl: 72px;
+    --gutter: 24px;
+  }
+
+  .trims .trim-content {
+    margin-top: 0;
+  }
+}
+
+@media (width < 1024px) {
+  .trims .trims-subtitle {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .trims .trims-list {
+    margin-top: -2px;
+  }
+
+  .trims .trim-prices {
+    min-height: 24px;
+  }
+
+  .trims .trim-info ul {
+    padding-top: 11px;
+  }
+
+  .trims .trim-ctas {
+    padding-top: 29px;
+  }
+
+  .trims .trims-dots {
+    margin-top: 3px;
+  }
+}
+
+@media (width >= 1024px) {
+  .trims .trims-list {
+    justify-content: center;
+    overflow: visible;
+    padding-bottom: 0;
+  }
+
+  .trims .trim {
+    width: 340px;
+  }
+
+  .trims .trim-ctas {
+    flex-direction: row;
+  }
+
+  .trims .trim-cta {
+    flex: 1;
+    min-width: fit-content;
+  }
+
+  .trims .trims-nav,
+  .trims .trims-dots {
+    display: none;
+  }
+}
+
+@media (width >= 1440px) {
+  .trims {
+    --hm: 40px;
+    --hm-lh: 48px;
+    --sp-xxxl: 88px;
+    --gutter: 32px;
+  }
+
+  .trims .trim {
+    width: 395px;
+  }
+
+  .trims .trim-content {
+    border-radius: 20px;
+  }
+
+  .trims .trim-info ul {
+    padding-top: 24px;
+    padding-bottom: 3px;
+  }
+
+  .trims .trim-ctas {
+    padding-top: 24px;
+  }
+}

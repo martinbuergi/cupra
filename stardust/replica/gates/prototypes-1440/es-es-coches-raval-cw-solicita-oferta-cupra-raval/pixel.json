@@ -1,0 +1,169 @@
+{
+  "a": "stardust/replica/gates/prototypes-1440/es-es-coches-raval-cw-solicita-oferta-cupra-raval/origin.png",
+  "b": "stardust/replica/gates/prototypes-1440/es-es-coches-raval-cw-solicita-oferta-cupra-raval/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2939,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 175,
+  "pct": 0,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/prototypes-1440/es-es-coches-raval-cw-solicita-oferta-cupra-raval/diff.png",
+  "masks": [
+    {
+      "yA": 632,
+      "h": 76,
+      "yB": 632
+    }
+  ],
+  "maskedRows": 76,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 2939,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0,
+    "differingPixels": 175,
+    "compared": {
+      "width": 1440,
+      "height": 2939,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 2939,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.03%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "http://localhost:8791/es-es-coches-raval-cw-solicita-oferta-cupra-raval-proposed.html",
+    "key": {
+      "v": 3,
+      "build": "http://localhost:8791/es-es-coches-raval-cw-solicita-oferta-cupra-raval-proposed.html",
+      "source": "https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "5c8c010bb86b3ae0",
+      "reference": "baebdba57bdf4de4",
+      "archetype": "de8d6d1b1f8def5d",
+      "captures": "8e9e577e14e2ce0c",
+      "instruments": "0c9445ef5d3256e6",
+      "prototype": "98840e5d8029887a",
+      "page content": "5859bf8ab905c705"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 84,
+          "controls": 72,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-11T13:23:53.726Z"
+  }
+}

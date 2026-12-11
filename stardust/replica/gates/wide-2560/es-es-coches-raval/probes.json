@@ -1,0 +1,54 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-11T16:12:03.546Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 6,
+   "textNodes": 114,
+   "controls": 92,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.anav-bar",
+    "path": "div.anav.block > div.anav-bar > span.anav-cta.anav-cta-secondary > p.button-wrapper",
+    "text": "configúralo",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.anav-bar",
+    "path": "div.anav.block > div.anav-bar > span.anav-cta.anav-cta-secondary > a.secondary",
+    "text": "configúralo",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.anav-bar",
+    "path": "div.anav.block > div.anav-bar > span.anav-cta.anav-cta-primary > a.primary",
+    "text": "ver oferta",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

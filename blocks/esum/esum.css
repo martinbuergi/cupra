@@ -1,0 +1,289 @@
+/* esum — engine summary (image, text, stats box) */
+.esum {
+  --hm: 32px;
+  --hm-lh: 40px;
+  --hs: 24px;
+  --hs-lh: 32px;
+  --sp-xxxl: 40px;
+  --sp-l: 24px;
+  --gutter: 16px;
+  --esum-border: rgb(250 250 250 / 10%);
+
+  position: relative;
+  padding: var(--sp-xxxl) 0;
+}
+
+.esum [data-reveal] {
+  will-change: opacity, transform;
+}
+
+.esum > .shell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-l);
+}
+
+.esum .esum-top {
+  max-width: 546px;
+}
+
+.esum .esum-title {
+  font-size: var(--hm);
+  line-height: var(--hm-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.esum .esum-text {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+}
+
+.esum .esum-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter);
+}
+
+.esum .esum-image {
+  position: relative;
+  width: 100%;
+  max-width: 403px;
+  aspect-ratio: 4 / 3;
+  margin-left: calc(-2 * var(--margin));
+}
+
+.esum .esum-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0 8px 8px 0;
+}
+
+.esum .esum-info {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.esum .esum-info-title {
+  font-size: var(--hs);
+  line-height: var(--hs-lh);
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.esum .esum-info-text {
+  margin-top: 4px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+  color: var(--c-text-subtlest);
+}
+
+.esum .esum-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: 1px solid var(--esum-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.esum .esum-box::before,
+.esum .esum-box::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.esum .esum-box::before {
+  backdrop-filter: blur(60px);
+}
+
+.esum .esum-box::after {
+  background: var(--card-bg);
+}
+
+.esum .esum-box-title {
+  margin: 0;
+  padding-bottom: 12px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+.esum .esum-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 0;
+}
+
+.esum .stat-title {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+  letter-spacing: var(--ls);
+}
+
+.esum .stat-display {
+  display: flex;
+  align-items: flex-end;
+  column-gap: 8px;
+  margin: 0;
+}
+
+.esum .stat-display strong {
+  font-size: var(--hs);
+  line-height: var(--hs-lh);
+  font-weight: 400;
+}
+
+.esum .stat-unit {
+  position: relative;
+  bottom: 2px;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 350;
+}
+
+.esum .esum-ctas {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px 0;
+}
+
+.esum .esum-ctas :is(strong, em) {
+  font-weight: inherit;
+  font-style: normal;
+}
+
+.esum .esum-ctas p {
+  display: contents;
+}
+
+@media (width < 480px) {
+  .esum .esum-ctas .btn {
+    width: 100%;
+  }
+}
+
+@media (width < 1024px) {
+  .esum .esum-text {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (width >= 480px) {
+  .esum {
+    --sp-xxxl: 56px;
+  }
+
+  .esum .esum-image {
+    aspect-ratio: 16 / 9;
+    max-width: 456px;
+  }
+
+  .esum .esum-image img {
+    border-radius: 0 24px 24px 0;
+  }
+
+  .esum .esum-box {
+    padding: 20px;
+    border-radius: 12px;
+  }
+}
+
+@media (width >= 768px) {
+  .esum {
+    --sp-xxxl: 72px;
+    --sp-l: 32px;
+    --gutter: 24px;
+  }
+
+  .esum .esum-image {
+    max-width: 736px;
+  }
+}
+
+@media (width >= 1024px) {
+  .esum .esum-content {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .esum .esum-image {
+    flex: none;
+    width: 50%;
+    max-width: 496px;
+    aspect-ratio: 1 / 1;
+  }
+
+  .esum .esum-info {
+    width: 464px;
+  }
+}
+
+@media (width >= 1440px) {
+  .esum {
+    --hm: 40px;
+    --hm-lh: 48px;
+    --hs: 32px;
+    --hs-lh: 40px;
+    --sp-xxxl: 88px;
+    --sp-l: 40px;
+    --gutter: 32px;
+  }
+
+  .esum > .shell {
+    gap: 40px;
+  }
+
+  .esum .esum-content {
+    gap: 198px;
+    justify-content: flex-start;
+  }
+
+  .esum .esum-stats {
+    gap: 24px;
+  }
+
+  .esum .esum-image {
+    width: 635px;
+    max-width: 704px;
+    margin-left: -69px;
+    aspect-ratio: 4 / 3;
+  }
+
+  .esum .esum-info {
+    width: 546px;
+  }
+
+  .esum .esum-box {
+    margin-top: 24px;
+    padding: 30px 24px;
+    border-radius: 20px;
+  }
+
+  .esum .esum-ctas {
+    padding: 24px 0;
+  }
+}

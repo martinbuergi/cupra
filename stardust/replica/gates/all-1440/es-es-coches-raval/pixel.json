@@ -1,0 +1,787 @@
+{
+  "a": "stardust/replica/gates/all-1440/es-es-coches-raval/origin.png",
+  "b": "stardust/replica/gates/all-1440/es-es-coches-raval/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 26284,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 767883,
+  "pct": 2.06,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/es-es-coches-raval/diff.png",
+  "masks": [
+    {
+      "yA": 2752,
+      "h": 36,
+      "yB": 2752
+    },
+    {
+      "yA": 3652,
+      "h": 36,
+      "yB": 3652
+    },
+    {
+      "yA": 4552,
+      "h": 36,
+      "yB": 4552
+    },
+    {
+      "yA": 21792,
+      "h": 116,
+      "yB": 21792
+    },
+    {
+      "yA": 22072,
+      "h": 136,
+      "yB": 22072
+    }
+  ],
+  "maskedRows": 360,
+  "textPct": 8.36,
+  "textBoxes": 112,
+  "textPixels": 326130,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.9
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0.5
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0.6
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0.2
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0.5
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 0.8
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 0
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 1.6
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 0
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 1.6
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 0
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 1.6
+    },
+    {
+      "y0": 8500,
+      "y1": 9000,
+      "pct": 0.5
+    },
+    {
+      "y0": 9000,
+      "y1": 9500,
+      "pct": 1.6
+    },
+    {
+      "y0": 9500,
+      "y1": 10000,
+      "pct": 1.9
+    },
+    {
+      "y0": 10000,
+      "y1": 10500,
+      "pct": 0.4
+    },
+    {
+      "y0": 10500,
+      "y1": 11000,
+      "pct": 0
+    },
+    {
+      "y0": 11000,
+      "y1": 11500,
+      "pct": 0
+    },
+    {
+      "y0": 11500,
+      "y1": 12000,
+      "pct": 0
+    },
+    {
+      "y0": 12000,
+      "y1": 12500,
+      "pct": 0.3
+    },
+    {
+      "y0": 12500,
+      "y1": 13000,
+      "pct": 0.7
+    },
+    {
+      "y0": 13000,
+      "y1": 13500,
+      "pct": 0.4
+    },
+    {
+      "y0": 13500,
+      "y1": 14000,
+      "pct": 0.2
+    },
+    {
+      "y0": 14000,
+      "y1": 14500,
+      "pct": 4.8
+    },
+    {
+      "y0": 14500,
+      "y1": 15000,
+      "pct": 5
+    },
+    {
+      "y0": 15000,
+      "y1": 15500,
+      "pct": 5.9
+    },
+    {
+      "y0": 15500,
+      "y1": 16000,
+      "pct": 8
+    },
+    {
+      "y0": 16000,
+      "y1": 16500,
+      "pct": 12.9
+    },
+    {
+      "y0": 16500,
+      "y1": 17000,
+      "pct": 2.3
+    },
+    {
+      "y0": 17000,
+      "y1": 17500,
+      "pct": 1.1
+    },
+    {
+      "y0": 17500,
+      "y1": 18000,
+      "pct": 1.7
+    },
+    {
+      "y0": 18000,
+      "y1": 18500,
+      "pct": 2.1
+    },
+    {
+      "y0": 18500,
+      "y1": 19000,
+      "pct": 3
+    },
+    {
+      "y0": 19000,
+      "y1": 19500,
+      "pct": 0.8
+    },
+    {
+      "y0": 19500,
+      "y1": 20000,
+      "pct": 4.3
+    },
+    {
+      "y0": 20000,
+      "y1": 20500,
+      "pct": 2.9
+    },
+    {
+      "y0": 20500,
+      "y1": 21000,
+      "pct": 12.7
+    },
+    {
+      "y0": 21000,
+      "y1": 21500,
+      "pct": 1.5
+    },
+    {
+      "y0": 21500,
+      "y1": 22000,
+      "pct": 1.7
+    },
+    {
+      "y0": 22000,
+      "y1": 22500,
+      "pct": 1
+    },
+    {
+      "y0": 22500,
+      "y1": 23000,
+      "pct": 5.8
+    },
+    {
+      "y0": 23000,
+      "y1": 23500,
+      "pct": 2.2
+    },
+    {
+      "y0": 23500,
+      "y1": 24000,
+      "pct": 1.5
+    },
+    {
+      "y0": 24000,
+      "y1": 24500,
+      "pct": 0.8
+    },
+    {
+      "y0": 24500,
+      "y1": 25000,
+      "pct": 4.7
+    },
+    {
+      "y0": 25000,
+      "y1": 25500,
+      "pct": 3.2
+    },
+    {
+      "y0": 25500,
+      "y1": 26000,
+      "pct": 2.3
+    },
+    {
+      "y0": 26000,
+      "y1": 26284,
+      "pct": 0.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.88,
+    "differingPixels": 702189,
+    "compared": {
+      "width": 1440,
+      "height": 25925,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 22927,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.9,
+        "unaligned": 0.9
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 8500,
+        "y1": 9000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 9000,
+        "y1": 9500,
+        "pct": 1.6,
+        "unaligned": 1.6
+      },
+      {
+        "y0": 9500,
+        "y1": 10000,
+        "pct": 1.9,
+        "unaligned": 1.9
+      },
+      {
+        "y0": 10000,
+        "y1": 10500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 10500,
+        "y1": 11000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 11000,
+        "y1": 11500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 11500,
+        "y1": 12000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 12000,
+        "y1": 12500,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 12500,
+        "y1": 13000,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 13000,
+        "y1": 13500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 13500,
+        "y1": 14000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 14000,
+        "y1": 14500,
+        "pct": 4.8,
+        "unaligned": 4.8
+      },
+      {
+        "y0": 14500,
+        "y1": 15000,
+        "pct": 5,
+        "unaligned": 5
+      },
+      {
+        "y0": 15000,
+        "y1": 15500,
+        "pct": 5.9,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 15500,
+        "y1": 16000,
+        "pct": 8,
+        "unaligned": 8
+      },
+      {
+        "y0": 16000,
+        "y1": 16500,
+        "pct": 12.9,
+        "unaligned": 12.9
+      },
+      {
+        "y0": 16500,
+        "y1": 17000,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 17000,
+        "y1": 17500,
+        "pct": 1.1,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 17500,
+        "y1": 18000,
+        "pct": 1.7,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 18000,
+        "y1": 18500,
+        "pct": 2.1,
+        "unaligned": 2.1
+      },
+      {
+        "y0": 18500,
+        "y1": 19000,
+        "pct": 3,
+        "unaligned": 3
+      },
+      {
+        "y0": 19000,
+        "y1": 19500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 19500,
+        "y1": 20000,
+        "pct": 4.3,
+        "unaligned": 4.3
+      },
+      {
+        "y0": 20000,
+        "y1": 20500,
+        "pct": 2.9,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 20500,
+        "y1": 21000,
+        "pct": 12.7,
+        "unaligned": 12.7
+      },
+      {
+        "y0": 21000,
+        "y1": 21500,
+        "pct": 1.5,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 21500,
+        "y1": 22000,
+        "pct": 2.2,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 22000,
+        "y1": 22500,
+        "pct": 1.3,
+        "unaligned": 1
+      },
+      {
+        "y0": 22500,
+        "y1": 23000,
+        "pct": 6,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 23000,
+        "y1": 23500,
+        "pct": 1,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 23500,
+        "y1": 24000,
+        "pct": 0.9,
+        "unaligned": 1.5
+      },
+      {
+        "y0": 24000,
+        "y1": 24500,
+        "pct": 0.7,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 24500,
+        "y1": 25000,
+        "pct": 1.5,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 25000,
+        "y1": 25500,
+        "pct": 1.5,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 25500,
+        "y1": 26000,
+        "pct": 0,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 26000,
+        "y1": 26285,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/es-es-coches-raval/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 263,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "maskReason": "self-varying rows of the frozen reference (noise floor 0.01%)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--8535ca2b--aemcoder.aem.live/es-es/coches/raval",
+    "key": {
+      "v": 3,
+      "build": "https://main--8535ca2b--aemcoder.aem.live/es-es/coches/raval",
+      "source": "https://www.cupra.com/es-es/coches/raval",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "7de365d72762493b",
+      "reference": "4b97a3d33e396a30",
+      "archetype": "ffc9a059337026f0",
+      "captures": "793393c4dffa2bdf",
+      "instruments": "0c9445ef5d3256e6",
+      "page content": "27083e2f7a15c073",
+      "shared code": "198be6973f01d740",
+      "block abt": "3f018a07c700407a",
+      "block anav": "870e8ef97069e473",
+      "block cclite": "372f605046f81c0d",
+      "block cmedia": "e75b60c73eadab37",
+      "block cwhero": "0ec095ca3a1849cf",
+      "block dims": "c161461c51c31d47",
+      "block esum": "7a5619e1dc356bb2",
+      "block hscroll": "840d01130cc2e10c",
+      "block mca": "5ebce986065f7475",
+      "block rdisc": "7aa45f6ecb097479",
+      "block scrolly": "aa1eed57f5853313",
+      "block short": "55b4b94619915c10",
+      "block specs": "88346e18cf3a45a1",
+      "block trims": "c72cf1487530858c"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 13,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 14,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 6,
+          "textNodes": 114,
+          "controls": 92,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-HIDDEN",
+            "advisory": true,
+            "n": 2,
+            "clipper": "div.anav-bar",
+            "path": "div.anav.block > div.anav-bar > span.anav-cta.anav-cta-secondary > p.button-wrapper",
+            "text": "configúralo",
+            "cutMin": 0,
+            "cutMax": 0
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.anav-bar",
+            "path": "div.anav.block > div.anav-bar > span.anav-cta.anav-cta-secondary > a.secondary",
+            "text": "configúralo",
+            "cutMin": null,
+            "cutMax": null
+          },
+          {
+            "kind": "CONTROL X-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.anav-bar",
+            "path": "div.anav.block > div.anav-bar > span.anav-cta.anav-cta-primary > a.primary",
+            "text": "ver oferta",
+            "cutMin": null,
+            "cutMax": null
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 98,
+          "controls": 95,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-11T16:59:57.792Z"
+  }
+}

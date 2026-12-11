@@ -1,0 +1,6 @@
+{
+ "en": {
+  "max": 1,
+  "reason": "source parity: the hero lede is clipped on the source too — cupra.com/en/ at 360 .cmp-car-range-hero-item__description max-height 40px overflow hidden, scrollHeight 60 vs clientHeight 40 (3rd line hidden; stardust/.work/rollout/landing/source-hero-desc-360.json, probes/landing/css-probe.mjs). The frozen origin session rendered it 401px wide (country top-bar overflow), so its line fit in two lines there."
+ }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hscroll",
+  "title": "Horizontal-scroll cards",
+  "anatomy": [
+    {
+      "part": "stage",
+      "selector": ".hscroll-stage",
+      "description": "Pinned stage; the track travels with the scroll on desktop."
+    },
+    {
+      "part": "top",
+      "selector": ".hscroll-top",
+      "description": "Title and text."
+    },
+    {
+      "part": "card",
+      "selector": ".hcard",
+      "description": "Media (poster + hover video), title, text, link button.",
+      "repeats": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "top"
+    },
+    {
+      "name": "text",
+      "type": "richtext",
+      "part": "top"
+    },
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "description": "Rows: poster image + optional mp4 link | h3, paragraph, link.",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true
+        },
+        {
+          "name": "video",
+          "type": "link"
+        },
+        {
+          "name": "title",
+          "type": "richtext",
+          "required": true
+        },
+        {
+          "name": "text",
+          "type": "richtext"
+        },
+        {
+          "name": "link",
+          "type": "link"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

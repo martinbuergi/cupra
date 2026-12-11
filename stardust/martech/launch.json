@@ -1,0 +1,7613 @@
+{
+ "url": "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/launch-2516b4adaf89.min.js",
+ "pages": 4,
+ "build": "buildInfo:{minified:!0,buildDate:\"2026-12-10T17:59:59Z\",turbineBuildDate:\"2026-06-04T21:23:22Z\",turbineVersion:\"29.1.0\"}",
+ "orgId": "F050097853468AB40A490D4C@AdobeOrg",
+ "extensions": [
+  "Adobe Analytics",
+  "Further Toolkit",
+  "Time and Scroll Event",
+  "DoubleClick Floodlight (Beta)",
+  "Core",
+  "Bing Ads UET Tag",
+  "Experience Cloud ID Service",
+  "Adobe Target v2",
+  "Adobe Target"
+ ],
+ "webSdk": null,
+ "target": {
+  "atjs": "adobe-target-v2",
+  "renderRules": [],
+  "prehiding": false
+ },
+ "dataElements": [
+  {
+   "name": "util_CUPRA_carCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_url_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_formType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_fbParams",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_SACartistWorks",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carEngineList",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.popUpDescription",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_purchaseDate",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_CUPRA_PDF_URL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_boxType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_address",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_maxPower",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carNameFromCarCode_CRM_ES",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ga4_payload",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_priceMonthly",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_rangeCalculator",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carModel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_geoDistance",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_OrdNumber",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_mainTittle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_specialOffersAuth",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_alternativeTransport",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "hash_vinNumber",
+   "type": "one_way_hash",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.linkURL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carCodeConnectivity",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerCity",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "[DEALERS] [ES] [CK] [OptanonConsent]",
+   "type": "cookie",
+   "source": "OptanonConsent",
+   "selectors": []
+  },
+  {
+   "name": "util_directCalls_pageView",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_productReferenceNumber",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixels_uVariables",
+   "type": "customCode",
+   "source": "url name",
+   "selectors": []
+  },
+  {
+   "name": "util_referrerPageView",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CUPRA_carUpholstery",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_offersConsent",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carCode_Temporary_CC",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_deposit",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_emailHash",
+   "type": "queryStringParameter",
+   "source": "email_hash",
+   "selectors": []
+  },
+  {
+   "name": "eVar_errorType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_configurationCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_deviceCheck",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_exteriorColour",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_engineType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CUPRA_buttonType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_SACartist",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_codeDealer",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carEngine",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_countryCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_satellite.launchRuleName",
+   "type": "runtimeEnvironment",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_localPageName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_iniMid",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_showSomething_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_dealerFind",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_ecoLabel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_country",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_contentDisplayed",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "extension-target-serverDomain",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.popUpType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_datalayer.eVars.products[]",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_modelDerivative",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_TMAIMG",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_videoUrl",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_videoNumber",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixels_country_agencies",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_arraycarNameURL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_virtualSection",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_orderStatus",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_formName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_dealerFindCTA",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_setInteractionFeature_IDstep",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_ownerCar_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.carYearList",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carQuote_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_7_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_itemPrice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_contactBy",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_17_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carVersion_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_downloadURL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_transmission",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_testSuccess",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_value",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_11_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_pageName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CUPRA_carOptionalFeatures",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_timeLandingPage",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_itemSelected",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_trimList",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_getNewRepeat",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_iframePageName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerDistance",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_videoTitle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_virtualSection&subSection",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.configurationID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_aemUser_mail",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.carModel",
+   "type": "javascriptVariable",
+   "source": "dynamic_dataLayer.eVars.carRafa",
+   "selectors": []
+  },
+  {
+   "name": "eVar_downpayment",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_mobileDevice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_paymentFrequency (deprecated)",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_generic",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carName_Temporary_CC",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_pageName_noParameters",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_genericComment",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_driveType_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carAge",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_starRatingSelected",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_adobe_plugins",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ga4_userData",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.accessibility",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carColor",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carModel_EG",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_applicationType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_numberOfCars",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_hier",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_currencyCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "evar_equipmentCode_CC",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_yearRegistration",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_moduleSubComponent",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "extension_target_clientCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_Cupra_language",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_language",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_params",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_formId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "server",
+   "type": "javascriptVariable",
+   "source": "window.location.hostname",
+   "selectors": []
+  },
+  {
+   "name": "eVar_downPayment",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carCode_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_attributes_price",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_vinNumber",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_gear",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_minPrice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_5_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ALL_PROPS",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_modelloPossiedi",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_buttonText",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_customLink",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_pageName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_itemCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_privacyGlass",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ALL_PIXELS",
+   "type": "customCode",
+   "source": "u",
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_12_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_CUPRA_secondaryTitle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_attributes_keyword",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_commissionNumber",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_typeVentePrivee",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_dealerName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.popUpTitle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_urlParams",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_co2Emissions",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_6_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_savedConfigurations",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixels_fbFieldValues",
+   "type": "customCode",
+   "source": "Model",
+   "selectors": []
+  },
+  {
+   "name": "util_carTrim_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_filters",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_itemType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carEmissions_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_lastPositionURLPDFType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.transactionID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_searchBox",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_moduleComponent",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "validator_AnalyticalCookies",
+   "type": "javascriptVariable",
+   "source": "dynamic_dataLayer.cmp.analytics",
+   "selectors": []
+  },
+  {
+   "name": "generic_SACmapPointChoose",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carWheels",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_pageScroll",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_3_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carPrice_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "plugin_timeBetweenEventsSeconds_ss",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_fuelType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerAddress",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_dealerPostalCode_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "cookie_SEATID",
+   "type": "cookie",
+   "source": "SEATID",
+   "selectors": []
+  },
+  {
+   "name": "eVar_market",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_socialNetwork",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_genericTime",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_popUpName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_interiorColorCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerSelected",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_cookieDomain",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carPrice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "uVariables",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_stepForm_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_vinStatus",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CUPRA_carColor",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_6levelNavigation",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_downloadBrochure_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "[DEALERS] [ES] [JS] [BRAND]",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_kmSelected",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_secondarytTitle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerSearchBox",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_keywords",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carFuel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carGear_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVars_downloadCarNameFromCarCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_powerSelector",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "cookie_carVisited",
+   "type": "cookie",
+   "source": "__a0z_carVisited",
+   "selectors": []
+  },
+  {
+   "name": "attributes_dealerPostalCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_13_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerZipCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_brochureType_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_completeDate",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_cookieDomainPeriods",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_attributes_trim",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_motor",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carTraction",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_step",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_productPrice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_virtualUrl",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_subscriptionPlanMonths",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "plugin_timeBetweenEventsSeconds",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carAcceleration",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_priceFinance",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_aemUser",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_taxRate_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_ID_setForm_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ALL_eVar_number_abstractions",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_appStepCTAId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carEquipment",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_consentSEATID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_fuelList",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_answer",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carEngine_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_numQuestion",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_stepForm",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_searchResults",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_genericItemListOne",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_productTotals",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_fuel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_marketingCloudId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_ageMileage_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_fullHour",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_digitalElement",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_language",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "[DEALERS] [ES] [JS] [DOMAINS]",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_dealerAddress_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carNameList",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "cookie_lastVisitDate",
+   "type": "cookie",
+   "source": "__a0z_daysLastVisit_s",
+   "selectors": []
+  },
+  {
+   "name": "eVar_equipmentCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_formID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_subscriptionPrice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_elementName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_priceSubscription",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_priceColour",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CUPRA_eventName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_pickUpTime",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_gammaInteresse",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixels-2",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carTires",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_timeOnSite_visit_seconds",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_textQuestion",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_exteriorColorName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixels_accessToken",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixels_ESdealerWebsites",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_spotId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_eventName_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.carKmList",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "__facebookParams",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_SSLtrackingServer",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_postalCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_glossary",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_personalDataAuth",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_experience",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_Tittle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CUPRA_carOptionals",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_keyword",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_dealerButtonType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_dealerCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_applicationName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_filterType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.carType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_lastPositionURLPDF",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carName_from_3position_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dropOffDate",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_searchItem",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_0_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_label_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_reason",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CRM_carCode_to_TMA_ES",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_currency",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_2_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_name",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_clientIdentifier",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ALL_PIXELS_DEV",
+   "type": "customCode",
+   "source": "u",
+   "selectors": []
+  },
+  {
+   "name": "eVar_mobileModel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ECID",
+   "type": "ecid",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixel_categories",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_itemName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_eCarePrice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_pageName_modularCC",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CUPRA_region",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_attributes",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_zipCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_floating",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_eventName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_brakeSystem",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_partExchange",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_CTAType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_CUPRA_link_URL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_totalPrice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "prop_newRepeat",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_kindOfWork",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "[DEALERS] [ES] [CK] [Lanzar Pixels]",
+   "type": "cookie",
+   "source": "dealers_lp",
+   "selectors": []
+  },
+  {
+   "name": "localStorage_userLastCarVisited",
+   "type": "localStorage",
+   "source": "userLastCarVisited",
+   "selectors": []
+  },
+  {
+   "name": "eVar_CTALabel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_numResults",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_daySelected",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CUPRA_carName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_equipmentFilter",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "ALL_EVARS",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_floattingAction",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_release",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_genericDate",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_2levelNavigation",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_testName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_alternativeDate",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_CUPRA_mainTittle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "video_Action&Average",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_cookieNameEC",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_satellite.property.name",
+   "type": "runtimeEnvironment",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_9_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_userLastConversion",
+   "type": "localStorage",
+   "source": "userLastConversion",
+   "selectors": []
+  },
+  {
+   "name": "eVar_userLogged",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_videoURL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_rangeCarModel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_market",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_colorName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_10_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixels_dealerWebsites",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carNameFromCarCode_TMAIMG",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_CUPRA_carUpholstery",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerPostalCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_itemID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_applicationStep",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_resultsfound_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_3levelNavigation",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_CUPRA_carColor",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixels_casaSEAT",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_equipment",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_ID_DownloadBrochure_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_wheelType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_ratioSuccess",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "product_list_CUPRA_prebooking",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_sessionID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pixels_spain",
+   "type": "customCode",
+   "source": "Page Load",
+   "selectors": []
+  },
+  {
+   "name": "generic_dealerFindQuickButtons",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_filteredBy",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_ marketingCloudId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_configuratorCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_saleStatus",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_pdfUrl",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_lastSeatVisit",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_equipmentCodeDefault",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_downloadType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_brochurePdf",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "extension_target_organizationID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_totalSuccess",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_paymentFrequencyAmount (deprecated)",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_location",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_paymentType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_14_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "validator_PersonalisationCookies",
+   "type": "javascriptVariable",
+   "source": "dynamic_dataLayer.cmp.personalization",
+   "selectors": []
+  },
+  {
+   "name": "eVar_starRating",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_keyWords",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "_CMP_init",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "[DEALERS] [ES] [JS] [DEALER]",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_trackingServer",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_selectedDealer",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Clear_Track",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_distance",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_linkHref_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_genericItemListTwo",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_paymentMonths_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_buttonType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_moduleViewed",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_province",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_userID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_result_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_contractDuration",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_month",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_engine",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_co2Consume",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_mileage",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_interiorColorName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_contactBy_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_fuelType_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.city",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_hourSelected",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_videoAction",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carColour",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_calculateSavings",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_annualMileage_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carGear",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "target_domainProperty",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carYear",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dayMonth",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_modelPosition",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_upholsteryCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_keyWord",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_downloadName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dropOffTime",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_customerType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_genericTwo",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_title",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_totalTime",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carSeating",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_brochureTitle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_4_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_searchType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_eCare",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_shippingAdress",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_18_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_priceSelector",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_exteriorColorList",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_timeSpent",
+   "type": "sessionStorage",
+   "source": "timeSpentOnSite",
+   "selectors": []
+  },
+  {
+   "name": "eVar_carStock",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_year",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_market_Temporary_CC",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_errorText",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_ featureType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "extension-target-clientCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_userIdentifier",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_modelloInteresse",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_eventName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_productTitle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_SACcity",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_status",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "product_list_CUPRA_webshop",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "extension-target-organizationID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_searchBox_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_gearList",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_nameVentePrivee",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_configuratorCode (deprecated)",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_monthFinance",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_internalCampaignID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_paymentFrequency",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.carTractionList",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_ featureName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_driverType_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_leasingPlan",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_lifeInsurance",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_compareTool",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_kpiForm",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carNameFromCarCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerBrand",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_financialProduct",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_CUPRA_carOptionals",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_mainTittle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_oneTrustDomains",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "function_callCampaign",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_linkHref",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_battery",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_dealerCity",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_newRepeat",
+   "type": "visitorBehavior",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_videoTitle",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_videoAverage",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_wheelsType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carName_CRM_ES",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_results",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_result",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_result",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerTID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_packCodes",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_videoDescription",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_pageView_visit",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_lastPageBeforeConversion",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_originalPrice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealer",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_buttonPosition",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_URL",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_model",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_1levelNavigation",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_typeOfPage",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carModel_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carCode_CRM_to_TMA_ES",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_referrer",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_keywords",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_16_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_replacementCar",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_globalPageName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carPrice_Temporary_CC",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_servicePlan",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_productCurrency",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_1_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_channel_StockLocator",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_virtualURL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_URL",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_mobileBrand",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_exteriorColor_Temporary_CC",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "product_ElectricSubscription",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_linkName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_videoInteraction",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carCapacity",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "__tiktokParams",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_userDeposit_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carResults_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_offerType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_vinCheck",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_channel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_maxPrice",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_applicationOrigin",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "sessionStorage_pageViewed",
+   "type": "sessionStorage",
+   "source": "com.adobe.reactor.core.visitorTracking.pagesViewed",
+   "selectors": []
+  },
+  {
+   "name": "eVar_videoName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_paymentFrequencyAmount",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_errorDescription",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_nameDay",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "s._pltLoadTime",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_exteriorColor",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carVersion",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_configurationCode (deprecated)",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_buttonLabel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_itemsSelected",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_itemTypeSelected",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_countdownVentePrivee",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carTransmission",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_dealerName_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carDrive",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_other",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_hier_Temporary_CC",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerKVPSCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_timeStamp",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_15_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_equipmentName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_searchType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_virtualPageName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carCompare2",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "prop_timestamp",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carName_From_URL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_city",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_landingPage",
+   "type": "visitorBehavior",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_optionSelected&optionSelectedCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "generic_socialNetwork",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "validator_MarketingCookies",
+   "type": "javascriptVariable",
+   "source": "dynamic_dataLayer.cmp.marketing",
+   "selectors": []
+  },
+  {
+   "name": "attributes_filter",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_upholstery",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_region",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "userEmailAddress",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.interactionElements",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_formID_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_subscriptionPlanKM",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_actionType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_domainInfo",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.genericTimeInSeconds",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_motor",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carCompare1",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_CUPRA_carWheels",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_attributes_carModel",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_annualLimitKm",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_geolocAuth",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "dynamic_dataLayer.eVars.zipCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_retailCashPrice_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerAdress",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_trackingNumber",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_accessoryCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "track_variables",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "[DEALERS] [ES] [Marketing Enabled]",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carTransmission_Iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_numbers",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_aemUser_userId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dayWeek",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_fullPayment",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_trim",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_quantity",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_voucherCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_cuoteSelector ",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_region_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_gammaPossiedi",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_modelYear",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_download_position_8_iframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_togetherWeAreBetter",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "evar_localPageName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_NO_oneTrustDomains",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_acceptCookies",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_liveViewers",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carInclus",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_ItemType_categorySection_CUPRA_Webshop",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_updateDataCupraId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carNameCommercialOffer",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_productType",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_dealerName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_isIframe",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_exteriorColorCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_carTrim",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_carCode",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_videoDescripcion",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "util_gclid",
+   "type": "queryStringParameter",
+   "source": "gclid",
+   "selectors": []
+  },
+  {
+   "name": "util_ItemDetails_CUPRA_Webshop",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_sunroof",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_release",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_finalVideo",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "product_CUPRA_webshop",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_componentID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "[DEALERS] [ES] [OptanonActiveGroups]",
+   "type": "javascriptVariable",
+   "source": "OptanonActiveGroups",
+   "selectors": []
+  },
+  {
+   "name": "util_tpe",
+   "type": "queryStringParameter",
+   "source": "tpe",
+   "selectors": []
+  },
+  {
+   "name": "util_host",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_seatID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_voucherID",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_section",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "attributes_chasis",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "eVar_optinStatus",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "RL019d5d235a73478e982246527cf49c7b",
+   "name": "MC - DC - SEAT - ES - SolicitaloOnline - Click - PIXEL - GTAG",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "/compra-tu-seat/my-renting.html"
+   ],
+   "selectors": [
+    "#heroproduct_copy_primaryctalabel"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC4c20f074d74c4228a58cfdcb5f8d420a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.seat.es"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL02920a34716d46249f2a87d919e034e8",
+   "name": "NA - DC - SEAT - ALL - Set Virtual Page - Summary - Listener",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1f5e1c93a7954a4d9ecebb1104a09703-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL033a75f063344987862f23e02040f95c",
+   "name": "MC - DC - SEAT - ALL - New Form - Last Step - Test Drive - 3PT",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCf221f7a7a61649fd8c4d89d1a182a988-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL03cb0d80989c473aa6a887ebd99f0a17",
+   "name": "AC - DC - ALL - ALL - stockLocator resultPageLoaded - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCa3952bdb2481456e9df9db5dd363f785-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCeec2e3ad33e04a1bb120cec0611a2724-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0431bbfb660e4aeaab69057a8b8312c7",
+   "name": "AC - DC - ALL - ALL - Event - Floatting Mobile",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL04dad5469a6a4b81a56b0330f63ff129",
+   "name": "MC - DC - CASA SEAT - ES -  newForm - /es/showroom - Pixels - GTAG",
+   "events": [
+    "directCall",
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "valueComparison",
+    "path"
+   ],
+   "paths": [
+    "\\\\/es\\\\/showroom\\\\/cupra"
+   ],
+   "selectors": [
+    "body > div.container-body > div:nth-child(2) > div:nth-child(6) > div > div > div > div.container-fluid > div > div > form > div.dynamic-form-fields.newBookTestDrive > div > div > div > div > div > div > div:nth-child(2) > div > div > div.options > button"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC6baf09cdd1b84bb4be540e3d9bf233bf-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL05cf386ac18c439ab575ac148e847faf",
+   "name": "AC - DC - ALL - ALL - fire60sec",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL086bb7c3254743d78c1ba49949c9b8b9",
+   "name": "AC - DC - ALL - ALL - Event - PDF Download",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC0be10c3e68434e6d9347fd670bcdf395-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL087f708058bf4c26a636bca35a433899",
+   "name": "AC - DC - ALL - ALL - pageView",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL08a76bd983f044c282c1242b6393cee0",
+   "name": "NA - PLR - ALL - ALL - iFrame Listener",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC88b10fbf46b74fad8802369c61e68a5c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL090539b32e1041edb87cf97e1d0102aa",
+   "name": "AC - DC - SEAT - ALL - Social Network Interaction",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0a4ebd2bcdca4a6896ad40d378861107",
+   "name": "MC - PLR - CUPRA - ES - /especialistas-cupra - PIXELS - GTAG",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es\\\\/especialistas-cupra(\\\\/.*)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC64b52f15d30b43efabf50e1969a25481-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0aeb6cf9e5314387a60c375445252e9e",
+   "name": "MC - DC - CASA-SEAT - ES - newForm lastStep /coworking - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison",
+    "pathAndQuerystring"
+   ],
+   "paths": [
+    "/coworking"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCedee967e7c304419859eb50a1f1b42e6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0e418fd0a36e4ecb8dafa452b038011e",
+   "name": "AC - DC - SEAT - ALL - New Form - Last Step - Garage Appointment",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC38776bd42663473e88a38c04d40a150e-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC7a2d184044b94ce4a914695d63e61bfd-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0e6664979a564896beaf5fad114917fc",
+   "name": "MC - EBR - CUPRA - ES - /city-garage-madrid - externalLink",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCdc86dda8adc646a09a933cf9c806ab3b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0eb2132d84624ef392c87e049ba51720",
+   "name": "MC - PLR - SEAT - ES - /contacto/pruebas-de-coches - PIXELS",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/contacto/pruebas-de-coches(\\\\.html)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC9621937269fc4a9195a9164db896fc40-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.seat.es"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0ef61065997f488c9059c4a450f0791c",
+   "name": "AC - DC - SEAT - ALL - New Form - Last Step - Contact Us",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCcd7cd350c1854b9d854beb231ca3f552-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC9af1eb6d22ac42f09fc9a0748bd768c3-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL112cf323530f406fae8368466f75e68b",
+   "name": "MC - DC - SEAT - ES - newForm lastStep testDrive /contacto/pruebas-de-coches-modelo-oculto - Pixels ",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/contacto/pruebas-de-coches-modelo-oculto"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC7881ceaefbed48988ebb729876d8366c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1153c4dfc509431d87aafed52e895be1",
+   "name": "AC - DC - ALL - ALL - fire120sec - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC65576e1aba754a1fa79029c40ea47a9c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL116ac2353d30470587d2604de9291168",
+   "name": "AC - EBR - ALL - ALL - Download PDF Links - GA4 Event",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC93a2dad0c69744c59921f5a2349e69dc-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC5e8a48707ba04ba2a65d8bfd8ea0197c-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC19b109a8a40c4a4a8253455e1529ae0e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1201a100317a4dfc8ce08dfc73503fff",
+   "name": "MC - PLR - SEAT - ES - SEAT IBIZA - Thank u Page - PIXELS",
+   "events": [
+    "click",
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/ofertas/coches-nuevos/nuevo-ibiza-5-puertas.html"
+   ],
+   "selectors": [
+    "button.btn.btn-standard.btn-continue.btn-outline-orange.submit"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCcf3097e2c9d649bbbe804fb9906dc49d-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1b28460db23a444182a8048f22def117-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCd6afd1c1ad73469da424462cacd0ad2e-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC765c7140a89742609307aa5d2da8ea38-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC8620fa98a8964ec58283010ddcd5dce9-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC27e1d479851342cdafa9806f96481c24-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ads-engagement.presage.io",
+    "secure.adnxs.com",
+    "www3.smartadserver.com",
+    "p1.zemanta.com",
+    "px.sunmedia.tv",
+    "creativecdn.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL16eeb07ed0334fce9e3843bd4b439ee7",
+   "name": "MC - DC - SEAT - ES - setState /coches/gama-suv - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/coches/gama-suv"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC84de2804109f4a52887f8d98917222a4-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1754b952ef084b3193f88d8c8dd810dc",
+   "name": "AC - PLR - ALL - ALL - 10 Page Views",
+   "events": [
+    "dataElementChange",
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "pageViews"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC17bdfb3b33a64221b36191c94ad67b7f-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC38f48289019d4b8ea32bd7dccee7bb6c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1773189faebd4501a485c2b5ea6ff13b",
+   "name": "AC - DC - ALL - ALL - pageViewProduct / prodView - Shopping Cart View",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCfa84466ce92842bb943a0f138ae17ff6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL18c578fde4d64efa80ab4014ccf8ef7d",
+   "name": "AC - DC - ALL - ALL - scAdd - Shopping Cart Add",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC4c7d16e8ed2c4eb491716805d820f1c4-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1a99189b42344d368bcd4d8284624b7f",
+   "name": "AC - DC - ALL - ALL - Interaction - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC67def6d01a0a4d4cad1a11981ef18467-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1c28bd6f6be746a388786cfd2f608c88",
+   "name": "AC - DC - SEAT - ALL - FAQ - Category Selected",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC596b373b2a1c44dabdeda80b91f351ac-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1f015e42f907402f99e0338d98f68bf3",
+   "name": "NA - PLR - ALL - Not ALL - Google GTAG Consent Mode Init V2",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1f1a9de2edaa4b96a35e56729ffdb4b9",
+   "name": "MC - PLR - CUPRA - ES - /ofertas - PIXELS - GTAG",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es\\\\/(.*\\\\/)?ofertas(\\\\/.*)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCafc7c184078241549a41a6b82db0fd57-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.cupraofficial.es"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1fcf4e8b08b44177bb7c18c7e046217f",
+   "name": "MC - DC - CUPRA - ES - Interaction|internalLink /city-garage-madrid - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCd1760bc3a8984c81952233f1c98737b7-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2162548eae75423897e82ef37843ceeb",
+   "name": "MC - PLR - SEAT - ES - /coches/leon-5-puertas/modelo - PIXELS",
+   "events": [
+    "windowLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/coches/leon-5-puertas/modelo(\\\\.html)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCf81807d649ec4d28b645fd688c5a6b3e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "secure.adnxs.com",
+    "track.adform.net",
+    "pubads.g.doubleclick.net",
+    "tracking.lqm.io",
+    "s.richmediastudio.com",
+    "a.tribalfusion.com",
+    "pixels.dsp.theadtech.com",
+    "acuityplatform.com",
+    "insight.adsrvr.org",
+    "www.amazon.com",
+    "www.seat.es",
+    "sp.analytics.yahoo.com",
+    "ad.doubleclick.net",
+    "trc.taboola.com",
+    "creativecdn.com",
+    "www.sm0rjfl.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL22ca9e6fe7cb457183c94f759d5e1765",
+   "name": "AC - DC - ALL - ALL - fire30sec",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL23bb8d6702ea422997dec23ea8a39ef3",
+   "name": "AC - PLR - ALL - SEAT & CUPRA - Adobe Target 2.X - Load",
+   "events": [
+    "dataElementChange",
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL24b5028261cf45d9b4a5b965d057ca3f",
+   "name": "MC - DC - CUPRA - ALL - newForm lastStep commercialOffer - Pixels (Will be deprecated)",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC3569935f5e5e4d529a20309f5f36acaf-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "insight.adsrvr.org",
+    "tbl.tradedoubler.com",
+    "secure.adnxs.com",
+    "ad.doubleclick.net",
+    "ads-engagement.presage.io",
+    "track.cpmktg.com",
+    "t.teads.tv",
+    "trc.taboola.com",
+    "cnv.event.prod.bidr.io",
+    "pubads.g.doubleclick.net",
+    "a.tribalfusion.com",
+    "www.sm0rjfl.com",
+    "sp.analytics.yahoo.com",
+    "creativecdn.com",
+    "c.amazon-adsystem.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL26a67fb287a7452ea9cd78efa1be92ac",
+   "name": "MC - DC - SEAT - ES - New Form - Last Step - Keep Me Informed - 3PT PIXELS - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe6aac25ec35f4d3aa8d0d4ca3a0aa46e-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe806da17c8ba4681b24bc4e524561749-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL26f2e6d5f53847068db1434c1308269e",
+   "name": "AC - DC - ALL - ALL - appStep NN - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC187914b4f01c452298a6ce3bbcde812b-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCcb74775a7c81406da39977c8b288f6b5-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1dea9ee84fdb4e86a7470b439e219d47-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCfa8f6c1a6890476988d760f3864f9a71-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL27f6d508a7394b1184f50e5404fcdb0e",
+   "name": "MC - DC - SEAT - ES - Dealers - New Form - Last Step - Test Drive - Pixel - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCec65945b23b64de0aff4959aaf7920ed-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.seat.es",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL28074b7880374d889318841806a6e782",
+   "name": "AC - DC - SEAT - ES - New Form - Last Step - Smart Digital",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC7fe64a56d6834874819bc4244d1f3f36-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL28382f7d964b498b95f25db6d9d70a8e",
+   "name": "MC - PLR - SEAT - ES - /red-de-concesionarios-seat - PIXELS",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/red-de-concesionarios-seat(\\\\.html)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC28314d04c263487eb995f6dbe72d630d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.seat.es"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2b7f2419ef904b20b75773fc838a8093",
+   "name": "AC - DC - Not All - ALL - Event - Carousel Interaction",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2bee3a1566c54d6cb9a4e60c404c3dc7",
+   "name": "MC - PLR - CUPRA - ES - /cupra-connect - PIXELS - GTAG",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es\\\\/.*cupra-connect.*"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCed6d73a84c43487b8eacb3d5f18bb940-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2df7cb9311c1423da57a7e096d3d7f36",
+   "name": "NA - PLR - TOP - 01 - cupra.com/es-es - OneTrust Script",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2ec5544550d74b3ea6448887abf6523e",
+   "name": "NA - PLR - TOP - 01 - SEAT - ES - OneTrust Script",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2ef672e7539343f3b8ebbd091ab0862e",
+   "name": "[DEALERS] [ES] [LL- MC Change] [MC-Dominios Dealers] PIXELS - Pagina Vista  (GAds pageView - GAds traffic -doubleclick - FB)",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "maxFrequency"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL2ff2683ed4c5467090681918093afabf",
+   "name": "[DEALERS] [ES] [LL] [Dominios Dealers] PIXELS DICTIONARY",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3086616d95734ce7bd888639fe00c7d5",
+   "name": "MC - DC - SEAT - ES - Dealers - New Form - Last Step - Contact - Pixel - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC8b89b8fb6f2a42a2935cdffd972006b9-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.seat.es",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL308fa059c53f4c90bfed9564a0c4c637",
+   "name": "AC - DC - ALL - ALL - purchase - Shopping Cart Purchase",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC5b117d41da4044a684a75fcec0b3e052-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL30a6342ec06048bfaa98816bcff6412c",
+   "name": "AC - DC - SEAT - ALL - New Form - Last Step - Information Request",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC0fd8de713ad34bf5a22e7c11c66e75d9-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL32193a1db96a4aeaab2d708874072302",
+   "name": "AC - DC - ALL - ALL - newForm lastStep",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCcf32256c225a44a9bebc7c789d0ee058-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL330db264a6c24102ac6e7a506d839392",
+   "name": "AC - DC - Not All - ALL - Event - Click Video Player",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC0d6fea7af7ce493d89ac34c75448365a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL33a9c8d3770142d7b125acba27711c76",
+   "name": "AC - DC - ALL - ALL - appStepFinal - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC23dd042404774924b7a28515ed277287-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCd7f489850dfa4819a3e00a568efc08cf-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCadd0b8c4013f43d186afc04253b8a113-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCf083afc3311c44728d6545abb5071daa-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL362fa56c11a84a7387f03ea69ee4ecea",
+   "name": "MC - DC - SEAT - ES - setState /posventa/accesorios - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/posventa/accesorios"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC8bf814484dcb48a185d7a4ff55580041-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL36484488b1cd4d2f95784581dcd2d13a",
+   "name": "MC - DC - CUPRA - ES - dealerFind dealerFind-click - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison",
+    "path"
+   ],
+   "paths": [
+    "/es-es"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC824b34bad44b487a9a86c29f5f78ca80-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3766c7ef61b1451eab37ba4605e093f0",
+   "name": "MC - DC - CUPRA - ES - appStepFinal - Pixels ",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "/es-es"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC15264a121d2946409da37f06594bfe02-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "insight.adsrvr.org",
+    "secure.adnxs.com",
+    "ad.doubleclick.net",
+    "ads-engagement.presage.io",
+    "track.cpmktg.com",
+    "t.teads.tv",
+    "trc.taboola.com",
+    "cnv.event.prod.bidr.io",
+    "pubads.g.doubleclick.net",
+    "a.tribalfusion.com",
+    "www.sm0rjfl.com",
+    "sp.analytics.yahoo.com",
+    "creativecdn.com",
+    "tbl.tradedoubler.com",
+    "c.amazon-adsystem.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL38e0ec04ae3a472d8aa8388b40e51b29",
+   "name": "AC - DC - ALL - ALL - Stock Locator - Pre Filter Selector",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC6ecd999027bd49f890cc74370d28c405-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3a1033470a0a4e519492c4a67d552252",
+   "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - Pixels (will be deprecated)",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC9cfce58d31b4467093a37fffbd8cbd56-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "p1.zemanta.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3b98c34b3e1745b086dadeeb9f0a0f95",
+   "name": "MC - EBR - CUPRA - ES - City Garage - Click Reservar - Pixels - GTAG",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "/es-es"
+   ],
+   "selectors": [
+    "#btn-validate"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC66ee5788167041e7a36cb5d5bd062856-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.cupraofficial.es"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3b9b92d36ce84643b6e9f3207df9c892",
+   "name": "AC - DC - ALL - ALL - externalLink",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL3ca54eb1e21d4e9686afaa44a4312431",
+   "name": "MC - PLR - CUPRA - ES - /cupra-business - PIXELS",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es\\\\/(?:.*\\\\/)?cupra-business.*"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC3e41c9e501184d8485c977832e29575e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL402cb904df134ae79225913408c877c1",
+   "name": "AC - DC - ALL - ALL - Error Form",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCbcc8cc939b8042b68b81de8d3adfab43-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4217c9a312de4fc9b63e6e519b83e87e",
+   "name": "MC - PLR - SEAT - ES - CASA SEAT - All Pages - ES - PIXEL - GTAG",
+   "events": [
+    "dataElementChange",
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC5e339968c4ea47708bbbdb4a127ddb9e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com",
+    "window.data"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL438076b757c64275b49bf079c8b9b67f",
+   "name": "MC - EBR - CUPRA - ES - Brochure PDF click - pixels - GTAG",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es"
+   ],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC9d4c15898b654fbd810336e55c0af149-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.cupraofficial.es"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL43e54ecb70d444a2bd27eccc76e2d893",
+   "name": "AC - DC - SEAT - ALL - FAQ - Question Disliked",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC705b222d8bbf4d1a8675ab7e3f9cb055-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL453a584ada1643e4a77a4045a98166e7",
+   "name": "MC - PLR - SEAT - ES - /red-de-concesionarios-seat - Pixels",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "red-de-concesionarios-seat"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL48a911b686af45c7af28ae19552f5026",
+   "name": "AC - DC - ALL - ALL - scCheckout - Shopping Cart Checkout",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC660bf76d35734a02b95dd14f0178dac2-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL48fd0962eee04da2b17423243d9066b7",
+   "name": "MC - PLR - SEAT - ES -  SEAT ARONA - Thank u Page - PIXELS",
+   "events": [
+    "click",
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/ofertas/coches-nuevos/arona.html"
+   ],
+   "selectors": [
+    "button.btn.btn-standard.btn-continue.btn-outline-orange.submit"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC2953030a4c2647c9bf4e42b7b8a01d4c-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCecaff2f6593d46af8f9eb706b6779d3a-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC602f63f916e74ddc94af0f451190cd61-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe343800ff77c4426bd63f1c6cc9f188f-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe201f86421c047578b8168394ef3383f-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCa2f5b7fda4c94097a3cb9dc99aac7b64-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "ads-engagement.presage.io",
+    "secure.adnxs.com",
+    "www3.smartadserver.com",
+    "p1.zemanta.com",
+    "px.sunmedia.tv",
+    "creativecdn.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL49fc1763bb73401f89ce27671ca520e0",
+   "name": "AC - DC - ALL - ALL - stockLocator productPageLoaded - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCb2698c66dfd14ff3a6c89e10434f1095-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC49cd7881000c4d3a9e2d4279a58b5f80-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4b90bafb3b0d41d39d189e7c15f0b9de",
+   "name": "AC - DC - ALL - ALL - New Form - Step_1 - ALL FORMS",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC36534b9b37fc4d06914b58e6c8955c72-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL4f9ee691bf0042919983fc6de28d72ea",
+   "name": "AC - PLR - CUPRA - ES - Landing Ofertas - GA4 Event",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "\\\\/es-es\\\\/coches\\\\/gama-cupra\\\\/.*\\\\/oferta"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC30c2840db7b3448c91a171b689c26447-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL51c6c17385d2444485cb7a7abe9d8e13",
+   "name": "MC - DC - SEAT - ES - appStepFinal - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC7c4121094f0b4541a8b0760016491194-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "p1.zemanta.com",
+    "sp.analytics.yahoo.com",
+    "secure.adnxs.com",
+    "cnv.event.prod.bidr.io",
+    "ad.doubleclick.net",
+    "a.tribalfusion.com",
+    "www.sm0rjfl.com",
+    "creativecdn.com",
+    "madzdigital.uinterbox.com",
+    "tbl.tradedoubler.com",
+    "ads-engagement.presage.io",
+    "insight.adsrvr.org",
+    "c.amazon-adsystem.com",
+    "pubads.g.doubleclick.net",
+    "track.adform.net",
+    "s.richmediastudio.com",
+    "acuityplatform.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL51f3de693a044395861a448371ad5236",
+   "name": "MC - DC - SEAT - ES - newForm formMultiStep_lastStep commercialOffer - Pixels (Will be deprecated)",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC0df2d14afedb4c019e031701b1a6b97c-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC57cb77b8ce0743659c9724e214b12753-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "p1.zemanta.com",
+    "insight.adsrvr.org"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5379f68539bf43c1a8f2760b27a6f612",
+   "name": "MC - DC - SEAT - ES - SetForm - KMI - Movilidad Urbana - Pixels - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "/formulario/kmi-movilidad-urbana.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC337292279f6e4e9aaba699bad9e05020-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL55a03baf2856482dabf198e3aca96d39",
+   "name": "AC - DC - ALL - ALL - Event - Definition Selected",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL55de27dbe83549da9ddb1bcec6501f71",
+   "name": "MC - PLR - SEAT - ES - /posventa/servicios/seat-connect/renovacion-seat-connect - PIXELS",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/posventa/servicios/seat-connect/renovacion-seat-connect"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC31f56c4a8d234786b4a134801b7b79c8-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL55ebe011ea624263bbaf60e3707c2f9a",
+   "name": "NA - PLR - ALL - ES - One Trust CSS Banner Styles",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCbd65e63c459944bc8a3ae979c4c64bb4-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL57b6532c8a394c25962a6f8ccb935063",
+   "name": "MC - EBR - REDCUPRA - ES  - Pide oferta 1 de 2 -  Pixels - GTAG ",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [
+    "a.four-features-cta.cta-primary.cta-squared.cta-dark"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC3827a3e5e05344518fb7387d17aa4a4e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL584522c52f8a48d7aadfd98eae3848c8",
+   "name": "MC - DC - SEAT - ALL - externalLink - pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCd47c7aa96bc14117b5ca8c19679089ca-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5996cdbeb89942c2b42992c15c0c6383",
+   "name": "AC - DC - ALL - ALL - Dealer Find - Step 1 - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC96b427206cac465ba132a927b1d46ab4-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1e31b779590142738d8503365488378b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5aa1718e9ead4e73aee904a2b5b3a31d",
+   "name": "NA - PLR - ALL - ALL - Trigger moduleVisible",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC43221afd84fc4a618ce1e296912d60a7-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5d868bb0df114ffeba2954acc33716eb",
+   "name": "MC - DC - SEAT - ES - CC Start (appStep2) - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCfaa06ce7053b4b74960f7e99998a36e8-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5dd2b9d547e4424898701c2ebdb32fbf",
+   "name": "MC - PLR - CUPRA - ES - AdWords Script - City Garage - GTAG",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5e01bc21bd5c47b883d7399eb9bb475b",
+   "name": "AC - PLR - SEAT- ES - Landing Ofertas - GA4 Event",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode",
+    "path"
+   ],
+   "paths": [
+    "\\\\/ofertas\\\\/.*"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC2253656487da48f5bda6b12e9f59c56b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL610703e1cbb44542ae2aa3f503844f80",
+   "name": "NA - PLR - LOAD - 10 - ALL - ALL - Scripts Load",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCf3f700cce73547b882c84b635a28e57c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL620efb3a6c7246cfadef29645e2be51e",
+   "name": "[DEALERS] [ES] [LL] [Dominios Dealers] Carga GTAG - gTagAdsGAds",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "maxFrequency"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL63d166a338df4e25809063f69f220670",
+   "name": "MC - EBR - SEAT - ES - SEAT Dealers - 120 seconds - Pixel - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCb65c1f5ea4644dba8fa94267c6a53b65-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.seat.es",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6535ed42349047178851c80e8671dd20",
+   "name": "[DEALERS] [ES] [LL - MC Change] [MC-Dominios Dealers] PIXELS - Pagina Vista (Espec\\xedficos)  (GAds pageView - GAds traffic -FB)",
+   "events": [
+    "libraryLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "maxFrequency"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6604b4203adb4602b4f832ec63813bc4",
+   "name": "MC - PLR - SEAT - ES - CASA SEAT - All Pages - Pixels - 3PT",
+   "events": [
+    "dataElementChange",
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL665a9ed646d64a95a97f08a8077cb697",
+   "name": "NA - PLR - TOP - 01 - CUPRA|SEAT - ES - Scripts",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL669abf96d7374101b2d45a6f5bd56531",
+   "name": "AC - DC - CUPRA - ALL - Picker Interaction - Exterior",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1bb427f4bfd249768ec6734679a92896-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL67601ef4542f4e7b997d2bd08c5ce0eb",
+   "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - /ofertas/coches-nuevos - Pixels (will be deprecated)",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode",
+    "valueComparison",
+    "path"
+   ],
+   "paths": [
+    "\\\\/ofertas\\\\/coches-nuevos\\\\/arona",
+    "\\\\/ofertas\\\\/coches-nuevos\\\\/ibiza",
+    "\\\\/ofertas\\\\/coches-nuevos\\\\/leon",
+    "\\\\/ofertas\\\\/coches-nuevos\\\\/ateca",
+    "\\\\/ofertas\\\\/coches-nuevos\\\\/tarraco"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1169abab02ab4ffd815a53bd3f6846f0-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "p1.zemanta.com",
+    "c.amazon-adsystem.com",
+    "aax-eu.amazon-adsystem.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL694e23dcce8d45b1b03991eccecc0bba",
+   "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - /ofertas/coches-nuevos/tarraco - Pixels (will be deprecated)",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "^/ofertas/coches-nuevos/tarraco(\\\\.html)?"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC5366904582cc4d51a48c84d6e8f5f7d3-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC31d5415103b2433380390cf5481f1a06-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "secure.adnxs.com",
+    "ads-engagement.presage.io",
+    "pubads.g.doubleclick.net",
+    "www3.smartadserver.com",
+    "px.sunmedia.tv",
+    "sp.analytics.yahoo.com",
+    "ad.doubleclick.net",
+    "trc.taboola.com",
+    "creativecdn.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6a095dd586b64b09a6b7af5464d8f9cd",
+   "name": "MC - DC - CUPRA - ES - newForm lastStep /city-garage-madrid/* - pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/es-es/city-garage-madrid/test-drive",
+    "/es-es/city-garage-madrid/coworking"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCdf16fcd41f9348a1b7941e694880fb76-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6ca55728b83a427aa4643098ed509aec",
+   "name": "MC - PLR - SEAT - ES - CASA SEAT - All Pages - Bing Ads - Pixels",
+   "events": [
+    "dataElementChange",
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode",
+    "path"
+   ],
+   "paths": [
+    "/*"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL6dac62653cb042e0a614659b27923041",
+   "name": "NA - PLR - SEAT - ES - OneTrust Script - seat-cupra-mediacenter.es",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL711938f8101a4cd1aee44253835bd5b8",
+   "name": "NA - PLR - TOP - 02 - ALL - ALL - OneTrust Script JS OptanonWrapper - CMP",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0002",
+    "C0003",
+    "C0004"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL724ca71663614a9485a46af1add7dc5f",
+   "name": "MC - PLR - CUPRA - ES - All Pages - PIXELS",
+   "events": [
+    "dataElementChange",
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "maxFrequency",
+    "path"
+   ],
+   "paths": [
+    "/es-es"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC48e11e9d5ad748e391ff71c328e15783-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "cdn.taboola.com",
+    "js-tag.zemanta.com",
+    "amplify.outbrain.com",
+    "p.teads.tv",
+    "c.amazon-adsystem.com",
+    "snap.licdn.com",
+    "analytics.tiktok.com",
+    "connect.facebook.net",
+    "pixel.byspotify.com",
+    "js.adsrvr.org",
+    "insight.adsrvr.org",
+    "bat.bing.com",
+    "www.redditstatic.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7325dc248d5d4e4fb182236a97848bd5",
+   "name": "MC - PLR - REDCUPRA - ES - Taboola - Pixels",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL737b542611ee4a058bb25426a8e865a1",
+   "name": "MC - DC - SEAT - ES - New Form - Last Step - Test Drive - Pixels - 3PT",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCdc3829d34b474e7c8edf470feb59155d-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC6019ababf1e74adabc540823ed6c5b98-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "insight.adsrvr.org",
+    "secure.adnxs.com",
+    "track.adform.net",
+    "pubads.g.doubleclick.net",
+    "tracking.lqm.io",
+    "s.richmediastudio.com",
+    "a.tribalfusion.com",
+    "pixels.dsp.theadtech.com",
+    "acuityplatform.com",
+    "c.amazon-adsystem.com",
+    "aax-eu.amazon-adsystem.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL764be0d421a04ddfbd0f65917dcca3ae",
+   "name": "AC - DC - CUPRA - ALL - componentInteraction",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL78545076c4f84f4db130b0786aeba1b2",
+   "name": "AC - DC - ALL - ALL - New Form - Step2 - ALL FORMS",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCc8234bfb54c148b8a8413023aa81aae7-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL78be0333b13b4f33b03c86cc5e10bc70",
+   "name": "MC - EBR - SEAT - ES - Download PDF Links - Pixels - GTAG",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCdc3e6007147340d5b29dc21c7e15bf27-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL78c65abd4b0a4a2991b6552bd7d8243d",
+   "name": "MC - PLR - SEAT - ES - POSVENTA - TIENDA - ONLINE - ES - PIXELS - GTAG",
+   "events": [
+    "windowLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC5bcd01a9bef3469e8aa116ee95622441-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL7f93075712b94181be28e3dd74e01314",
+   "name": "MC - DC - SEAT - ES - CASA SEAT - newForm lastStep contactUs  - Pixels - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "valueComparison",
+    "path"
+   ],
+   "paths": [
+    "/es/contacto",
+    "/es/formulario/test-drive"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC496e4d3a5e65499bbda975d76fa763d6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.casa.seat"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL80a636c316fa44058db110ef2b381656",
+   "name": "MC - EBR - CUPRA - ES - Download carta City Garage Madrid - PIXEL",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es"
+   ],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC76d86db1667c4046b46e2df875a587fb-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL80ba7cb9c9f546e9b8a014c1c8cbf1fb",
+   "name": "MC - DC - SEAT - ES - CC - Interior Selected - GOLD - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC8bdd6080934e4138bea8ef672dc5e370-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL81ac8d89f5584581be4f69859cc19cb4",
+   "name": "AC - DC - ALL - ES - New Form - Last Step - Keep Me Informed - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison",
+    "path"
+   ],
+   "paths": [
+    "/formulario/kmi-movilidad-urbana.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC9981e3bde32449259feb4a9fb087fe54-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC84839853484846dba18732884a5b8336-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8217d6684c864846bcb69c13149ea749",
+   "name": "AC - DC - ALL - ALL - pageViewError",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCa63b0a9aaaa84ea4a3b0d95f904f0784-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL843dbce3e0c547a0aa28a8f51f540513",
+   "name": "AC - DC - SEAT - Not ALL - New Form - Last Step - Test Drive",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe6e3faabaeb04af593827d1925228ce5-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL84b6f14a9ce9448c93bf92dc79500889",
+   "name": "[DEALERS] [ES] [DC-newForm - appStepFinal] [MC-Dominios Dealers] PIXELS - Conversion (GAds conversion -FB)",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC50c47ab53ddd4bf2b8ea5fb1fc8c34ae-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCdee1c670a798472fa35437aa7a9e323c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL880264696c144707aa0394dc0e650bf1",
+   "name": "MC - DC - SEAT - ES - New Form - FB - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC9a8e906410a541f0a236318fd4798aef-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL88a8ff0be4d1424cbe3ed2985ffd6d33",
+   "name": "AC - DC - ALL - ALL - newForm lastStep commercialOffer",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCcce3f4309e384b5dbecf765632019f57-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCda8cd747fe4449eb942d64c8d00ff83a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8953eb3105e04c8eaab66b6b5cead5f4",
+   "name": "AC - DC - ALL - ALL - Stock Locator - Pre Filter Button",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC6ff1926b3e2d4779beee621424fcce4b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8b18716e2f10474297ba82bcfab32971",
+   "name": "MC - PLR - SEAT - ES - /compra-tu-seat/hibridos-electricos - PIXELS",
+   "events": [
+    "windowLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/compra-tu-seat/hibridos-electricos"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC0ca6dbc676164ffb88b4e0ca215eadb9-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8e5fe91928334a238530f260946d7289",
+   "name": "MC - PLR - CUPRA - ES - /cupra-care - PIXELS - GTAG",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es\\\\/.*cupra-care.*"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC5d9acc6cd0314894b5df3f4f569d46b3-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8e7ca7f2faaf4e969f275bf0d53ef6eb",
+   "name": "AC - DC - SEAT - ALL - FAQ - Question Selected",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC604c660eb380456eb03b0f3a616e950c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8f2ccf4502fa45499a5e59952f4bac32",
+   "name": "AC - PLR - SEAT - ES - All Pages",
+   "events": [
+    "dataElementChange",
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCac8665836f2b4108997fc32faaadc02e-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC48265dd106aa4e58bc3344976887dfa5-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe0685801803349f2ba89048708a9424a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "smartsignals2.smart-digital-solutions.de",
+    "smart-digital-cdn.com",
+    "sdk.mrf.io",
+    "t.contentsquare.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8fd301d87f61476abd81fa10dcd3790c",
+   "name": "AC - PLR - ALL - ALL - Cookie Seat ID",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL91ac94b18dfb452fb76dd54daefd8ab6",
+   "name": "MC - DC - REDCUPRA - ES - New Form - Comercial Offer - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC29eb0ab9602c4c9782b067db213ed90a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL93ae06288fdd482f84d63414e09e070f",
+   "name": "AC - PLR - ALL - Not All - All Pages - GA4 Event",
+   "events": [
+    "dataElementChange",
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCf2cc11fa17fa48ac95406ec902141bfd-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCd115e8c6b13046f68b97ee0f54035c2b-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC407a2a9208a0407f8c6ac77ecdd3b954-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL93f60a70e651499d96abb621da1c77d6",
+   "name": "MC - DC - SEAT - ES - Dealers - Visit - Pixel - GTAG",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCdd7d9bd0d10042a08e742c3860240208-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.seat.es",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL94f7797d907b49fa899e4de6f2501195",
+   "name": "AC - DC - ALL - ALL - scView - Shopping Cart View",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1b28eef99e4946018ba5dc691d8a68aa-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9679717ad74d4d87b92f19925df0c788",
+   "name": "MC - PLR - SEAT - ES - All Pages - PIXELS",
+   "events": [
+    "dataElementChange",
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCf67c78675d4f42079547afe59a75c40a-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe772a0af4fd04f59a8d07f222fc24c2a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "static.ads-twitter.com",
+    "bat.bing.com",
+    "connect.facebook.net",
+    "snap.licdn.com",
+    "p1.zemanta.com",
+    "js.adsrvr.org",
+    "insight.adsrvr.org",
+    "cdn.taboola.com",
+    "p.teads.tv",
+    "js-tag.zemanta.com",
+    "amplify.outbrain.com",
+    "c.amazon-adsystem.com",
+    "aax-eu.amazon-adsystem.com",
+    "analytics.tiktok.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL96a6672a8e2e45ccb018ba55f4859d94",
+   "name": "AC - EBR - SEAT - ALL - Download ZIP Links",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCa18604cc651b466586788c81d15b5ccf-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa00f5e4267e94312b06d853d8b4dda46",
+   "name": "AC - DC - ALL - ALL - OneTrustPopUp | OneTrustInteraction - CMP",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC742b5fd44d414c2eb9f85b33cb59ea3c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa039334cfdfa47d7ad72b508d847e520",
+   "name": "MC - DC - CUPRA - ES - fire120sec - PIXELS - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "/es-es"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe12f9ff7ba294aa4a729cab12a0a6ae9-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCca615279e83843eab186e4318cca2ccd-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "insight.adsrvr.org"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa43d464815d448229eb7dedd0c01c8d3",
+   "name": "MC - DC - SEAT - ES - Dealer Find - Click - Pixels - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC2074676f05234f988d4c15be1d6e9821-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLa6ce6fc916f94f50acaeb150cd88f36f",
+   "name": "MC - DC - SEAT - ES - dealerFind dealerFind-step1 Results Found - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC83d17fc2a0f74050972857b169a71a76-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.seat.es"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLacb1ff9e1d8b42159ef4b43d2e1460e7",
+   "name": "MC - PLR - REDCUPRA - ES -  NewForm -Pixels - GTAG",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLad601a09256f42e78ee13cf6eec7bca3",
+   "name": "MC - PLR - SEAT - ES - /compra-tu-seat/servicios-financieros - PIXELS",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/compra-tu-seat/servicios-financieros"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCcca04a5480874a93942a6734d7c4a3cf-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "trc.taboola.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaea534505a0e4bc4a26cd12a5d1c2b88",
+   "name": "AC - DC - ALL - ALL - internalLink - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCc28807606a8141c6bd174f0a131ea9af-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaf0a6b5df56c48ed8dad5741e96c976f",
+   "name": "AC - DC - SEAT - ALL - FAQ - Question Liked",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCeef7806c31484aeebfb86b3d5b16f3c4-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb1f207aa486a4635b64eb5229ab72190",
+   "name": "[DEALERS] [ES] [LL] [Dominios Dealers] Update CoMo - gTagAdsGAds",
+   "events": [
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCdda07f0865a7485f97d11cf33488442d-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb3537c85ca4b41c5bf89f798c48339b5",
+   "name": "MC - PLR - SEAT - ES - /coches/leon-sportstourer/modelo - PIXELS",
+   "events": [
+    "windowLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/coches/leon-sportstourer/modelo(\\\\.html)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC973953adc44646e8b67c5e030a4a5e15-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb5b943b7b7ac48c9bb6fd423f4bcf652",
+   "name": "MC - DC - SEAT - ES - Dealers - New Form - Last Step - Lead Form - Pixel - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC2d8f34a7cf7844f5b20febdc8107fe1e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.amcars.seat",
+    "ad.doubleclick.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLba41778966dd4962865d4fe71e41ad41",
+   "name": "MC - EBR - CASA SEAT - ES - /es/showroom/cupra - click Enviar - Pixels - GTAG",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode",
+    "path"
+   ],
+   "paths": [
+    "\\\\/es\\\\/showroom\\\\/cupra"
+   ],
+   "selectors": [
+    "body > div.container-body > div:nth-child(2) > div:nth-child(6) > div > div > div > div.container-fluid > div > div > form > div.dynamic-form-fields.newBookTestDrive > div > div > div > div > div > div > div:nth-child(2) > div > div > div.options > button"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC3c760f2677c3486daea4bc4d97bf3faf-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.casa.seat"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbbf8876e7df3434697f8182e57dcbb10",
+   "name": "MC - PLR - SEAT - ES - /compra-tu-seat/my-renting - PIXELS",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/compra-tu-seat/my-renting"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCb8fd74acb3af4ec585d779eebcba6408-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbd1cec7f48d5425f9c201e31c92c7d1c",
+   "name": "AC - DC - ALL - ALL - Event - See Offer Click",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbdb6219ef76d4ff6958a53b60b8ad229",
+   "name": "AC - PLR - SEAT - ES - Car model landing - GA4 Event",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode",
+    "path"
+   ],
+   "paths": [
+    "\\\\/coches\\\\/.*$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC6455629dc0764fa6ae09434ae29c7f6f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc4a003a2f3474629831660d2e29b3249",
+   "name": "MC - EBR - REDCUPRA - ES - Pide oferta 2 de 2 - Pixels - GTAG",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [
+    "button.btn.btn-standard.btn-continue.btn-line"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCfe730c2eeebf4bf695bd7c7c8dac0962-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "www.googletagmanager.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLc7bc75210ec747b19a121e8bbc9e79e1",
+   "name": "AC - DC - ALL - ALL - moduleVisible",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcac11e61a5de4c90bc0843e0e374179a",
+   "name": "AC - DC - ALL - ALL - scRemove - Shopping Cart Remove",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCa3bb915c6a504e5d87babd738355911f-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcb11fda0245642a4b8ff01c3ee8a82d2",
+   "name": "MC - PLR - SEAT - ES - /coches/ - PIXELS",
+   "events": [
+    "windowLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC0fd856dbffe9478b92a3c785731343ee-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcbab23686ee34bf7a706914657691575",
+   "name": "MC - DC - ALL - ALL - dealerFind dealerFind-click - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC730d05bdbdfc4482ac782339085fdc5b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcc32a971d81c40aaacff1937bad1516c",
+   "name": "AC - PLR - CUPRA - ES - All Pages - Scripts",
+   "events": [
+    "dataElementChange",
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "/es-es"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCcf6379d2177b48c5b55c4ddc54f35ac5-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "sdk.mrf.io",
+    "t.contentsquare.net"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcd732c60e9094e8f84ab508dfb465caa",
+   "name": "MC - DC - SEAT - ES - newForm lastStep not /formulario/kmi-movilidad-urbana.html - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain",
+    "valueComparison",
+    "path"
+   ],
+   "paths": [
+    "/formulario/kmi-movilidad-urbana.html"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe334bd81ad9b45a98f97b8d8c9071b9d-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1898c45e107d46689d16ec3357eba0e8-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "trc.taboola.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcddd52406e4c46fda87fa7d3e19efcd3",
+   "name": "MC - DC - CUPRA - ES - /brand/music/madrid|barcelona/cupra-raval - pixels",
+   "events": [
+    "windowLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/es-es/brand/music/madrid|barcelona/cupra-raval"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC7d562914098f4eefa45f2121c7b980bd-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLce5956fda0514c5da10d6e29d819969b",
+   "name": "MC - PLR - CUPRA - ES - Home Page - cupra.com/es-es - Pixels",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC0350d082baa741c7889707e3bf50b9d6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd0c1a212b1674869ba84ca899ed853bc",
+   "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - /ofertas/coches-nuevos/leon - Pixels (Will be deprecated)",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [
+    "/ofertas/coches-nuevos/leon(\\\\.html)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC6f7a2de2daa84fadbdf180cc6557c4d7-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC504cad2f1ffc4c67a5aeef2b0257e258-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "sp.analytics.yahoo.com",
+    "trc.taboola.com",
+    "secure.adnxs.com",
+    "cnv.event.prod.bidr.io",
+    "www.seat.es",
+    "ad.doubleclick.net",
+    "pubads.g.doubleclick.net",
+    "a.tribalfusion.com",
+    "www.sm0rjfl.com",
+    "creativecdn.com",
+    "madzdigital.uinterbox.com",
+    "tbl.tradedoubler.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd4fc6af020fc49b3abcc6d1fde41ccfe",
+   "name": "NA - PLR - DOM - 01 - ALL - ALL - DOM ready - scripts",
+   "events": [
+    "domReady",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCba1e5aab46b6474c952dd90d1ebb2011-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd6c1bd98c6a0477b9085351c203976b3",
+   "name": "AC - DC - ALL - ALL - Event - Set Interaction Feature",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd6d3ad77cfa947cc8599cdcf734d3fb5",
+   "name": "AC - DC - ALL - ALL - downloadLink",
+   "events": [
+    "directCall",
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "maxFrequency"
+   ],
+   "paths": [],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe0d0b8dec1924012a4f6e66f0ab9d384-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCde8f08fd1e6b46c5b24a39c78c109862-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd6f93b2874b94ed7aa252c0d9175cd0a",
+   "name": "MC - PLR - REDCUPRA -  ES -  Pixels - GTAG",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd74960ffc9254d9698de6320b7fe7e80",
+   "name": "AC - DC - ALL - ALL - Stock Locator - Sort Stock",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC39457b7d20874561b593c12c70f84eb8-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd7672ab448364a4bbe75d673fdcb936f",
+   "name": "MC - DC - CUPRA - ES - CC Start (appStep2) - Pixels - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "/es-es"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC68d718172f164f5386f2b20a3f8e06c1-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLd7b9126c68d94a4287bea31e3f737db1",
+   "name": "NA - DC - ALL - ALL - OneTrustController - CMP",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC8cccd0ea8eff48be839d834113c52bb1-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLda03cfad2b0e4f6b8ab31776431ba1b9",
+   "name": "AC - PLR - ALL - ALL - util_tpe",
+   "events": [
+    "windowLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdf0dcc35cb33474da7ec9156259b52f2",
+   "name": "AC - DC - ALL - ALL - videoInteraction play",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC650c3cf0947c47ed8726ac4af00e4af7-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe0376ccce9e8460dbe4084cb511146d7",
+   "name": "AC - DC - SEAT - ES DE PT FR UK MX IE - commercialOffer OR voucherForm - Bing",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCb91e0c799c58401f9c3fa4543c525fd6-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe0a0dfb7d92246a68528ef3d2e5d6ce5",
+   "name": "MC - PLR - CUPRA - ES - /tu-cupra - PIXELS - GTAG",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "^\\\\/es-es\\\\/tu-cupra(\\\\/.*)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCb831fc94ea9d488aa1b37f2af50b5d8c-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe34d9d5d3a6646948c7ce43f04630d98",
+   "name": "NA - PLR - ALL - Not ALL - NA Sites - Optin - CMP",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe4e580a562094fab8152d9dc6939a615",
+   "name": "AC - DC - CUPRA - ALL - globalNavInteraction Interaction",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe6f7a1d5a8094e5984850d5b5f3d5c45",
+   "name": "AC - DC - ALL - ALL - appStepCTA - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCe95ff7d99666440b83016c83c3d2ccc6-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCbda639aa7efe4531a4876d35839f9c0e-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe76f23069a72417084fc1e369bfbafa6",
+   "name": "MC - DC - SEAT - ES - fire60sec - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC368e5c1b465f4fc98e090503387a2d85-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "insight.adsrvr.org"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLea04ad23fa3f49d898eb2083ed9714c0",
+   "name": "MC - PLR - SEAT - ES - /ofertas/coches-nuevos/arona - PIXELS",
+   "events": [
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/ofertas/coches-nuevos/arona(\\\\.html)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC11b09390a35544ec8281a728316c209b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "secure.adnxs.com",
+    "p1.zemanta.com",
+    "aax-eu.amazon-adsystem.com",
+    "www.seat.es",
+    "px.sunmedia.tv",
+    "creativecdn.com",
+    "cnv.event.prod.bidr.io",
+    "a.tribalfusion.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLea1ef122b03f4ea192f2fc837ad7c37d",
+   "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - /ofertas/coches-nuevos/ateca- Pixels (Will be deprecated)",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [
+    "/ofertas/coches-nuevos/ateca(\\\\.html)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC48e57968705f4ca198e2651df4af1922-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC30f96ff30ad445cf9447c889026957d0-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "sp.analytics.yahoo.com",
+    "ad.doubleclick.net",
+    "trc.taboola.com",
+    "secure.adnxs.com",
+    "cnv.event.prod.bidr.io",
+    "www.seat.es",
+    "pubads.g.doubleclick.net",
+    "a.tribalfusion.com",
+    "www.sm0rjfl.com",
+    "creativecdn.com",
+    "tbl.tradedoubler.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLea8c48db6a194c15b467bdc8785954e0",
+   "name": "MC - DC - SEAT - ES - newForm lastStep commercialOffer - /ofertas/coches-nuevos/arona - Pixels (Will be deprecated)",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [
+    "/ofertas/coches-nuevos/arona(\\\\.html)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1336dd72aa9a47da91b13db2e1b73192-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCf71c6316a5be4147b919252d9b29ceb7-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "sp.analytics.yahoo.com",
+    "secure.adnxs.com",
+    "p1.zemanta.com",
+    "ads-engagement.presage.io",
+    "insight.adsrvr.org",
+    "ad.doubleclick.net",
+    "trc.taboola.com",
+    "cnv.event.prod.bidr.io",
+    "www.seat.es",
+    "pubads.g.doubleclick.net",
+    "a.tribalfusion.com",
+    "www.sm0rjfl.com",
+    "creativecdn.com",
+    "tbl.tradedoubler.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLec0e14a7dd554ad0a6249c3539730a89",
+   "name": "AC - DC - ALL - ALL - popUpAction",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLec12390186d24e01916a97b2929f6229",
+   "name": "AC - DC - ALL - ALL - Stock Locator - Filter Categories",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC0ae0cbf0852343e58685edb4c0cf7a37-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLecec4925c329492c98089b779441c9e0",
+   "name": "MC - DC - SEAT - ES - fire120sec  - Pixels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC52936bb47193467288889cc033b48253-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "insight.adsrvr.org",
+    "p1.zemanta.com",
+    "c.amazon-adsystem.com",
+    "aax-eu.amazon-adsystem.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLed892b3b8928467ab88176bb0db47e8d",
+   "name": "MC - EBR - REDCUPRA - ES - 120 seconds - ES - PIXELS - GTAG",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCdd85d7139d6044b593213fa489b25065-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLef56823bb3fd4b0a9b1c2d27e4e66c48",
+   "name": "AC - DC - CUPRA - ALL - Picker Interaction - Wheels",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf14c3d91187b424986e21d7ebb328053",
+   "name": "NA - PLR - ALL - Not ALL - Google GTAG Consent Mode Listener",
+   "events": [
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RCf2425936cb5d4b8cbb79137d6d4ec64b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf1a1611a42894de6ba50446f6a581bba",
+   "name": "MC - PLR - CUPRA - ES - /coches/gama-cupra/leon/oferta-ehybrid - PIXEL",
+   "events": [
+    "dataElementChange",
+    "windowLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path",
+    "customCode"
+   ],
+   "paths": [
+    "/coches/gama-cupra/leon/oferta-ehybrid(\\\\.html)?$"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC1e61f583a02d418f9e40a2ba891f07fc-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [
+    "sp.analytics.yahoo.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf449f0b8cbf243fb893dd60bc856da86",
+   "name": "AC - DC - ALL - ALL - Dealer Find - Click - GA4 Event",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC95b4f581c19f4c4aab7ff40c0aab206c-source.min.js",
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC680ff1e211804b418c4d2228f95710ef-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf4a1eeb549024b39afe0985d4b2bb98e",
+   "name": "NA - PLR - SEAT - ES - OneTrust Script - onetribe-mediacenter.es",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf5c8705aa46f4ae1b3188b50f5d2c222",
+   "name": "MC - PLR - SEAT - ES - /red-de-concesionarios-seat - Pixels - GTAG",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "domain",
+    "path"
+   ],
+   "paths": [
+    "red-de-concesionarios-seat"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfa1289934329476aad4524e7226d7569",
+   "name": "AC - PLR - ALL - ALL - util_emailHash",
+   "events": [
+    "windowLoaded",
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfbae5915f24d4cc197dcc38245b4d6b5",
+   "name": "AC - EBR - ALL - ALL - externalLink",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [
+    "a[href]"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfc241efda1624499b8ed06f154aab590",
+   "name": "AC - DC - ALL - ALL - popUpView",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfe729f79d08244ed8403cba726a56aab",
+   "name": "MC - PLR - CUPRA - ES - /city-garage-madrid/gracias - Pixels",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode",
+    "path"
+   ],
+   "paths": [
+    "/es-es/city-garage-madrid/gracias"
+   ],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/ee3d1dc2ceba/e2c7d39ab65c/3d6ff00a52bb/RC3b2f09f2d0834096ba273c66f4fd77cb-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLfe7bf8cfbd884b32862b4a70e51207a3",
+   "name": "AC - DC - ALL - ALL - Dealer Find - Step CTA",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  }
+ ]
+}

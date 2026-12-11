@@ -1,0 +1,17 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.cupra.com/es-es/coches/raval-cw/solicita-oferta-cupra-raval
+  shell     1920px  max-width div.responsivegrid > div.aem-Grid.aem-Grid--12 > div.render.base > div.cmp-df.theme-dark  (tier 8, holds 99% of the text)
+  content    664px  max-width div.render.base > div.cmp-df.theme-dark > div.cmp-df-step-forms.mod__has-model > div.cmp-df-step-forms__container  (tier 10, holds 99% of the text)
+  modules  2 sections: capped 1920 ×1, 664 ×1 · full-bleed ×0
+  contentMaxWidth 664px (content) · shellMaxWidth 1920px · root body.aem-site.standard > div.container-body
+build  http://localhost:8791/es-es-coches-raval-cw-solicita-oferta-cupra-raval-proposed.html
+  shell     1920px  max-width body.bg-raval.pg-form > div.container-body > div.df  (tier 1, holds 99% of the text)
+  content    664px  max-width div.container-body > div.df > div.df-steps > div.df-steps__container  (tier 3, holds 99% of the text)
+  modules  2 sections: capped 1920 ×1, 664 ×1 · full-bleed ×0
+  contentMaxWidth 664px (content) · shellMaxWidth 1920px · root body.bg-raval.pg-form > div.container-body
+rows
+  ✓ wrapper cap: live 664px = build 664px (±20)
+  ⚠ outer shell: live 1920px (div.responsivegrid > div.aem-Grid.aem-Grid--12 > div.render.base > div.cmp-df.theme-dark) encloses the 664px wrapper cap — informational, no content bound of its own
+  ✓ module 1/2: 1920px = 1920px
+  ✓ module 2/2: 664px = 664px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-2560/cap-iter.json)

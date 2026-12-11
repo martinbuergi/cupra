@@ -1,0 +1,494 @@
+{
+  "url": "http://localhost:8791/es-es-coches-raval-cw-solicita-oferta-cupra-raval-proposed.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 963,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2039,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "site-header",
+      "position": "relative",
+      "height": "96px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".fselect__box",
+      "frames": [
+        {
+          "t": 9166.20000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 9372.40000000596,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 9575.70000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 9778.60000000149,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".dform.is-active .dform__next",
+      "frames": [
+        {
+          "t": 10788.80000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 10992.30000000447,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 11195.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 11399.20000000298,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": ".fselect__box",
+      "changed": [
+        "self.color"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(195, 195, 203)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-in-out"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "color 0.2s ease-in-out"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".opt__label",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(250, 250, 250, 0.1)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(250, 250, 250)",
+          "background": "rgba(250, 250, 250, 0.1)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".fhero__cta",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(9, 9, 11)",
+          "background": "rgb(250, 250, 250)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(9, 9, 11)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(9, 9, 11)",
+          "background": "rgb(250, 250, 250)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": [
+          {
+            "el": "a.",
+            "transform": "none",
+            "color": "rgb(9, 9, 11)",
+            "background": "rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "opacity": "1",
+            "transition": "all"
+          }
+        ]
+      }
+    },
+    {
+      "sel": ".dform.is-active .dform__btn.btn--primary",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(9, 9, 11)",
+          "background": "rgb(250, 250, 250)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(9, 9, 11)",
+          "background": "rgb(250, 250, 250)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "top",
+        "el": "div.container-body > div.df > div.df-steps > div.df-steps__container > div.df-steps__info.is-stuck",
+        "y": 1600,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "top",
+        "el": "div.container-body > div.df > div.df-steps > div.df-steps__container > div.df-steps__info.is-stuck",
+        "y": 2039,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.dform__fieldset.dform__fieldset--engine > div.dform__content > div.fselect.is-open > div.fselect__group > div.fselect__box",
+        "y": 996,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "div.container-body > div.df > div.df-steps > div.df-steps__container > div.df-steps__info.is-stuck",
+        "y": 1341,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.dform__fieldset.dform__fieldset--engine > div.dform__content > div.fselect > div.fselect__group > div.fselect__box",
+        "y": 1341,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.dform__group > div.dform__fieldset.is-disabled > div.dform__content > div.opts.is-error > div.opts__error",
+        "y": 1341,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.dform__fieldset.dform__fieldset--engine > div.dform__content > div.fselect > div.fselect__group > div.fselect__box",
+        "y": 972,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "color",
+        "el": "div.dform__fieldset.dform__fieldset--engine > div.dform__content > div.fselect > div.fselect__group > div.fselect__box",
+        "y": 972,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "top",
+        "el": "div.container-body > div.df > div.df-steps > div.df-steps__container > div.df-steps__info.is-stuck",
+        "y": 1341,
+        "dur": "0.3s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "is-stuck"
+        ],
+        "el": "div.container-body > div.df > div.df-steps > div.df-steps__container > div.df-steps__info.is-stuck",
+        "y": 1600
+      },
+      {
+        "added": [
+          "is-stuck"
+        ],
+        "el": "div.container-body > div.df > div.df-steps > div.df-steps__container > div.df-steps__info.is-stuck",
+        "y": 2039
+      },
+      {
+        "added": [
+          "is-open"
+        ],
+        "el": "form.dform.is-active > div.dform__group > div.dform__fieldset.dform__fieldset--engine > div.dform__content > div.fselect.is-open",
+        "y": 996
+      },
+      {
+        "added": [
+          "is-stuck"
+        ],
+        "el": "div.container-body > div.df > div.df-steps > div.df-steps__container > div.df-steps__info.is-stuck",
+        "y": 1341
+      },
+      {
+        "added": [
+          "is-error"
+        ],
+        "el": "form.dform.is-active > div.dform__group > div.dform__fieldset.is-disabled > div.dform__content > div.opts.is-error",
+        "y": 1341
+      },
+      {
+        "added": [
+          "is-stuck"
+        ],
+        "el": "div.container-body > div.df > div.df-steps > div.df-steps__container > div.df-steps__info.is-stuck",
+        "y": 1341
+      }
+    ]
+  }
+}

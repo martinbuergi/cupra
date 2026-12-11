@@ -1,0 +1,32 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-endurance",
+  "width": 360,
+  "vh": 900,
+  "height": 7863,
+  "chunks": 9,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 1
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 16,
+    "intervals": 12,
+    "chains": 4,
+    "delays": [
+      2000,
+      5000,
+      5500,
+      10000,
+      30000,
+      86400000
+    ]
+  },
+  "at": "2026-12-11T15:46:20.977Z"
+}

@@ -1,0 +1,54 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-11T16:11:03.497Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 1,
+   "textNodes": 103,
+   "controls": 82,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.discover-list",
+    "path": "div.dcard.dcard-out-r > div.dcard-image.dcard-image-ia > div.dcard-ia > p",
+    "text": "ai-generated",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.universe-rail",
+    "path": "div.universe-rail > div.universe-track.is-moving > div.ucard > a.ucard-link",
+    "text": "cupra for fcb",
+    "cutMin": 130,
+    "cutMax": 130
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.universe-rail",
+    "path": "div.ucard > a.ucard-link > div.ucard-title > h3#cupra-for-fcb",
+    "text": "cupra for fcb",
+    "cutMin": 30,
+    "cutMax": 30
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

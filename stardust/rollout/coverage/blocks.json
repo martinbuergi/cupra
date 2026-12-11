@@ -1,0 +1,557 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-11T13:28:39.882Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-11T15:27:42.895Z",
+  "blocks": [
+    {
+      "id": "abt",
+      "label": "abt",
+      "kind": "module",
+      "signature": "module:abt",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "abt",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.131Z"
+      }
+    },
+    {
+      "id": "anav",
+      "label": "anav",
+      "kind": "module",
+      "signature": "module:anav",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "anav",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:32.819Z"
+      }
+    },
+    {
+      "id": "cclite",
+      "label": "cclite",
+      "kind": "module",
+      "signature": "module:cclite",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "cclite",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.003Z"
+      }
+    },
+    {
+      "id": "cmedia",
+      "label": "cmedia",
+      "kind": "module",
+      "signature": "module:cmedia",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "cmedia",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.501Z"
+      }
+    },
+    {
+      "id": "cwhero",
+      "label": "cwhero",
+      "kind": "module",
+      "signature": "module:cwhero",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "cwhero",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:32.876Z"
+      }
+    },
+    {
+      "id": "dform",
+      "label": "dform",
+      "kind": "module",
+      "signature": "module:dform",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "dform",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "dims",
+      "label": "dims",
+      "kind": "module",
+      "signature": "module:dims",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval",
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval",
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "dims",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.254Z"
+      }
+    },
+    {
+      "id": "disc",
+      "label": "disc",
+      "kind": "module",
+      "signature": "module:disc",
+      "source": null,
+      "usedByTemplates": [
+        "es-es"
+      ],
+      "usedByPages": [
+        "es-es"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "disc",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "discover",
+      "label": "discover",
+      "kind": "module",
+      "signature": "module:discover",
+      "source": null,
+      "usedByTemplates": [
+        "es-es"
+      ],
+      "usedByPages": [
+        "es-es"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "discover",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "edata",
+      "label": "edata",
+      "kind": "module",
+      "signature": "module:edata",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "edata",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "esum",
+      "label": "esum",
+      "kind": "module",
+      "signature": "module:esum",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "esum",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.308Z"
+      }
+    },
+    {
+      "id": "fhero",
+      "label": "fhero",
+      "kind": "module",
+      "signature": "module:fhero",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval-cw-solicita-oferta-cupra-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "fhero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "ficons",
+      "label": "ficons",
+      "kind": "module",
+      "signature": "module:ficons",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "ficons",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero",
+      "label": "hero",
+      "kind": "module",
+      "signature": "module:hero",
+      "source": null,
+      "usedByTemplates": [
+        "es-es"
+      ],
+      "usedByPages": [
+        "es-es"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hscroll",
+      "label": "hscroll",
+      "kind": "module",
+      "signature": "module:hscroll",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "hscroll",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.189Z"
+      }
+    },
+    {
+      "id": "hspecs",
+      "label": "hspecs",
+      "kind": "module",
+      "signature": "module:hspecs",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "hspecs",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "mca",
+      "label": "mca",
+      "kind": "module",
+      "signature": "module:mca",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "mca",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.434Z"
+      }
+    },
+    {
+      "id": "mosaic",
+      "label": "mosaic",
+      "kind": "module",
+      "signature": "module:mosaic",
+      "source": null,
+      "usedByTemplates": [
+        "es-es"
+      ],
+      "usedByPages": [
+        "es-es"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "mosaic",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "offers",
+      "label": "offers",
+      "kind": "module",
+      "signature": "module:offers",
+      "source": null,
+      "usedByTemplates": [
+        "es-es"
+      ],
+      "usedByPages": [
+        "es-es"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "offers",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "pdisc",
+      "label": "pdisc",
+      "kind": "module",
+      "signature": "module:pdisc",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "pdisc",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "rdisc",
+      "label": "rdisc",
+      "kind": "module",
+      "signature": "module:rdisc",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "rdisc",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.631Z"
+      }
+    },
+    {
+      "id": "scrolly",
+      "label": "scrolly",
+      "kind": "module",
+      "signature": "module:scrolly",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "scrolly",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:32.936Z"
+      }
+    },
+    {
+      "id": "short",
+      "label": "short",
+      "kind": "module",
+      "signature": "module:short",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval",
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval",
+        "es-es-coches-raval-caracteristicas-raval-plus"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "short",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.561Z"
+      }
+    },
+    {
+      "id": "specs",
+      "label": "specs",
+      "kind": "module",
+      "signature": "module:specs",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "specs",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.368Z"
+      }
+    },
+    {
+      "id": "stock",
+      "label": "stock",
+      "kind": "module",
+      "signature": "module:stock",
+      "source": null,
+      "usedByTemplates": [
+        "es-es"
+      ],
+      "usedByPages": [
+        "es-es"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "stock",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "trims",
+      "label": "trims",
+      "kind": "module",
+      "signature": "module:trims",
+      "source": null,
+      "usedByTemplates": [
+        "es-es-coches-raval"
+      ],
+      "usedByPages": [
+        "es-es-coches-raval"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "converted",
+        "edsBlockName": "trims",
+        "blockPath": null,
+        "convertedAt": "2026-12-11T14:49:33.066Z"
+      }
+    },
+    {
+      "id": "universe",
+      "label": "universe",
+      "kind": "module",
+      "signature": "module:universe",
+      "source": null,
+      "usedByTemplates": [
+        "es-es"
+      ],
+      "usedByPages": [
+        "es-es"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "universe",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-11T12:49:41.393Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+      "http://localhost:8791/es-es-coches-raval-caracteristicas-raval-plus-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.cupra.com/es-es/coches/raval/caracteristicas-raval-plus",
+    "http://localhost:8791/es-es-coches-raval-caracteristicas-raval-plus-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.aem-site.specs-landing > div.container-body.smooth-scroll-JS",
+      "isBody": false,
+      "leaves": 67,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body.smooth-scroll-JS > div.header-specs.base-container > section.cmp-header-specs > div.cmp-header-specs__container",
+        "tier": 3,
+        "share": 0.15,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 560,
+        "via": "max-width",
+        "selector": "div.header-specs.base-container > section.cmp-header-specs > div.cmp-header-specs__container > div.cmp-header-specs__content",
+        "tier": 4,
+        "share": 0.15,
+        "section": 0,
+        "w1": 560,
+        "maxWidth": "560px"
+      },
+      {
+        "kind": "module",
+        "px": 460,
+        "via": "max-width",
+        "selector": "section.cmp-header-specs > div.cmp-header-specs__container > div.cmp-header-specs__content > div.text.cmp-header-specs__text",
+        "tier": 5,
+        "share": 0.01,
+        "section": 0,
+        "w1": 460,
+        "maxWidth": "460px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.feature-icons.base-container > section.cmp-feature-icons > div.cmp-feature-icons__container",
+        "tier": 5,
+        "share": 0.1,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.engine-data.base-container > section.cmp-engine-data > div.cmp-engine-data__container",
+        "tier": 5,
+        "share": 0.3,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.engine-dimensions.base-container > section.cmp-engine-dimensions.cmp-engine-dimensions--default > div",
+        "tier": 5,
+        "share": 0.28,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.shortcuts-links.base-container > section.cmp-shortcuts-links > div.cmp-shortcuts-links__container",
+        "tier": 5,
+        "share": 0.07,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.aem-site.specs-landing > div.container-body.smooth-scroll-JS > div.header-specs.base-container",
+        "px": 1920,
+        "capSelector": "div.container-body.smooth-scroll-JS > div.header-specs.base-container > section.cmp-header-specs > div.cmp-header-specs__container"
+      },
+      {
+        "index": 1,
+        "selector": "body.aem-site.specs-landing > div.container-body.smooth-scroll-JS > div.responsivegrid",
+        "px": 1920,
+        "capSelector": "div.aem-Grid.aem-Grid--12 > div.feature-icons.base-container > section.cmp-feature-icons > div.cmp-feature-icons__container"
+      },
+      {
+        "index": 2,
+        "selector": "body.aem-site.specs-landing > div.container-body.smooth-scroll-JS > div.disclaimer",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1920,
+    "contentFrom": "module",
+    "maxCap": 1920,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 107
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.bg-raval.pg-specs > div.container-body",
+      "isBody": false,
+      "leaves": 67,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "body.bg-raval.pg-specs > div.container-body > section.hspecs > div.shell.hspecs__container",
+        "tier": 2,
+        "share": 0.15,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 560,
+        "via": "max-width",
+        "selector": "div.container-body > section.hspecs > div.shell.hspecs__container > div.hspecs__content",
+        "tier": 3,
+        "share": 0.15,
+        "section": 0,
+        "w1": 560,
+        "maxWidth": "560px"
+      },
+      {
+        "kind": "module",
+        "px": 460,
+        "via": "max-width",
+        "selector": "section.hspecs > div.shell.hspecs__container > div.hspecs__content > div.hspecs__text",
+        "tier": 4,
+        "share": 0.01,
+        "section": 0,
+        "w1": 460,
+        "maxWidth": "460px"
+      },
+      {
+        "kind": "module",
+        "px": 790,
+        "via": "max-width",
+        "selector": "div.container-body > section.hspecs > div.shell.hspecs__container > div.hspecs__image",
+        "tier": 3,
+        "share": 0,
+        "section": 0,
+        "w1": 790,
+        "maxWidth": "790px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.ficons > div.shell.ficons__container",
+        "tier": 3,
+        "share": 0.1,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.edata > div.shell",
+        "tier": 3,
+        "share": 0.3,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.dims > div.shell",
+        "tier": 3,
+        "share": 0.28,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      },
+      {
+        "kind": "module",
+        "px": 1920,
+        "via": "max-width",
+        "selector": "div.container-body > div.responsivegrid > section.short > div.shell.short__container",
+        "tier": 3,
+        "share": 0.07,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1920px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.bg-raval.pg-specs > div.container-body > section.hspecs",
+        "px": 1920,
+        "capSelector": "body.bg-raval.pg-specs > div.container-body > section.hspecs > div.shell.hspecs__container"
+      },
+      {
+        "index": 1,
+        "selector": "body.bg-raval.pg-specs > div.container-body > div.responsivegrid",
+        "px": 1920,
+        "capSelector": "div.container-body > div.responsivegrid > section.ficons > div.shell.ficons__container"
+      },
+      {
+        "index": 2,
+        "selector": "body.bg-raval.pg-specs > div.container-body > section.pdisc",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1920,
+    "contentFrom": "module",
+    "maxCap": 1920,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 92
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1920px = build 1920px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "1920px = 1920px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "1920px = 1920px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/es-es-coches-raval-caracteristicas-raval-plus-2560/cap-iter.json"
+}

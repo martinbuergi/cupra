@@ -1,0 +1,47 @@
+{
+  "round": "iter2",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/diff-iter2.png",
+    "json": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/pixel-iter2.json",
+    "pct": 0,
+    "alignedPct": 0,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 76,
+    "noiseFloor": 0.03,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-11T13:05:41.869Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "632:76"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/content-diff-iter2.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/visual-diff-iter2.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/chrome-parity-iter2.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/es-es-coches-raval-cw-solicita-oferta-cupra-raval-1440/clip-iter2.txt"
+    }
+  },
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-11T13:13:38.172Z"
+}

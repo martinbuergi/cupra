@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-11T12:12:36.179Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-11T12:23:57.037Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "360 offsets 15px > 8px bound and |Δh| 9: 10px is live capture-state in the footer accordion (each closed group renders 2px taller in the frozen stitched origin while the live DOM footer equals the build DOM, 3544px, chrome-parity quiet); remaining ±1px steps from ABT/disclaimer line boxes. Pixel aligned 1.77%, content-diff 0 red / 0 nothing-lost, Clipped 0. (Reason text corrected: first decide call carried a placeholder.)",
+          "at": "2026-12-11T12:24:45.690Z",
+          "counted": 2
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-11T15-00-55-606Z",
+          "at": "2026-12-11T15:02:40.721Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-11T15-07-24-012Z",
+          "at": "2026-12-11T15:09:23.335Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T16-04-16-932Z",
+          "at": "2026-12-11T16:06:16.567Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-11T17-00-13-693Z",
+          "at": "2026-12-11T17:02:25.955Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

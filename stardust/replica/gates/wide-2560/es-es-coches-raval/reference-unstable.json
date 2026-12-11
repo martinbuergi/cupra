@@ -1,0 +1,176 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-11T16:15:57.496Z",
+  "url": "https://www.cupra.com/es-es/coches/raval",
+  "width": 2560,
+  "vh": 900,
+  "height": 27942,
+  "settle": true,
+  "chunks": 32,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 21,
+    "late": 4
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 26,
+    "intervals": 10,
+    "chains": 16,
+    "delays": [
+      2000,
+      5000,
+      5500,
+      10000,
+      15000,
+      30000,
+      86400000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 28177,
+    "pct": 6.45,
+    "heightDelta": 235
+  },
+  "captures": 2,
+  "heights": [
+    27942,
+    28177
+  ],
+  "noiseFloor": 6.47,
+  "heightSpread": 235,
+  "outside": 0.01,
+  "variable": [
+    {
+      "y": 6332,
+      "h": 96,
+      "pct": 1.9
+    },
+    {
+      "y": 7232,
+      "h": 96,
+      "pct": 2
+    },
+    {
+      "y": 8132,
+      "h": 96,
+      "pct": 2
+    },
+    {
+      "y": 9032,
+      "h": 96,
+      "pct": 2
+    },
+    {
+      "y": 9932,
+      "h": 96,
+      "pct": 2
+    },
+    {
+      "y": 12112,
+      "h": 376,
+      "pct": 2.9
+    },
+    {
+      "y": 12592,
+      "h": 376,
+      "pct": 2.8
+    },
+    {
+      "y": 13492,
+      "h": 496,
+      "pct": 37.4
+    },
+    {
+      "y": 14012,
+      "h": 836,
+      "pct": 47.8
+    },
+    {
+      "y": 14892,
+      "h": 1316,
+      "pct": 53.8
+    },
+    {
+      "y": 18892,
+      "h": 696,
+      "pct": 53.3
+    },
+    {
+      "y": 19672,
+      "h": 96,
+      "pct": 1.4
+    },
+    {
+      "y": 19792,
+      "h": 1016,
+      "pct": 35.9
+    },
+    {
+      "y": 20832,
+      "h": 896,
+      "pct": 39.3
+    },
+    {
+      "y": 21792,
+      "h": 816,
+      "pct": 63.1
+    },
+    {
+      "y": 22632,
+      "h": 36,
+      "pct": 1.1
+    },
+    {
+      "y": 22712,
+      "h": 1456,
+      "pct": 14.7
+    },
+    {
+      "y": 24292,
+      "h": 1356,
+      "pct": 34.8
+    },
+    {
+      "y": 25672,
+      "h": 436,
+      "pct": 5.8
+    },
+    {
+      "y": 26132,
+      "h": 876,
+      "pct": 15.9
+    },
+    {
+      "y": 27032,
+      "h": 876,
+      "pct": 10.7
+    }
+  ],
+  "variableShare": 44.51,
+  "maskArg": "6332:96,7232:96,8132:96,9032:96,9932:96,12112:376,12592:376,13492:496,14012:836,14892:1316,18892:696,19672:96,19792:1016,20832:896,21792:816,22632:36,22712:1456,24292:1356,25672:436,26132:876,27032:876",
+  "stable": false,
+  "reason": "heights 27942 vs 28177",
+  "frozenAt": "2026-12-11T16:18:09.725Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  }
+}

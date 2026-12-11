@@ -1,0 +1,154 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".site-header",
+      "description": "Transparent top bar over the first section (--header-h tall)."
+    },
+    {
+      "part": "logo",
+      "selector": ".site-header-logo",
+      "description": "Brand mark linking to the locale home."
+    },
+    {
+      "part": "ctas",
+      "selector": ".site-header-ctas",
+      "description": "Secondary + primary buttons, desktop only (>= 1024px)."
+    },
+    {
+      "part": "cookies",
+      "selector": ".site-header-cookies",
+      "description": "Cookie-settings trigger (OneTrust ot-sdk-show-settings)."
+    },
+    {
+      "part": "a11y",
+      "selector": ".site-header-a11y",
+      "description": "Accessibility-menu launcher (round icon button)."
+    },
+    {
+      "part": "burger",
+      "selector": ".burger",
+      "description": "Opens / closes the navigation drawer; morphs to a close icon."
+    },
+    {
+      "part": "drawer",
+      "selector": ".gnav",
+      "description": "Glass drawer: level 0 list, level 1 drill panel (filters + secondary menu), drawer CTAs."
+    },
+    {
+      "part": "menu-item",
+      "selector": ".gnav-item",
+      "repeats": true,
+      "description": "Level-1 name that drills into its second-level content."
+    },
+    {
+      "part": "model",
+      "selector": ".nmodel",
+      "repeats": true,
+      "description": "Model card in the Models panel (image, pretitle, title)."
+    },
+    {
+      "part": "sub-group",
+      "selector": ".gnav-sub-items",
+      "repeats": true,
+      "description": "Third-level group toggled open in place."
+    },
+    {
+      "part": "utility-links",
+      "selector": ".gnav-links",
+      "description": "Drawer footer links (cookies, contact, accessibility)."
+    },
+    {
+      "part": "filters",
+      "selector": ".nfilter",
+      "description": "Engine filter chips above the second level."
+    }
+  ],
+  "properties": [
+    {
+      "name": "logo",
+      "type": "image",
+      "required": true,
+      "part": "logo",
+      "description": "Nav doc section with the logo image."
+    },
+    {
+      "name": "home",
+      "type": "link",
+      "required": true,
+      "part": "logo",
+      "description": "Link in the brand section; its text is the logo's accessible name."
+    },
+    {
+      "name": "ctas",
+      "type": "list",
+      "part": "ctas",
+      "description": "Tools section: em-link = secondary, strong-link = primary; a plain paragraph = cookie-settings trigger.",
+      "of": [
+        {
+          "name": "cta",
+          "type": "link",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "menu",
+      "type": "list",
+      "required": true,
+      "part": "drawer",
+      "description": "Nested list: an item with a sub-list drills; an item with a link is a direct link.",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "entries",
+          "type": "list",
+          "description": "Image + pretitle + link = model; text-only = title; text + sub-list = group; link = link.",
+          "of": [
+            {
+              "name": "entry",
+              "type": "richtext"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "utility-links",
+      "type": "list",
+      "part": "utility-links",
+      "description": "List of links; a text-only item is a cookie or accessibility trigger.",
+      "of": [
+        {
+          "name": "link",
+          "type": "richtext"
+        }
+      ]
+    },
+    {
+      "name": "filters",
+      "type": "list",
+      "part": "filters",
+      "description": "Text-only list of engine filter chip labels.",
+      "of": [
+        {
+          "name": "label",
+          "type": "text",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

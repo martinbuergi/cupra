@@ -1,0 +1,1404 @@
+{
+ "source": "http://localhost:3000/stardust/prototypes/es-es-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Your browser does not support HTML5 Video."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Nuevo CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "RAVAL"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Nacido de un auténtico impulso. Sé testigo del poder rebelde del CUPRA Raval."
+    },
+    {
+     "role": "eyebrow",
+     "order": 4,
+     "text": "Desde"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "200"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "€/mes"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Entrada: 11.350,89 € | 48 meses | Cuota final en mes 48: 17.167,28 €*"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Descúbrelo",
+     "href": "https://www.cupra.com/es-es/coches/raval"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "VER OFERTA",
+     "href": "https://www.cupra.com/es-es/ofertas/cupra-raval-endurance-155kw-210cv-51-5kwh"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "TERRAMAR"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Deja de buscar, ya has encontrado a tu alma gemela."
+    },
+    {
+     "role": "eyebrow",
+     "order": 14,
+     "text": "Desde"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "250"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "€/mes"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "2"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Entrada: 8.912,45 € | 48 meses | Cuota final en mes 48: 26.957,57 €*"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "Descúbrelo",
+     "href": "https://www.cupra.com/es-es/coches/terramar"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "VER OFERTAS",
+     "href": "https://www.cupra.com/es-es/ofertas?model=terramar"
+    },
+    {
+     "role": "heading",
+     "order": 21,
+     "text": "Nuevo CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 22,
+     "text": "BORN"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "El coche compacto 100% eléctrico. Destaca por su diseño llamativo y un carácter electrizante."
+    },
+    {
+     "role": "eyebrow",
+     "order": 24,
+     "text": "Desde"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "210"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "€/mes"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "3"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Entrada: 15.451,25 € | 48 meses | Cuota final en mes 48: 17.030,14 €*"
+    },
+    {
+     "role": "cta",
+     "order": 29,
+     "text": "Descúbrelo",
+     "href": "https://www.cupra.com/es-es/coches/born"
+    },
+    {
+     "role": "cta",
+     "order": 30,
+     "text": "VER OFERTA",
+     "href": "https://www.cupra.com/es-es/ofertas/cupra-born-140kw-190cv-59kwh"
+    },
+    {
+     "role": "heading",
+     "order": 31,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 32,
+     "text": "FORMENTOR"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "La mayor conexión que sentirás jamás."
+    },
+    {
+     "role": "eyebrow",
+     "order": 34,
+     "text": "Desde"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "220"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "€/mes"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "4"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Entrada: 9.425,68 € | 48 meses | Cuota final en mes 48: 23.062,45 €*"
+    },
+    {
+     "role": "cta",
+     "order": 39,
+     "text": "Descúbrelo",
+     "href": "https://www.cupra.com/es-es/coches/formentor"
+    },
+    {
+     "role": "cta",
+     "order": 40,
+     "text": "VER OFERTAS",
+     "href": "https://www.cupra.com/es-es/ofertas?model=formentor"
+    },
+    {
+     "role": "heading",
+     "order": 41,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 42,
+     "text": "LEÓN"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "El compacto híbrido diseñado con un toque audaz y listo para superar límites en cada aventura."
+    },
+    {
+     "role": "eyebrow",
+     "order": 44,
+     "text": "Desde"
+    },
+    {
+     "role": "body",
+     "order": 45,
+     "text": "170"
+    },
+    {
+     "role": "body",
+     "order": 46,
+     "text": "€/mes"
+    },
+    {
+     "role": "body",
+     "order": 47,
+     "text": "5"
+    },
+    {
+     "role": "body",
+     "order": 48,
+     "text": "Entrada: 8.456,42 € | 48 meses | Cuota final en mes 48: 21.307,41 €*"
+    },
+    {
+     "role": "cta",
+     "order": 49,
+     "text": "Descúbrelo",
+     "href": "https://www.cupra.com/es-es/coches/leon"
+    },
+    {
+     "role": "cta",
+     "order": 50,
+     "text": "VER OFERTAS",
+     "href": "https://www.cupra.com/es-es/ofertas?model=le%C3%B3n"
+    },
+    {
+     "role": "heading",
+     "order": 51,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 52,
+     "text": "LEÓN SPORTSTOURER"
+    },
+    {
+     "role": "body",
+     "order": 53,
+     "text": "Desafía todas las normas con este familiar híbrido dinámico y potente."
+    },
+    {
+     "role": "eyebrow",
+     "order": 54,
+     "text": "Desde"
+    },
+    {
+     "role": "body",
+     "order": 55,
+     "text": "190"
+    },
+    {
+     "role": "body",
+     "order": 56,
+     "text": "€/mes"
+    },
+    {
+     "role": "body",
+     "order": 57,
+     "text": "6"
+    },
+    {
+     "role": "body",
+     "order": 58,
+     "text": "Entrada: 8.583,73 € | 48 meses | Cuota final en mes 48: 21.366,22 €*"
+    },
+    {
+     "role": "cta",
+     "order": 59,
+     "text": "Descúbrelo",
+     "href": "https://www.cupra.com/es-es/coches/leon-sportstourer"
+    },
+    {
+     "role": "cta",
+     "order": 60,
+     "text": "VER OFERTAS",
+     "href": "https://www.cupra.com/es-es/ofertas?model=león-sportstourer"
+    },
+    {
+     "role": "heading",
+     "order": 61,
+     "text": "CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 62,
+     "text": "TAVASCAN"
+    },
+    {
+     "role": "body",
+     "order": 63,
+     "text": "El SUV coupé 100% eléctrico. Un nuevo héroe para una nueva era."
+    },
+    {
+     "role": "eyebrow",
+     "order": 64,
+     "text": "Desde"
+    },
+    {
+     "role": "body",
+     "order": 65,
+     "text": "260"
+    },
+    {
+     "role": "body",
+     "order": 66,
+     "text": "€/mes"
+    },
+    {
+     "role": "body",
+     "order": 67,
+     "text": "7"
+    },
+    {
+     "role": "body",
+     "order": 68,
+     "text": "Entrada: 11.631,80 € | 48 meses | Cuota final en mes 48: 20.021,16 €*"
+    },
+    {
+     "role": "cta",
+     "order": 69,
+     "text": "Descúbrelo",
+     "href": "https://www.cupra.com/es-es/coches/tavascan"
+    },
+    {
+     "role": "cta",
+     "order": 70,
+     "text": "VER OFERTA",
+     "href": "https://www.cupra.com/es-es/ofertas/cupra-tavascan-58kwh-140kw-190-cv"
+    },
+    {
+     "role": "eyebrow",
+     "order": 71,
+     "text": "RAVAL"
+    },
+    {
+     "role": "cta",
+     "order": 72,
+     "text": "RAVAL",
+     "href": "https://www.cupra.com/es-es/coches/raval"
+    },
+    {
+     "role": "eyebrow",
+     "order": 73,
+     "text": "TERRAMAR"
+    },
+    {
+     "role": "cta",
+     "order": 74,
+     "text": "TERRAMAR",
+     "href": "https://www.cupra.com/es-es/coches/terramar"
+    },
+    {
+     "role": "eyebrow",
+     "order": 75,
+     "text": "BORN"
+    },
+    {
+     "role": "cta",
+     "order": 76,
+     "text": "BORN",
+     "href": "https://www.cupra.com/es-es/coches/born"
+    },
+    {
+     "role": "eyebrow",
+     "order": 77,
+     "text": "FORMENTOR"
+    },
+    {
+     "role": "cta",
+     "order": 78,
+     "text": "FORMENTOR",
+     "href": "https://www.cupra.com/es-es/coches/formentor"
+    },
+    {
+     "role": "eyebrow",
+     "order": 79,
+     "text": "LEÓN"
+    },
+    {
+     "role": "cta",
+     "order": 80,
+     "text": "LEÓN",
+     "href": "https://www.cupra.com/es-es/coches/leon"
+    },
+    {
+     "role": "eyebrow",
+     "order": 81,
+     "text": "LEÓN SPORTSTOURER"
+    },
+    {
+     "role": "cta",
+     "order": 82,
+     "text": "LEÓN SPORTSTOURER",
+     "href": "https://www.cupra.com/es-es/coches/leon-sportstourer"
+    },
+    {
+     "role": "eyebrow",
+     "order": 83,
+     "text": "TAVASCAN"
+    },
+    {
+     "role": "cta",
+     "order": 84,
+     "text": "TAVASCAN",
+     "href": "https://www.cupra.com/es-es/coches/tavascan"
+    }
+   ],
+   "imgCount": 10,
+   "editableTexts": 42,
+   "repeats": [
+    {
+     "unitSelector": "DIV.hero__item",
+     "count": 7,
+     "unit": {
+      "headings": 2,
+      "ctas": 2,
+      "imgs": 0,
+      "textRuns": 11
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.hero-car",
+     "count": 7,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "offers",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Las últimas ofertas de coches CUPRA"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Un ADN. Distintas formas de conducir. Descubre las últimas ofertas disponibles y elige tu CUPRA ideal de toda nuestra gama."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Las últimas ofertas de coches CUPRA"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Un ADN. Distintas formas de conducir. Descubre las últimas ofertas disponibles y elige tu CUPRA ideal de toda nuestra gama."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Ofertas de coches eléctricos"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Una inspiración para quienes buscan emociones fuertes."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Descubre la selección",
+     "href": "https://www.cupra.com/es-es/ofertas?engine=electrico"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Ofertas de coches híbridos:"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Disfruta del rendimiento CUPRA con las ofertas de híbridos enchufables."
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Encuentra el tuyo",
+     "href": "https://www.cupra.com/es-es/ofertas?engine=hibrido-enchufable&engine=hibrido"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "Ofertas de coches nuevos"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Descubre una selección de ofertas de toda nuestra gama."
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Ver todas las ofertas",
+     "href": "https://www.cupra.com/es-es/ofertas"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "Ofertas de coches eléctricos"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Una inspiración para quienes buscan emociones fuertes."
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "Descubre la selección",
+     "href": "https://www.cupra.com/es-es/ofertas?engine=electrico"
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "Ofertas de coches híbridos:"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Disfruta del rendimiento CUPRA con las ofertas de híbridos enchufables."
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "Encuentra el tuyo",
+     "href": "https://www.cupra.com/es-es/ofertas?engine=hibrido-enchufable&engine=hibrido"
+    },
+    {
+     "role": "heading",
+     "order": 19,
+     "text": "Ofertas de coches nuevos"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Descubre una selección de ofertas de toda nuestra gama."
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "Ver todas las ofertas",
+     "href": "https://www.cupra.com/es-es/ofertas"
+    },
+    {
+     "role": "cta",
+     "order": 22,
+     "text": "Ver Ofertas",
+     "href": "https://www.cupra.com/es-es/ofertas"
+    }
+   ],
+   "imgCount": 6,
+   "editableTexts": 16,
+   "repeats": [
+    {
+     "unitSelector": "DIV.offer-card",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "stock",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Vehículos EN STOCK"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Descubre nuestros coches disponibles en stock y listos para su entrega inmediata en uno de nuestros puntos de venta."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Modelo"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Todos"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Born"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Formentor"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Leon"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Leon Sportstourer"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Tavascan"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Terramar"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Motor"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Todos"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Diésel"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Eléctrico"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Gasolina"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Híbrido"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Tipo de coche"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Nuevo"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Ocasión"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "Ver",
+     "href": "https://www.cupra.com/es-es/localizador-stock"
+    },
+    {
+     "role": "eyebrow",
+     "order": 20,
+     "text": "1249 vehículos en stock"
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "Ver",
+     "href": "https://www.cupra.com/es-es/localizador-stock"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "DIV.select",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 8
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "discover",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "DESCUBRE CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Vehículos de ocasión"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Reestrena un CUPRA revisado, con garantía oficial y al mejor precio."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "MÁS INFORMACIÓN",
+     "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Reservar Cita Taller"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Pide cita en tu taller más cercano para recibir asesoramiento personalizado."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Pide Cita",
+     "href": "https://www.cupra.com/es-es/propietarios/red"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Cupra for business"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Descubre soluciones para flotas de vehículos de empresa adaptadas a tus necesidades."
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Más Información",
+     "href": "https://www.cupra.com/es-es/cupra-for-business"
+    },
+    {
+     "role": "heading",
+     "order": 10,
+     "text": "Propietarios"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Aprovecha los servicios exclusivos de mantenimiento que ofrecemos para tu CUPRA"
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Más información",
+     "href": "https://www.cupra.com/es-es/propietarios"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "CUPRA APPROVED"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Explora nuestra selección de vehículos de ocasión certificados, minuciosamente inspeccionados y respaldados por una garantía oficial."
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "Más información",
+     "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "Vehículos de ocasión"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Reestrena un CUPRA revisado, con garantía oficial y al mejor precio."
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "MÁS INFORMACIÓN",
+     "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+    },
+    {
+     "role": "heading",
+     "order": 19,
+     "text": "Reservar Cita Taller"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Pide cita en tu taller más cercano para recibir asesoramiento personalizado."
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "Pide Cita",
+     "href": "https://www.cupra.com/es-es/propietarios/red"
+    },
+    {
+     "role": "heading",
+     "order": 22,
+     "text": "Cupra for business"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Descubre soluciones para flotas de vehículos de empresa adaptadas a tus necesidades."
+    },
+    {
+     "role": "cta",
+     "order": 24,
+     "text": "Más Información",
+     "href": "https://www.cupra.com/es-es/cupra-for-business"
+    },
+    {
+     "role": "heading",
+     "order": 25,
+     "text": "Propietarios"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Aprovecha los servicios exclusivos de mantenimiento que ofrecemos para tu CUPRA"
+    },
+    {
+     "role": "cta",
+     "order": 27,
+     "text": "Más información",
+     "href": "https://www.cupra.com/es-es/propietarios"
+    },
+    {
+     "role": "heading",
+     "order": 28,
+     "text": "CUPRA APPROVED"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Explora nuestra selección de vehículos de ocasión certificados, minuciosamente inspeccionados y respaldados por una garantía oficial."
+    },
+    {
+     "role": "cta",
+     "order": 30,
+     "text": "Más información",
+     "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+    },
+    {
+     "role": "heading",
+     "order": 31,
+     "text": "Vehículos de ocasión"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Reestrena un CUPRA revisado, con garantía oficial y al mejor precio."
+    },
+    {
+     "role": "cta",
+     "order": 33,
+     "text": "MÁS INFORMACIÓN",
+     "href": "https://www.cupra.com/es-es/localizador-stock?t_cartype=used"
+    },
+    {
+     "role": "heading",
+     "order": 34,
+     "text": "Reservar Cita Taller"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Pide cita en tu taller más cercano para recibir asesoramiento personalizado."
+    },
+    {
+     "role": "cta",
+     "order": 36,
+     "text": "Pide Cita",
+     "href": "https://www.cupra.com/es-es/propietarios/red"
+    },
+    {
+     "role": "heading",
+     "order": 37,
+     "text": "Cupra for business"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Descubre soluciones para flotas de vehículos de empresa adaptadas a tus necesidades."
+    },
+    {
+     "role": "cta",
+     "order": 39,
+     "text": "Más Información",
+     "href": "https://www.cupra.com/es-es/cupra-for-business"
+    },
+    {
+     "role": "heading",
+     "order": 40,
+     "text": "Propietarios"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "Aprovecha los servicios exclusivos de mantenimiento que ofrecemos para tu CUPRA"
+    },
+    {
+     "role": "cta",
+     "order": 42,
+     "text": "Más información",
+     "href": "https://www.cupra.com/es-es/propietarios"
+    },
+    {
+     "role": "heading",
+     "order": 43,
+     "text": "CUPRA APPROVED"
+    },
+    {
+     "role": "body",
+     "order": 44,
+     "text": "Explora nuestra selección de vehículos de ocasión certificados, minuciosamente inspeccionados y respaldados por una garantía oficial."
+    },
+    {
+     "role": "cta",
+     "order": 45,
+     "text": "Más información",
+     "href": "https://www.cupra.com/es-es/coches/coches-ocasion-certificados"
+    }
+   ],
+   "imgCount": 15,
+   "editableTexts": 31,
+   "repeats": [
+    {
+     "unitSelector": "DIV.dcard",
+     "count": 15,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "mosaic",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Descubre nuestra gama de coches eléctricos e híbridos enchufables"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "La electrificación se une al espíritu deportivo. Explora la gama completa de coches eléctricos e híbridos enchufables de CUPRA, diseñados para desafiar lo convencional."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Ahorro con coches electrificados"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Carga doméstica"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Planificador de rutas"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Preguntas frecuentes"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Ventajas e incentivos"
+    },
+    {
+     "role": "eyebrow",
+     "order": 7,
+     "text": "Ahorro aproximado"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Modelo"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Motor"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Calculadora avanzada",
+     "href": "https://www.cupra.com/es-es/hibridos-y-electricos/calculadora-ahorro?model_id=abc0a81c-2a0c-5c2b-8352-9745f08f3c21&base_configuration_id=FczBDcMwCADAZfJFwgZsMw4GLPWXzpAFoo7QTJVtmv5Pd3xfcW_JuJyqgdFkEJUCWopAVRu1cnZreOV7_9ybDLdJs0LrYiDJDpodoYf5UsVgfsLg5s-FUBIHCDX8qwDCmIVZZBFf4fv5Aw"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Enchufa y recarga"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Carga en casa"
+    },
+    {
+     "role": "heading",
+     "order": 13,
+     "text": "Descubre la carga pública"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Carga en el camino"
+    },
+    {
+     "role": "heading",
+     "order": 15,
+     "text": "¿Dudas sobre pasarte al eléctrico?"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Ver preguntas frecuentes"
+    },
+    {
+     "role": "heading",
+     "order": 17,
+     "text": "Ventajas e incentivos para coches eléctricos"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Encuentra el tuyo"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.mcard",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 4
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "universe",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Explora el universo CUPRA"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "CUPRA SHOP"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "KINGS LEAGUE"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "CUPRA SOUND MAKERS"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "EMBAJADORES"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "BEYOND REBEL, RAVAL"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "CUPRA Raval VZ CUSTOM CUPRA by ABT"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "CUPRA MUSIC"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "PÁDEL"
+    }
+   ],
+   "imgCount": 8,
+   "editableTexts": 9,
+   "repeats": [
+    {
+     "unitSelector": "DIV.ucard",
+     "count": 8,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "disc",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Oferta para un CUPRA Raval Endurance 155kW (210CV) 51,5kWh con un Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 13,6 a 16,2 kWh/100km Emisiones ponderadas de CO2 de 0 g/km (Valores WLTP). Imagen acabado Cupra Raval con opcionales."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "PVP recomendado financiando en Península y Baleares de 32.029,23€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos)."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Ejemplo: 48 cuotas de 200,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 17.167,28€ (calculada con 10.000 km anuales). . Entrada: 11.350,89€. Importe total financiado: 20.678,35€. Comisión de apertura CONTADO: 2,99% (618,28€). TIN: 7,99%. Importe de los intereses: 6.088,93€. Coste total del crédito: 6.707,21€. Importe total adeudado: 27.385,56€. Precio total a plazos: 38.736,45€. Precio al contado: 32.800,48€. Precio financiando 32.029,23€."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "TAE: 9,33%"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "2"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Oferta para un CUPRA Terramar 1.5 eTSI 110kW (150CV) DSG MY7 con un Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 6 a 6,4 l/100km. Emisiones ponderadas de CO2 de 136 a 145 g/km (Valores WLTP). Imagen acabado Cupra Terramar con opcionales."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "PVP recomendado financiando en Península y Baleares de 38.758,86€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos)."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Ejemplo: 48 cuotas de 250,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 26.957,57€ (calculada con 10.000 km anuales). . Entrada: 8.912,45€. Importe total financiado: 29.846,41€. Comisión de apertura CONTADO: 2,99% (892,41€). TIN: 7,99%. Importe de los intereses: 9.111,16€. Coste total del crédito: 10.003,57€. Importe total adeudado: 39.849,98€. Precio total a plazos: 48.762,43€. Precio al contado: 39.530,11€. Precio financiando 38.758,86€."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "TAE: 9,29%"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "3"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Oferta para un CUPRA Born + (190CV) 59kWh MY27 con un Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 14,2 a 16,7 kWh/100km Emisiones ponderadas de CO2 de 0 g/km (Valores WLTP). Imagen acabado Cupra Born con opcionales."
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "PVP recomendado financiando en Península y Baleares de 36.439,28€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos)."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Ejemplo: 48 cuotas de 210,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 17.030,14€ (calculada con 10.000 km anuales). . Entrada: 15.451,25€. Importe total financiado: 20.988,03€. Comisión de apertura CONTADO: 2,99% (627,54€). TIN: 7,99%. Importe de los intereses: 6.122,11€. Coste total del crédito: 6.749,65€. Importe total adeudado: 27.737,68€. Precio total a plazos: 43.188,93€. Precio al contado: 37.210,53€. Precio financiando 36.439,28€."
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "TAE: 9,34%"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "4"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Oferta para un CUPRA Formentor 1.5 eTSI 110 KW (150 CV) DSG MY 27 con un Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 5,8 a 6,4 l/100km. Emisiones ponderadas de CO2 de 132 a 144 g/km (Valores WLTP). Imagen acabado Cupra Formentor con opcionales."
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "PVP recomendado financiando en Península y Baleares de 35.210,12€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos)."
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Ejemplo: 48 cuotas de 220,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 23.062,45€ (calculada con 10.000 km anuales). . Entrada: 9.425,68€. Importe total financiado: 25.784,44€. Comisión de apertura CONTADO: 2,99% (770,95€). TIN: 7,99%. Importe de los intereses: 7.838,01€. Coste total del crédito: 8.608,96€. Importe total adeudado: 34.393,40€. Precio total a plazos: 43.819,08€. Precio al contado: 35.981,37€. Precio financiando 35.210,12€."
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "TAE: 9,30%"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "5"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Oferta para un CUPRA Leon 1.5 TSI 110 KW (150 CV) Man MY 27 con un Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 5,7 a 6,1 l/100km. Emisiones ponderadas de CO2 de 131 a 140 g/km (Valores WLTP). Imagen acabado Cupra Leon 5D con opcionales."
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "PVP recomendado financiando en Península y Baleares de 30.916,09€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos)."
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Ejemplo: 48 cuotas de 170,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 21.307,41€ (calculada con 10.000 km anuales). . Entrada: 8.456,42€. Importe total financiado: 22.459,68€. Comisión de apertura CONTADO: 2,99% (671,54€). TIN: 7,99%. Importe de los intereses: 7.007,73€. Coste total del crédito: 7.679,27€. Importe total adeudado: 30.138,95€. Precio total a plazos: 38.595,37€. Precio al contado: 31.687,34€. Precio financiando 30.916,09€."
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "TAE: 9,27%"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "6"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Oferta para un CUPRA Leon 1.5 TSI 110 KW (150 CV) Man MY 27 con un Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 5,8 a 6,2 l/100km. Emisiones ponderadas de CO2 de 133 a 142 g/km (Valores WLTP). Imagen acabado Cupra Leon SP con opcionales."
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "PVP recomendado financiando en Península y Baleares de 31.905,69€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos)."
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Ejemplo: 48 cuotas de 190,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 21.366,22€ (calculada con 10.000 km anuales). . Entrada: 8.583,73€. Importe total financiado: 23.321,96€. Comisión de apertura CONTADO: 2,99% (697,33€). TIN: 7,99%. Importe de los intereses: 7.164,26€. Coste total del crédito: 7.861,59€. Importe total adeudado: 31.183,55€. Precio total a plazos: 39.767,28€. Precio al contado: 32.676,94€. Precio financiando 31.905,69€."
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "TAE: 9,29%"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "7"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Oferta para un CUPRA Tavascan 58kWh 140kW (190CV) MY27 con un Oferta de financiación válida para clientes particulares que financien un crédito mínimo de 10.000,00€ con una permanencia mínima de la financiación de 48 meses a través de Volkswagen Bank GmbH S.E. (según condiciones contractuales). Sistema de amortización francés. El modelo visualizado puede no corresponder exactamente con el ofertado. Oferta válida hasta el 31/12/2026. Consumo medio combinado de 15,4 a 17,2 kWh/100km Emisiones ponderadas de CO2 de 0 g/km (Valores WLTP). Imagen acabado Cupra Tavascan con opcionales."
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "PVP recomendado financiando en Península y Baleares de 36.843,44€ (IVA, transporte, impuesto de matriculación, descuento de marca y concesionario y bonificación Volkswagen Bank GmbH S.E. incluidos)."
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Ejemplo: 48 cuotas de 260,00€ y si lo deseas, al cabo de 4 años podrás cambiarlo por otro modelo, devolverlo o quedártelo pagando la cuota final de 20.021,16€ (calculada con 10.000 km anuales). . Entrada: 11.631,80€. Importe total financiado: 25.211,64€. Comisión de apertura CONTADO: 2,99% (753,83€). TIN: 7,99%. Importe de los intereses: 7.289,52€. Coste total del crédito: 8.043,35€. Importe total adeudado: 33.254,99€. Precio total a plazos: 44.886,79€. Precio al contado: 37.614,69€. Precio financiando 36.843,44€."
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "TAE: 9,35%"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "* Utilizamos un método estándar para estimar los costos de combustible y electricidad. Puedes ingresar tus propios precios si están disponibles. Nuestros cálculos se basan en el consumo eléctrico medio según el ciclo WLTP. Esto no tiene en cuenta factores como el equipamiento actual del coche, el estilo de conducción, los neumáticos y su estado, el tráfico, las condiciones de la carretera, la antigüedad y el estado de la batería, el clima, el terreno y otros factores. El resultado es una estimación basada en el consumo WLTP. Para recorridos superiores a la autonomía eléctrica homologada del vehículo, la estimación de ahorro mostrada puede diferir del ahorro real obtenido."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 8,
+   "repeats": [
+    {
+     "unitSelector": "DIV.disc__item",
+     "count": 8,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 5
+     },
+     "uniform": false
+    }
+   ]
+  }
+ ]
+}
