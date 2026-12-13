@@ -179,7 +179,7 @@
   object-fit: cover;
 }
 
-.cclite .pick-options li[aria-selected] .pick-btn::after {
+.cclite .pick-options li.is-selected .pick-btn::after {
   content: '';
   position: absolute;
   inset: -4px;
@@ -195,7 +195,7 @@
   display: none;
 }
 
-.cclite .pick-options li[aria-selected] .pick-label {
+.cclite .pick-options li.is-selected .pick-label {
   position: absolute;
   left: 0;
   bottom: 0;
@@ -263,7 +263,7 @@
   }
 
   .cclite .pick-selected,
-  .cclite .pick-options li[aria-selected] .pick-label {
+  .cclite .pick-options li.is-selected .pick-label {
     min-height: 40px;
   }
 
@@ -362,11 +362,11 @@
   }
 
   .cclite .pick-selected,
-  .cclite .pick-options li[aria-selected] .pick-label {
+  .cclite .pick-options li.is-selected .pick-label {
     min-height: 48px;
   }
 
-  .cclite .pick-options li[aria-selected] .pick-label {
+  .cclite .pick-options li.is-selected .pick-label {
     flex-direction: column;
     gap: 0;
     align-items: baseline;

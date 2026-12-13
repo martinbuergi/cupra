@@ -1,5 +1,6 @@
 /*
  * cmedia — content + media (media left): image cell | h2, paragraphs and CTA links.
+ * Variant `right`: media on the right (CSS only).
  * Scroll reveal on the text column.
  * Decode tier: template-slotted.
  */

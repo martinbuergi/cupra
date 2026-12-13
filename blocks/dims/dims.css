@@ -322,3 +322,201 @@ body.bg-raval main {
     gap: 8px;
   }
 }
+
+/* variant `chips` — several powertrains: a chip row (ds-chips) swaps the drawing and the figures */
+.dims.chips .dims-subtitle {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.dims.chips .dims-top .dims-subtitle a:any-link {
+  text-decoration: underline;
+}
+
+.dims.chips .dims-box-subtitle {
+  color: var(--c-text);
+}
+
+.dims.chips .dims-item dt {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.dims.chips .dims-chips-wrap {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto var(--gutter);
+}
+
+.dims.chips .dims-chips {
+  display: flex;
+  gap: 8px;
+  margin: -4px;
+  padding: 4px;
+  border-radius: 100000px;
+  overflow: auto hidden;
+  scrollbar-width: none;
+}
+
+.dims.chips .dims-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.dims.chips .dims-chip {
+  position: relative;
+  isolation: isolate;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  box-sizing: border-box;
+  min-width: 80px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 100000px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: var(--ls);
+  color: var(--c-text);
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* ds-blur surface: glass fill + 1px border on a pseudo layer, so the border never shifts the label */
+.dims.chips .dims-chip::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  border-radius: inherit;
+  background: rgb(250 250 250 / 5%);
+  backdrop-filter: blur(40px);
+  pointer-events: none;
+}
+
+.dims.chips .dims-chip[aria-selected='true']::before {
+  border-color: var(--c-text);
+  background: rgb(250 250 250 / 15%);
+}
+
+.dims.chips .dims-chip:hover::before {
+  background: rgb(250 250 250 / 10%);
+}
+
+.dims.chips .dims-chip:focus-visible {
+  outline: 2px solid #6b8494;
+  outline-offset: 2px;
+}
+
+.dims.chips .dims-chip:focus-visible::before {
+  background: rgb(250 250 250 / 10%);
+}
+
+.dims.chips .dims-chip:active::before {
+  background: rgb(250 250 250 / 15%);
+}
+
+/* overflow arrows (ds-icon-button rounded, medium) */
+.dims.chips .dims-chips-scroll {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: block;
+  width: 40px;
+  height: 40px;
+  border: 1px solid transparent;
+  border-radius: 100000px;
+  background: #474852;
+  transform: translateY(-50%);
+}
+
+.dims.chips .dims-chips-scroll[hidden] {
+  display: none;
+}
+
+.dims.chips .dims-chips-scroll::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 20px;
+  height: 20px;
+  background-color: var(--c-text);
+  mask: url('/icons/arrow-right.svg') no-repeat center / contain;
+}
+
+.dims.chips .dims-chips-scroll-left {
+  left: 0;
+}
+
+.dims.chips .dims-chips-scroll-left::after {
+  mask-image: url('/icons/arrow-left.svg');
+}
+
+.dims.chips .dims-chips-scroll-right {
+  right: 0;
+}
+
+.dims.chips .dims-panel {
+  display: contents;
+}
+
+.dims.chips .dims-panel[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dims.chips .dims-chips {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (width < 768px) {
+  .dims.chips .dims-data {
+    gap: 20px;
+    padding: 20px 0;
+  }
+}
+
+@media (width >= 768px) {
+  .dims.chips .dims-content {
+    gap: 32px;
+  }
+}
+
+@media (width >= 1024px) {
+  .dims.chips .dims-top {
+    padding-bottom: 24px;
+  }
+
+  .dims.chips .dims-box-top {
+    gap: 8px;
+  }
+
+  /* the drawing fills the row the data box sets (object-fit: cover) */
+  .dims.chips .dims-image {
+    position: relative;
+  }
+
+  .dims.chips .dims-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+@media (width >= 1440px) {
+  .dims.chips .dims-top {
+    padding-bottom: 48px;
+  }
+}

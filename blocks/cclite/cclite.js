@@ -40,9 +40,10 @@ function picker(cell) {
     const options = moveInto(el('div', 'pick-options'), [list]);
     fs.append(options);
     const items = [...list.children];
+    // aria-selected is not allowed on a plain <li>: mark the selected swatch button as pressed
     const select = (li) => items.forEach((it) => {
-      if (it === li) it.setAttribute('aria-selected', 'true');
-      else it.removeAttribute('aria-selected');
+      it.classList.toggle('is-selected', it === li);
+      it.querySelector('.pick-btn')?.setAttribute('aria-pressed', String(it === li));
     });
     items.forEach((li) => {
       const media = li.querySelector('picture') || li.querySelector('img');
