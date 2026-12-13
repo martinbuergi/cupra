@@ -11,6 +11,8 @@
  * Decode tier: template-slotted.
  */
 
+import { onScrollFrame } from '../../scripts/scroll.js';
+
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -123,16 +125,17 @@ export default function decorate(block) {
 
   // pin: fixed between the block top and (block bottom - stage height), like ScrollTrigger pin
   const desktop = window.matchMedia('(width >= 1024px)');
-  const run = () => {
-    const start = block.getBoundingClientRect().top + window.scrollY;
-    const end = start + block.offsetHeight - stage.offsetHeight;
-    const y = window.scrollY;
-    const on = desktop.matches;
-    stage.classList.toggle('is-pinned', on && y > start && y < end);
-    stage.classList.toggle('is-pinned-end', on && y >= end && end > start);
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  window.addEventListener('load', run);
-  run();
+  onScrollFrame({
+    measure: () => {
+      const start = block.getBoundingClientRect().top + window.scrollY;
+      return {
+        start, end: start + block.offsetHeight - stage.offsetHeight, y: window.scrollY,
+      };
+    },
+    mutate: ({ start, end, y }) => {
+      const on = desktop.matches;
+      stage.classList.toggle('is-pinned', on && y > start && y < end);
+      stage.classList.toggle('is-pinned-end', on && y >= end && end > start);
+    },
+  });
 }

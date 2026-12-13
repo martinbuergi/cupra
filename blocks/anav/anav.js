@@ -6,6 +6,8 @@
  * Decode tier: template-slotted.
  */
 
+import { onScrollFrame } from '../../scripts/scroll.js';
+
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -73,20 +75,21 @@ export default function decorate(block) {
   const links = [...bar.querySelectorAll('.anav-links a[href^="#"]')];
   const targets = links.map((a) => document.getElementById(a.getAttribute('href').slice(1)));
   const docTop = (t) => t.getBoundingClientRect().top + window.scrollY;
-  const run = () => {
-    const vh = window.innerHeight;
-    block.classList.toggle('is-scrolled', window.scrollY > vh * 0.9);
-    let cur = 0;
-    targets.forEach((t, i) => {
-      if (t && docTop(t) <= window.scrollY + vh * 0.5) cur = i;
-    });
-    links.forEach((a, i) => {
-      if (i === cur) a.setAttribute('aria-current', 'true');
-      else a.removeAttribute('aria-current');
-    });
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  window.addEventListener('load', run);
-  run();
+  onScrollFrame({
+    measure: () => {
+      const vh = window.innerHeight;
+      let cur = 0;
+      targets.forEach((t, i) => {
+        if (t && docTop(t) <= window.scrollY + vh * 0.5) cur = i;
+      });
+      return { scrolled: window.scrollY > vh * 0.9, cur };
+    },
+    mutate: ({ scrolled, cur }) => {
+      block.classList.toggle('is-scrolled', scrolled);
+      links.forEach((a, i) => {
+        if (i === cur) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    },
+  });
 }

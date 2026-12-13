@@ -6,6 +6,8 @@
  * Decode tier: reconstructive (cards classified by content).
  */
 
+import { reveal } from '../../scripts/scroll.js';
+
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -22,28 +24,6 @@ function unitOf(node, cell) {
   let n = node;
   while (n.parentElement && n.parentElement !== cell) n = n.parentElement;
   return n;
-}
-
-function reveal(nodes) {
-  nodes.forEach((n) => n.setAttribute('data-reveal', ''));
-  const run = () => {
-    const line = window.innerHeight * 0.9;
-    nodes.forEach((n) => {
-      const r = n.getBoundingClientRect();
-      const top = r.top - (parseFloat(n.dataset.ry) || 0);
-      const p = Math.min(1, Math.max(0, (line - top) / Math.max(1, r.height)));
-      const e = 1 - (1 - p) * (1 - p);
-      const y = 20 * (1 - e);
-      n.dataset.ry = String(y);
-      n.style.opacity = String(e);
-      n.style.visibility = e > 0 ? 'visible' : 'hidden';
-      n.style.transform = y ? `translateY(${y}px)` : '';
-    });
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  window.addEventListener('load', run);
-  run();
 }
 
 const POS = ['abt-card-s0', 'abt-card-s1', 'abt-card-s4', 'abt-card-out-l', 'abt-card-out-r'];

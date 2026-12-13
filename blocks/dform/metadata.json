@@ -1,0 +1,11 @@
+{
+  "variantName": "dform",
+  "baseBlock": "form",
+  "canonicalModel": "configuration",
+  "visualCharacteristics": "Multi-step lead form (request an offer): head, stepper and steps with option, select and input fields.",
+  "contentPattern": "Two cells per row: configuration cell (Heading, Steps, Step, Note, Hidden, Options <name>, Select <name>, ...) | authored content (titles, labels, option lists, errors, notes).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval-cw/solicita-oferta-cupra-raval.",
+  "reuseGuidance": "Reuse dform for the same form-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

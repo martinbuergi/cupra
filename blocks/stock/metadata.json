@@ -1,0 +1,11 @@
+{
+  "variantName": "stock",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Car stock search card: title, lede, cover car image, filter selects (model, engine, car type), stock count and a CTA to the stock locator.",
+  "contentPattern": "h2 title, lede paragraph, cover picture, filters as a label paragraph followed by a list of options, CTA link (rows or one flat cell).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/index, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse stock for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

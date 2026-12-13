@@ -1,0 +1,11 @@
+{
+  "variantName": "esum",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Engine summary: section head, image, info text and a stats box with labelled figures and CTAs.",
+  "contentPattern": "Rows by content: h2 + paragraph (head), image, h3 + paragraph (info), a lower heading (stats box title), two-cell rows label | value, CTA links.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse esum for the same columns-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

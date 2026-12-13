@@ -1,0 +1,11 @@
+{
+  "variantName": "universe",
+  "baseBlock": "carousel",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Continuous marquee rail of image and title cards, each card a single link.",
+  "contentPattern": "Head row: h2 title. Card rows: image cell (desktop picture, optional mobile picture) | h3 whose text links to the card page.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /en/index, /es-es/index.",
+  "reuseGuidance": "Reuse universe for the same carousel-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

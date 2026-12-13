@@ -1,0 +1,20 @@
+{
+  "variantName": "dims",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Model dimensions: section head, technical drawing and a data box of labelled figures with a CTA.",
+  "contentPattern": "Rows by content: h2 + paragraph (head), drawing image, h3 + paragraph (box head), two-cell rows label | value (strong = number), strong CTA link. Option chips: after the head rows, one group per powertrain: an h4 row (chip label), its drawing image row and its label | value rows; rows before the first h4 stay shared. The box head (h3 + paragraph) and CTA are shared.",
+  "options": [
+    {
+      "class": "specs",
+      "label": "Specs page"
+    },
+    {
+      "class": "chips",
+      "label": "Powertrain chips"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval/caracteristicas-raval-endurance, /es-es/coches/raval/caracteristicas-raval-plus, /es-es/coches/raval/caracteristicas-raval-vz, /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse dims for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

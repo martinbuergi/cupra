@@ -7,6 +7,8 @@
  * Decode tier: template-slotted (each row moved into its layer).
  */
 
+import { onScrollFrame } from '../../scripts/scroll.js';
+
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -86,20 +88,17 @@ export default function decorate(block) {
   rows.forEach((row) => row.remove());
   block.append(stage, layers);
 
-  const run = () => {
-    const vh = window.innerHeight;
-    const top = block.getBoundingClientRect().top + window.scrollY;
-    const s = (window.scrollY - top) / vh;
-    secs.forEach((layer, i) => setVis(layer, kf(SEC[i] || SEC[SEC.length - 1], s)));
-    hls.forEach((layer, i) => {
-      const h = HL[i] || { at: 10.1 + (i - HL.length + 1), y: 0 };
-      const o = kf([[h.at - 0.5, 0], [h.at - 0.3, 1], [h.at + 0.3, 1], [h.at + 0.5, 0]], s);
-      setVis(layer, o);
-      layer.style.transform = `translateY(calc(-50% + ${h.y}px))`;
-    });
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  window.addEventListener('load', run);
-  run();
+  onScrollFrame({
+    // s = scroll position in viewport heights from the block top
+    measure: () => -block.getBoundingClientRect().top / window.innerHeight,
+    mutate: (s) => {
+      secs.forEach((layer, i) => setVis(layer, kf(SEC[i] || SEC[SEC.length - 1], s)));
+      hls.forEach((layer, i) => {
+        const h = HL[i] || { at: 10.1 + (i - HL.length + 1), y: 0 };
+        const o = kf([[h.at - 0.5, 0], [h.at - 0.3, 1], [h.at + 0.3, 1], [h.at + 0.5, 0]], s);
+        setVis(layer, o);
+        layer.style.transform = `translateY(calc(-50% + ${h.y}px))`;
+      });
+    },
+  });
 }

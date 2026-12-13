@@ -1,0 +1,11 @@
+{
+  "variantName": "trims",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Versions table: one card per trim with image, name, tagline, tags, key features and CTAs; horizontal list with arrows and dots on small screens.",
+  "contentPattern": "Heading row, then one row per version: image cell | h3 name (optionally linked), tagline, first list = tags, last list = key features, CTAs (em = secondary, strong = primary).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse trims for the same cards-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

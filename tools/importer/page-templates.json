@@ -1,0 +1,310 @@
+{
+  "templates": [
+    {
+      "name": "model-overview",
+      "urls": [
+        "https://www.cupra.com/es-es/coches/born",
+        "https://www.cupra.com/es-es/coches/formentor",
+        "https://www.cupra.com/es-es/coches/terramar"
+      ],
+      "representativeUrl": "https://www.cupra.com/es-es/coches/born",
+      "description": "Car model overview page: video hero, colour picker, versions, cards carousels, dimensions, engines, specs, app promo and stock search (any subset and order)",
+      "blocks": [
+        {
+          "name": "cwhero",
+          "instances": [
+            ".cw-hero.base-container"
+          ]
+        },
+        {
+          "name": "scrolly",
+          "instances": [
+            ".scrollytelling.base-container"
+          ]
+        },
+        {
+          "name": "cclite",
+          "instances": [
+            ".cc-lite.base-container"
+          ]
+        },
+        {
+          "name": "trims",
+          "instances": [
+            ".trim-table.base-container"
+          ]
+        },
+        {
+          "name": "abt",
+          "instances": [
+            ".slide-cards-center-click"
+          ]
+        },
+        {
+          "name": "specs",
+          "instances": [
+            ".specs-cards.base-container"
+          ]
+        },
+        {
+          "name": "cards-info",
+          "instances": [
+            ".info-cards.base-container"
+          ]
+        },
+        {
+          "name": "hscroll",
+          "instances": [
+            ".horizontal-scroll-cards.base-container"
+          ]
+        },
+        {
+          "name": "dims",
+          "instances": [
+            ".engine-dimensions.base-container"
+          ]
+        },
+        {
+          "name": "esum",
+          "instances": [
+            ".engine-summary.base-container"
+          ]
+        },
+        {
+          "name": "mca",
+          "instances": [
+            ".my-cupra-app.base-container"
+          ]
+        },
+        {
+          "name": "cmedia",
+          "instances": [
+            ".content-media.base-container"
+          ]
+        },
+        {
+          "name": "stock",
+          "instances": [
+            ".car-stock-search.base-container"
+          ]
+        },
+        {
+          "name": "short",
+          "instances": [
+            ".shortcuts-links.base-container"
+          ]
+        },
+        {
+          "name": "rdisc",
+          "instances": [
+            ".container-body > .disclaimer"
+          ]
+        },
+        {
+          "name": "anav",
+          "instances": [
+            ".anchor-nav.base-container"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "name": "model-hero",
+          "selector": [
+            ".cw-hero.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cwhero"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s2",
+          "name": "scrollytelling",
+          "selector": [
+            ".scrollytelling.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "scrolly"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s3",
+          "name": "colour-and-wheel-picker",
+          "selector": [
+            ".cc-lite.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cclite"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s4",
+          "name": "versions",
+          "selector": [
+            ".trim-table.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "trims"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s5",
+          "name": "slide-cards",
+          "selector": [
+            ".slide-cards-center-click"
+          ],
+          "style": null,
+          "blocks": [
+            "abt"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s6",
+          "name": "specs-cards",
+          "selector": [
+            ".specs-cards.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "specs"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s7",
+          "name": "info-cards",
+          "selector": [
+            ".info-cards.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-info"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s8",
+          "name": "horizontal-scroll-cards",
+          "selector": [
+            ".horizontal-scroll-cards.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "hscroll"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s9",
+          "name": "dimensions",
+          "selector": [
+            ".engine-dimensions.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "dims"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s10",
+          "name": "engine-summary",
+          "selector": [
+            ".engine-summary.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "esum"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s11",
+          "name": "my-cupra-app",
+          "selector": [
+            ".my-cupra-app.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "mca"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s12",
+          "name": "content-media",
+          "selector": [
+            ".content-media.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "cmedia"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s13",
+          "name": "stock-search",
+          "selector": [
+            ".car-stock-search.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "stock"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s14",
+          "name": "shortcut-links",
+          "selector": [
+            ".shortcuts-links.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "short"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s15",
+          "name": "legal-disclaimers",
+          "selector": [
+            ".container-body > .disclaimer"
+          ],
+          "style": null,
+          "blocks": [
+            "rdisc"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "s16",
+          "name": "bottom-anchor-nav",
+          "selector": [
+            ".anchor-nav.base-container"
+          ],
+          "style": null,
+          "blocks": [
+            "anav"
+          ],
+          "defaultContent": []
+        }
+      ],
+      "urlPattern": "/es-es/coches/*"
+    }
+  ],
+  "metadata": {
+    "projectType": "da"
+  }
+}

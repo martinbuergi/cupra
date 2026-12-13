@@ -1,0 +1,11 @@
+{
+  "variantName": "mca",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "My CUPRA App promo: head with a download trigger and three phone mock-ups that rise into place as the pinned block scrolls in.",
+  "contentPattern": "Head row: h2, paragraphs, strong paragraph (download trigger label). Card rows: image | heading. Dialog row: download dialog text.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse mca for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

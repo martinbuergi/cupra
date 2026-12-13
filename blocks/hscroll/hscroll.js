@@ -7,6 +7,8 @@
  * Decode tier: reconstructive (cards classified by content).
  */
 
+import { reveal, onScrollFrame, requestScrollFrame } from '../../scripts/scroll.js';
+
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -26,28 +28,6 @@ function unitOf(node, cell) {
 }
 
 const desktop = window.matchMedia('(width >= 1024px)');
-
-function reveal(nodes) {
-  nodes.forEach((n) => n.setAttribute('data-reveal', ''));
-  const run = () => {
-    const line = window.innerHeight * 0.9;
-    nodes.forEach((n) => {
-      const r = n.getBoundingClientRect();
-      const top = r.top - (parseFloat(n.dataset.ry) || 0);
-      const p = Math.min(1, Math.max(0, (line - top) / Math.max(1, r.height)));
-      const e = 1 - (1 - p) * (1 - p);
-      const y = 20 * (1 - e);
-      n.dataset.ry = String(y);
-      n.style.opacity = String(e);
-      n.style.visibility = e > 0 ? 'visible' : 'hidden';
-      n.style.transform = y ? `translateY(${y}px)` : '';
-    });
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  window.addEventListener('load', run);
-  run();
-}
 
 const LINK_CSS = ':host{display:block}::slotted(*){display:contents}'
   + 'a{display:flex;align-items:center;gap:var(--cta-gap,4px);font-size:inherit;'
@@ -161,31 +141,43 @@ export default function decorate(block) {
     hMax = Math.max(0, track.scrollWidth - avail);
     block.style.height = `${window.innerHeight + hMax}px`;
   };
-  const run = () => {
-    const vh = window.innerHeight;
-    const start = block.getBoundingClientRect().top + window.scrollY;
-    if (desktop.matches) {
-      // the live track keeps its 1:1 travel after the pin releases
-      const t = start - window.scrollY;
-      track.style.transform = `translateX(${t}px)`;
-      stage.classList.toggle('is-revealed', t <= 0);
-      const end = start + block.offsetHeight - stage.offsetHeight;
-      const y = window.scrollY;
-      stage.classList.toggle('is-pinned', y > start && y < end);
-      stage.classList.toggle('is-pinned-end', y >= end && end > start);
-    } else {
-      stage.classList.remove('is-pinned', 'is-pinned-end');
-    }
-    contents.forEach((c) => {
-      if (desktop.matches) c.classList.add('is-in');
-      else c.classList.toggle('is-in', c.getBoundingClientRect().top < vh * 0.8);
-    });
-  };
+  onScrollFrame({
+    measure: () => {
+      const d = desktop.matches;
+      const start = block.getBoundingClientRect().top + window.scrollY;
+      return {
+        d,
+        start,
+        y: window.scrollY,
+        end: start + block.offsetHeight - stage.offsetHeight,
+        inView: d ? null
+          : contents.map((c) => c.getBoundingClientRect().top < window.innerHeight * 0.8),
+      };
+    },
+    mutate: ({
+      d, start, y, end, inView,
+    }) => {
+      if (d) {
+        // the live track keeps its 1:1 travel after the pin releases
+        const t = start - y;
+        track.style.transform = `translateX(${t}px)`;
+        stage.classList.toggle('is-revealed', t <= 0);
+        stage.classList.toggle('is-pinned', y > start && y < end);
+        stage.classList.toggle('is-pinned-end', y >= end && end > start);
+      } else {
+        stage.classList.remove('is-pinned', 'is-pinned-end');
+      }
+      contents.forEach((c, i) => {
+        if (d) c.classList.add('is-in');
+        else c.classList.toggle('is-in', inView[i]);
+      });
+    },
+  });
+  // the track width sets the block height (resize, load, track size); then re-run the scroll task
   const relayout = () => {
     layout();
-    run();
+    requestScrollFrame();
   };
-  window.addEventListener('scroll', run, { passive: true });
   window.addEventListener('resize', relayout);
   window.addEventListener('load', relayout);
   // the section is hidden until it has loaded: measure again once the track has a size

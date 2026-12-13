@@ -1,0 +1,11 @@
+{
+  "variantName": "specs",
+  "baseBlock": "carousel",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Centred cards carousel: the active card centred with scaled neighbours at the sides; side areas move the carousel on desktop.",
+  "contentPattern": "Heading row (h2 + paragraph), then one row per card: media cell (image, optional .mp4 link) | h3, paragraph, optional link.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse specs for the same carousel-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

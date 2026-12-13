@@ -89,6 +89,8 @@ function buildLogo(brand) {
   link.className = 'site-header-logo';
   link.setAttribute('aria-label', label.textContent.trim() || 'Go to Homepage');
   if (pic) link.append(pic);
+  // the logo is always above the fold: don't let the default lazy loading delay it
+  link.querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; });
   link.append(label);
   return link;
 }

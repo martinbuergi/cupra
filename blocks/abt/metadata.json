@@ -1,0 +1,11 @@
+{
+  "variantName": "abt",
+  "baseBlock": "carousel",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Centred slide cards in a coverflow: the second card starts centred and clicking a side card centres it.",
+  "contentPattern": "Heading row, then one row per card: image cell | h3, paragraph, CTA (strong link).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse abt for the same carousel-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

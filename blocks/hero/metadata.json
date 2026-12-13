@@ -1,0 +1,11 @@
+{
+  "variantName": "hero",
+  "baseBlock": "hero",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Full-viewport car-range hero: one item per model with video or image background, eyebrow, model name, lede, monthly price with footnote and CTAs; a thumbnail rail switches the active model with a 3 s fade.",
+  "contentPattern": "One row per model: background cell (picture or .mp4 link) | copy cell (h2 eyebrow, h2 model name, lede, price title, price with <sup> footnote index, conditions, CTAs).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /en/index, /es-es/index.",
+  "reuseGuidance": "Reuse hero for the same hero-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

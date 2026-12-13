@@ -1,0 +1,11 @@
+{
+  "variantName": "cwhero",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Model hero with a full-bleed background video that plays once, title, intro, price box, CTAs, badge and scroll hint.",
+  "contentPattern": "Rows recognised by content: .mp4 links (desktop, then mobile), h1 (em = pretitle) + intro, price label/value/conditions paragraphs, CTAs, badge image, scroll hint text.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse cwhero for the same hero-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

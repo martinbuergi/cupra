@@ -1,0 +1,11 @@
+{
+  "variantName": "offers",
+  "baseBlock": "carousel",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Scroll-collapse offer cards: section head and a looped card slider that pins for one viewport while the active card image collapses from full-bleed into the card.",
+  "contentPattern": "Head row: h2 title + lede. Card rows: image cell (desktop image, optional mobile image) | h3 title, text and CTA.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/index.",
+  "reuseGuidance": "Reuse offers for the same carousel-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

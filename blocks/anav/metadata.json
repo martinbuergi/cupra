@@ -1,0 +1,11 @@
+{
+  "variantName": "anav",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "In-page anchor navigation fixed at the bottom of the viewport, with CTAs that appear once the page scrolls past the hero.",
+  "contentPattern": "Row 1: list of #anchor links (targets are sections with Anchor section metadata). Row 2: CTAs (em link = secondary, strong link = primary).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse anav for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

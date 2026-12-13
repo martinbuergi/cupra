@@ -1,0 +1,16 @@
+{
+  "variantName": "short",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Shortcut links: a heading and a list of links, each with an arrow.",
+  "contentPattern": "A row with the heading and a row with the list of links (any order).",
+  "options": [
+    {
+      "class": "specs",
+      "label": "Specs page"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval/caracteristicas-raval-endurance, /es-es/coches/raval/caracteristicas-raval-plus, /es-es/coches/raval/caracteristicas-raval-vz, /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse short for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

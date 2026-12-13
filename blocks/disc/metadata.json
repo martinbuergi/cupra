@@ -1,0 +1,11 @@
+{
+  "variantName": "disc",
+  "baseBlock": "custom",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Offer disclaimers: numbered footnotes referenced by the hero price indexes.",
+  "contentPattern": "One row per footnote: index cell (number, empty for an unnumbered note) | text cell (paragraphs). A single-cell row is a note without index.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/index.",
+  "reuseGuidance": "Reuse disc for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

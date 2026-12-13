@@ -1,0 +1,11 @@
+{
+  "variantName": "discover",
+  "baseBlock": "carousel",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Centred coverflow of cards: active card centred with two scaled neighbours each side, click a side card to centre it.",
+  "contentPattern": "Head row: h2 title. Card rows: image cell (picture, optional badge paragraph) | h3 heading, text, CTA (<strong> = primary).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /en/index, /es-es/index.",
+  "reuseGuidance": "Reuse discover for the same carousel-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

@@ -1,0 +1,11 @@
+{
+  "variantName": "ficons",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Feature highlights: a heading and a list of features, each with an icon.",
+  "contentPattern": "Heading row and list row; each list item is an :icon-name: token plus a label.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval/caracteristicas-raval-endurance, /es-es/coches/raval/caracteristicas-raval-plus, /es-es/coches/raval/caracteristicas-raval-vz.",
+  "reuseGuidance": "Reuse ficons for the same cards-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

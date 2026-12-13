@@ -10,6 +10,8 @@
  * Decode tier: template-slotted.
  */
 
+import { onScrollFrame } from '../../scripts/scroll.js';
+
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -129,15 +131,14 @@ export default function decorate(block) {
 
   // hero curtain: the fixed layers leave with the scroll (live: GSAP curtain)
   const layers = [bg, container];
-  const run = () => {
-    const vh = window.innerHeight;
-    const y = Math.min(window.scrollY, vh);
-    layers.forEach((layer) => {
-      layer.style.transform = y ? `translateY(${-y}px)` : '';
-      layer.style.visibility = window.scrollY >= vh ? 'hidden' : '';
-    });
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  run();
+  onScrollFrame({
+    measure: () => ({ vh: window.innerHeight, scrollY: window.scrollY }),
+    mutate: ({ vh, scrollY }) => {
+      const y = Math.min(scrollY, vh);
+      layers.forEach((layer) => {
+        layer.style.transform = y ? `translateY(${-y}px)` : '';
+        layer.style.visibility = scrollY >= vh ? 'hidden' : '';
+      });
+    },
+  });
 }

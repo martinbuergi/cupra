@@ -5,9 +5,14 @@
  *   two-cell rows = one figure each: label | value (strong = the number, the rest = the unit);
  *   a strong link (CTA).
  * Variant `specs`: the model-specs page instance (larger subtitle and labels).
+ * Variant `chips`: several powertrains. An h4 row opens a powertrain group (the h4 = chip label);
+ *   the image and label | value rows that follow belong to it. Chips swap drawing and figures.
+ *   Rows before the first h4 stay shared (always shown).
  * Scroll reveal on the head, the drawing and the box.
  * Decode tier: template-slotted, figures reconstructive.
  */
+
+import { reveal } from '../../scripts/scroll.js';
 
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
@@ -25,28 +30,6 @@ function unitOf(node, cell) {
   let n = node;
   while (n.parentElement && n.parentElement !== cell) n = n.parentElement;
   return n;
-}
-
-function reveal(nodes) {
-  nodes.forEach((n) => n.setAttribute('data-reveal', ''));
-  const run = () => {
-    const line = window.innerHeight * 0.9;
-    nodes.forEach((n) => {
-      const r = n.getBoundingClientRect();
-      const top = r.top - (parseFloat(n.dataset.ry) || 0);
-      const p = Math.min(1, Math.max(0, (line - top) / Math.max(1, r.height)));
-      const e = 1 - (1 - p) * (1 - p);
-      const y = 20 * (1 - e);
-      n.dataset.ry = String(y);
-      n.style.opacity = String(e);
-      n.style.visibility = e > 0 ? 'visible' : 'hidden';
-      n.style.transform = y ? `translateY(${y}px)` : '';
-    });
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  window.addEventListener('load', run);
-  run();
 }
 
 function heads(cell, target, prefix) {
@@ -74,6 +57,43 @@ function figure(row) {
   return item;
 }
 
+function chipsBar(groups, onSelect) {
+  const wrap = el('div', 'dims-chips-wrap');
+  const bar = el('div', 'dims-chips', { role: 'tablist' });
+  groups.forEach((g, i) => {
+    const chip = el('button', 'dims-chip', {
+      type: 'button', role: 'tab', 'aria-selected': String(i === 0),
+    });
+    chip.textContent = g.label;
+    chip.addEventListener('click', () => onSelect(i));
+    bar.append(chip);
+  });
+  // overflow arrows (ds-chips scroll-button): pointer helpers only;
+  // the chips themselves stay reachable by Tab and swipe
+  const arrows = ['left', 'right'].map((dir) => {
+    const btn = el('button', `dims-chips-scroll dims-chips-scroll-${dir}`, {
+      type: 'button', tabindex: '-1', 'aria-hidden': 'true',
+    });
+    btn.hidden = true;
+    btn.addEventListener('click', () => {
+      const step = bar.clientWidth / 2;
+      bar.scrollBy({ left: dir === 'left' ? -step : step });
+    });
+    return btn;
+  });
+  const sync = () => {
+    const max = bar.scrollWidth - bar.clientWidth;
+    const at = Math.abs(bar.scrollLeft);
+    arrows[0].hidden = !(max > 1 && at > 1);
+    arrows[1].hidden = !(max > 1 && at < max - 1);
+  };
+  bar.addEventListener('scroll', sync, { passive: true });
+  if (window.ResizeObserver) new ResizeObserver(sync).observe(bar);
+  else window.addEventListener('resize', sync);
+  wrap.append(bar, ...arrows);
+  return { wrap, bar };
+}
+
 export default function decorate(block) {
   if (block.querySelector(':scope > .shell')) return;
   const shell = el('div', 'shell');
@@ -85,7 +105,32 @@ export default function decorate(block) {
   const data = el('div', 'dims-data');
   const cta = el('div', 'dims-cta');
   const rows = [...block.children];
+  const groups = block.classList.contains('chips') ? [] : null;
+  let group = null;
+  const chipRow = (row) => {
+    const cells = [...row.children];
+    const cell = cells[0] || row;
+    const h4 = cells.length < 2 && !cell.querySelector('h1, h2, h3') && cell.querySelector('h4');
+    if (h4) {
+      group = { label: h4.textContent.trim(), image: el('div', 'dims-panel'), data: el('div', 'dims-panel') };
+      groups.push(group);
+      h4.remove();
+      if (cell.querySelector('picture, img')) moveInto(group.image, [...cell.childNodes]);
+      return true;
+    }
+    if (!group) return false;
+    if (cells.length >= 2) {
+      group.data.append(figure(row));
+      return true;
+    }
+    if (cell.querySelector('picture, img')) {
+      moveInto(group.image, [...cell.childNodes]);
+      return true;
+    }
+    return false;
+  };
   rows.forEach((row) => {
+    if (groups && chipRow(row)) return;
     const cells = [...row.children];
     if (cells.length >= 2) {
       data.append(figure(row));
@@ -114,11 +159,31 @@ export default function decorate(block) {
     }
     heads(cell, boxTop, 'dims-box');
   });
+  let chips = null;
+  let chipButtons = [];
+  if (groups && groups.length) {
+    const select = (at) => {
+      groups.forEach((g, i) => {
+        g.image.hidden = i !== at;
+        g.data.hidden = i !== at;
+      });
+      chipButtons.forEach((c, i) => c.setAttribute('aria-selected', String(i === at)));
+    };
+    groups.forEach((g) => {
+      image.append(g.image);
+      data.append(g.data);
+    });
+    const { wrap, bar } = chipsBar(groups, select);
+    chips = wrap;
+    chipButtons = [...bar.children];
+    select(0);
+  }
   box.append(boxTop, data);
   if (cta.children.length) box.append(cta);
   content.append(image, box);
-  shell.append(top, content);
+  if (chips) shell.append(top, chips, content);
+  else shell.append(top, content);
   rows.forEach((row) => row.remove());
   block.append(shell);
-  reveal([top, image, box]);
+  reveal(chips ? [top, chips, image, box] : [top, image, box]);
 }

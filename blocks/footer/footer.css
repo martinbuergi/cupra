@@ -103,6 +103,7 @@
   width: 20px;
   height: 20px;
   margin-top: -10px;
+  pointer-events: none;
   transform: rotate(180deg);
   background: var(--c-text);
   mask: url('/icons/arrow-down.svg') no-repeat center / cover;
@@ -330,17 +331,24 @@
 .footer .ft-group-title h2 {
   position: relative;
   z-index: 1;
+  padding-right: 48px;
   pointer-events: none;
 }
 
 .footer .ft-group-title h2 a {
+  display: inline-block;
+  min-height: 24px;
+  padding-block: 2px;
   pointer-events: auto;
 }
 
+/* the toggle covers only the arrow, so it no longer sits under the title link (tap targets) */
 .footer .ft-group-toggle {
   position: absolute;
-  inset: 0;
-  width: 100%;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 48px;
 }
 
 .footer .ft-group-list {
@@ -362,5 +370,9 @@
 
   .footer .ft-group-toggle {
     display: none;
+  }
+
+  .footer .ft-group-title h2 {
+    padding-right: 0;
   }
 }

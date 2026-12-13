@@ -12,6 +12,8 @@
  *   CTA row: a lone link (<em> = secondary) — the "all offers" button under the slider
  */
 
+import { onScrollFrame } from '../../scripts/scroll.js';
+
 const LOOP = 6;
 
 function div(className, ...kids) {
@@ -135,7 +137,8 @@ function scrollCollapse(block) {
     });
   };
   refresh();
-  window.addEventListener('scroll', update, { passive: true });
+  // update() reads no layout (scroll position only), so it runs in the shared frame's write phase
+  onScrollFrame({ mutate: update });
   window.addEventListener('resize', refresh);
   window.addEventListener('load', refresh);
   block.querySelectorAll('img').forEach((i) => i.addEventListener('load', refresh));

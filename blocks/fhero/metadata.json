@@ -1,0 +1,11 @@
+{
+  "variantName": "fhero",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Form-page hero with an art-directed background image, title, intro and CTAs.",
+  "contentPattern": "Rows by content: up to four images widest first (>=1436, >=1016, >=764, smaller), h1 (em = pretitle) + intro, CTA links (strong = primary, em = secondary).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval-cw/solicita-oferta-cupra-raval.",
+  "reuseGuidance": "Reuse fhero for the same hero-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

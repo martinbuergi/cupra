@@ -1,0 +1,11 @@
+{
+  "variantName": "edata",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Engine data: section head and groups of labelled technical figures.",
+  "contentPattern": "Rows by content: h2 + h3/paragraph (head); h4 starts a group; two-cell rows label | value (strong = value).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval/caracteristicas-raval-endurance, /es-es/coches/raval/caracteristicas-raval-plus, /es-es/coches/raval/caracteristicas-raval-vz.",
+  "reuseGuidance": "Reuse edata for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

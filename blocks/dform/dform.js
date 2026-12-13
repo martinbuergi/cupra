@@ -23,6 +23,8 @@
  * Decode tier: template-slotted (fields reconstructed by content).
  */
 
+import { onScrollFrame } from '../../scripts/scroll.js';
+
 const RECAPTCHA_TEST_KEY = '6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI';
 const NO_BACKEND = 'Formulario no enviado: no hay ningún servicio de recepción conectado.';
 const ARROW = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" '
@@ -375,10 +377,13 @@ function wire(block, shell, info, sentinel) {
   });
 
   let placeholder = null;
-  const syncSticky = () => {
+  // sticky info box: measured and applied in the shared scroll frame (read phase, then write phase)
+  const measureSticky = () => {
     const stuck = sentinel.getBoundingClientRect().top < 0;
-    if (stuck && !placeholder) {
-      const r = info.getBoundingClientRect();
+    return { stuck, r: stuck && !placeholder ? info.getBoundingClientRect() : null };
+  };
+  const applySticky = ({ stuck, r }) => {
+    if (stuck && !placeholder && r) {
       placeholder = el('div', 'dform-placeholder');
       placeholder.style.height = `${r.height}px`;
       info.after(placeholder);
@@ -533,13 +538,9 @@ function wire(block, shell, info, sentinel) {
     });
   });
 
-  window.addEventListener('scroll', syncSticky, { passive: true });
-  window.addEventListener('resize', () => {
-    syncLists();
-    syncSticky();
-  });
+  onScrollFrame({ measure: measureSticky, mutate: applySticky });
+  window.addEventListener('resize', syncLists);
   syncLists();
-  syncSticky();
   go(0);
 }
 

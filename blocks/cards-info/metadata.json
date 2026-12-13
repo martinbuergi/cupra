@@ -1,0 +1,11 @@
+{
+  "variantName": "cards-info",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Section head (h2 and lede) above a two-up row of elevated rounded cards on a slightly lighter dark surface: image on top, uppercase h3, body text, and a right-aligned arrow text CTA. It becomes a swipeable row with pagination dots on mobile.",
+  "contentPattern": "Heading row: h2 + paragraph (lede). Then one row per card: image cell | h3, body paragraph(s), CTA link (rendered as an uppercase arrow link). In the source the CTA href is on <ds-link-button href=...> with no <a>, so the import parser must build the link from the attribute.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/formentor (Black Edition info cards).",
+  "reuseGuidance": "Reuse cards-info for the info-cards / extended-cards component on other CUPRA pages; the head row is optional and cells are recognised by content."
+}

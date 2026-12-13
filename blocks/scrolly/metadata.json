@@ -1,0 +1,11 @@
+{
+  "variantName": "scrolly",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Scrollytelling over a pinned stage: chapter titles and highlight cards fade in and out with the scroll position.",
+  "contentPattern": "One row per layer: a heading (h2 = chapter, h3 = highlight card) and its paragraph. Optional row without heading holds the hidden step-control labels.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse scrolly for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

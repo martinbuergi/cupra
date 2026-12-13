@@ -1,0 +1,16 @@
+{
+  "variantName": "mosaic",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Mosaic cards layout: section head, topic chips on mobile, a savings calculator card and four image cards with title and arrow link.",
+  "contentPattern": "Head row: h1/h2 title + lede. Chips row: list of topics. Calculator row. Image card rows: picture | title and link.",
+  "options": [
+    {
+      "class": "compact",
+      "label": "Compact (no calculator)"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Used on /en/index, /es-es/index.",
+  "reuseGuidance": "Reuse mosaic for the same cards-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

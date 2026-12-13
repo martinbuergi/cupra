@@ -8,6 +8,8 @@
  * Decode tier: template-slotted, cards reconstructive.
  */
 
+import { reveal, onScrollFrame } from '../../scripts/scroll.js';
+
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -18,28 +20,6 @@ function el(tag, className, attrs = {}) {
 function moveInto(target, nodes) {
   nodes.forEach((n) => target.append(n));
   return target;
-}
-
-function reveal(nodes) {
-  nodes.forEach((n) => n.setAttribute('data-reveal', ''));
-  const run = () => {
-    const line = window.innerHeight * 0.9;
-    nodes.forEach((n) => {
-      const r = n.getBoundingClientRect();
-      const top = r.top - (parseFloat(n.dataset.ry) || 0);
-      const p = Math.min(1, Math.max(0, (line - top) / Math.max(1, r.height)));
-      const e = 1 - (1 - p) * (1 - p);
-      const y = 20 * (1 - e);
-      n.dataset.ry = String(y);
-      n.style.opacity = String(e);
-      n.style.visibility = e > 0 ? 'visible' : 'hidden';
-      n.style.transform = y ? `translateY(${y}px)` : '';
-    });
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  window.addEventListener('load', run);
-  run();
 }
 
 const PHONE_FROM = [700, -141, 700];
@@ -129,29 +109,35 @@ export default function decorate(block) {
 
   const phones = [...cards.children];
   const desktop = window.matchMedia('(width >= 1024px)');
-  const run = () => {
-    const vh = window.innerHeight;
-    const start = block.getBoundingClientRect().top + window.scrollY;
-    const y = window.scrollY;
-    if (!desktop.matches) {
-      phones.forEach((p) => {
-        p.style.transform = '';
+  onScrollFrame({
+    measure: () => {
+      const start = block.getBoundingClientRect().top + window.scrollY;
+      return {
+        d: desktop.matches,
+        vh: window.innerHeight,
+        start,
+        y: window.scrollY,
+        end: start + block.offsetHeight - pin.offsetHeight - 15,
+      };
+    },
+    mutate: ({
+      d, vh, start, y, end,
+    }) => {
+      if (!d) {
+        phones.forEach((p) => {
+          p.style.transform = '';
+        });
+        pin.classList.remove('is-pinned', 'is-pinned-end');
+        return;
+      }
+      const p = Math.min(1, Math.max(0, (y - (start - vh)) / vh));
+      phones.forEach((phone, i) => {
+        const sc = i === 1 ? 1 + 0.5 * (1 - p) : 1;
+        phone.style.transform = `translateY(${(PHONE_FROM[i] || 0) * (1 - p)}px) scale(${sc})`;
       });
-      pin.classList.remove('is-pinned', 'is-pinned-end');
-      return;
-    }
-    const p = Math.min(1, Math.max(0, (y - (start - vh)) / vh));
-    phones.forEach((phone, i) => {
-      const sc = i === 1 ? 1 + 0.5 * (1 - p) : 1;
-      phone.style.transform = `translateY(${(PHONE_FROM[i] || 0) * (1 - p)}px) scale(${sc})`;
-    });
-    const end = start + block.offsetHeight - pin.offsetHeight - 15;
-    pin.classList.toggle('is-pinned', y > start && y < end);
-    pin.classList.toggle('is-pinned-end', y >= end && end > start);
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  window.addEventListener('load', run);
-  run();
+      pin.classList.toggle('is-pinned', y > start && y < end);
+      pin.classList.toggle('is-pinned-end', y >= end && end > start);
+    },
+  });
   reveal([top, cards]);
 }

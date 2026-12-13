@@ -4,6 +4,8 @@
  * Decode tier: reconstructive (items classified by cell count).
  */
 
+import { onScrollFrame } from '../../scripts/scroll.js';
+
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
   if (className) node.className = className;
@@ -32,13 +34,10 @@ export default function decorate(block) {
   rows.forEach((row) => row.remove());
   block.append(...items);
 
-  const run = () => {
-    items.forEach((item) => {
-      if (item.getBoundingClientRect().top < window.innerHeight * 0.9) item.classList.add('is-in');
-    });
-  };
-  window.addEventListener('scroll', run, { passive: true });
-  window.addEventListener('resize', run);
-  window.addEventListener('load', run);
-  run();
+  onScrollFrame({
+    measure: () => items.map((item) => item.getBoundingClientRect().top < window.innerHeight * 0.9),
+    mutate: (inView) => items.forEach((item, i) => {
+      if (inView[i]) item.classList.add('is-in');
+    }),
+  });
 }

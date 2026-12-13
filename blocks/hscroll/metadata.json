@@ -1,0 +1,11 @@
+{
+  "variantName": "hscroll",
+  "baseBlock": "carousel",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Horizontal-scroll cards: on desktop the stage pins and the track moves with the scroll, video cards play on hover; swipeable row on small screens.",
+  "contentPattern": "Heading row (h2 + paragraph), then one row per card: media cell (poster image, optional .mp4 link) | h3, paragraph, optional link.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse hscroll for the same carousel-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

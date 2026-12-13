@@ -1,0 +1,11 @@
+{
+  "variantName": "hspecs",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Trim header for model-spec pages: back link, title, intro, key figures and the trim image.",
+  "contentPattern": "Rows by content: paragraph with a back link, heading + intro paragraph, two-cell rows label | value (strong = value), trim image.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval/caracteristicas-raval-endurance, /es-es/coches/raval/caracteristicas-raval-plus, /es-es/coches/raval/caracteristicas-raval-vz.",
+  "reuseGuidance": "Reuse hspecs for the same hero-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

@@ -1,0 +1,11 @@
+{
+  "variantName": "pdisc",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Page disclaimers: legal paragraphs revealed on scroll.",
+  "contentPattern": "One or more rows of paragraphs.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval/caracteristicas-raval-endurance, /es-es/coches/raval/caracteristicas-raval-plus, /es-es/coches/raval/caracteristicas-raval-vz.",
+  "reuseGuidance": "Reuse pdisc for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

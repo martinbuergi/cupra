@@ -1,0 +1,16 @@
+{
+  "variantName": "cmedia",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Content and media: image on the left, heading, text and CTAs on the right with a scroll reveal.",
+  "contentPattern": "One row: image cell | h2, paragraphs and CTA links. Option right: same content, image shown on the right.",
+  "options": [
+    {
+      "class": "right",
+      "label": "Image right"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse cmedia for the same columns-style component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}

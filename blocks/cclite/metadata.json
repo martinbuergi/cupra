@@ -1,0 +1,11 @@
+{
+  "variantName": "cclite",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Pinned colour and wheel picker over a decorative backdrop: clicking a swatch selects it and shows its name.",
+  "contentPattern": "Rows recognised by content: h2 eyebrow, h2 title, paragraph; one or two car images (desktop, mobile); pickers as h3 + list of swatch image, option name, optional em type; strong CTA link.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Used on /es-es/coches/raval, /es-es/coches/formentor.",
+  "reuseGuidance": "Reuse cclite for the same component on other CUPRA pages; cells are recognised by content, so optional cells can be omitted."
+}
