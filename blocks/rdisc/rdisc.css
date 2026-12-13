@@ -2,10 +2,10 @@
 .rdisc {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 16px;
   padding: 20px 20px 40px;
   background: var(--c-bg);
-  color: var(--c-text-subtle);
+  color: var(--c-text-subtlest);
 }
 
 .rdisc .rdisc-item {
@@ -15,6 +15,11 @@
   max-width: 1920px;
   margin: 0 auto;
   padding: 0 16px;
+}
+
+/* source: a footnote with its own mark sits 8px further from the next one */
+.rdisc .rdisc-item:has(.rdisc-index) {
+  margin-bottom: 8px;
 }
 
 .rdisc .rdisc-item:not(.is-in) {
@@ -37,10 +42,13 @@
   line-height: 20px;
   font-weight: 400;
   letter-spacing: var(--ls);
+  color: var(--c-text-subtle);
 }
 
-.rdisc .rdisc-text strong {
-  font-weight: 700;
+.rdisc .rdisc-text strong,
+.rdisc .rdisc-text b {
+  font-weight: 500;
+  color: var(--c-text-subtlest);
 }
 
 @media (width < 1024px) {

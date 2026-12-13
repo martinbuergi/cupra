@@ -2,14 +2,13 @@
 .cmedia {
   --hm: 32px;
   --hm-lh: 40px;
-  --sp-xxxl: 40px;
   --sp-l: 24px;
   --sp-m: 20px;
 
   display: flex;
   flex-direction: column;
   gap: 32px;
-  padding: var(--sp-xxxl) var(--margin);
+  padding: 40px var(--margin);
 }
 
 .cmedia [data-reveal] {
@@ -49,8 +48,8 @@
   flex-direction: column;
   gap: 24px;
   margin-top: var(--sp-m);
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 16px;
+  line-height: 24px;
   font-weight: 350;
   letter-spacing: var(--ls);
   color: var(--c-text);
@@ -66,27 +65,44 @@
   margin-top: var(--sp-m);
 }
 
-@media (width < 1024px) {
-  .cmedia {
-    padding-top: 40px;
+/* source ds-button primary: medium below 1440px (large above), full width below 768px;
+   hover / pressed swap the fill instantly (its background-color transition never applies
+   because the fill is a background-image) */
+.cmedia .cmedia-buttons .btn {
+  width: 100%;
+  height: 40px;
+  padding: 8px 12px;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.cmedia .cmedia-buttons .btn-primary:hover {
+  background: var(--c-text-subtlest);
+  color: #0e0e10;
+}
+
+.cmedia .cmedia-buttons .btn-primary:active {
+  background: var(--c-text-subtle);
+}
+
+/* focus ring on the button (source outlines the ds-button, not the link inside it) */
+@supports selector(:has(*)) {
+  .cmedia .cmedia-buttons .btn:has(a:focus-visible) {
+    outline: 2px solid #1277b0;
+    outline-offset: 2px;
   }
 
-  .cmedia .cmedia-text {
-    font-size: 16px;
-    line-height: 24px;
+  .cmedia .cmedia-buttons .btn-primary:has(a:focus-visible) {
+    background: var(--c-text-subtlest);
   }
 
-  .cmedia .cmedia-buttons .btn {
-    height: 40px;
-    padding: 8px 12px;
+  .cmedia .cmedia-buttons .btn a:focus-visible {
+    outline: none;
   }
 }
 
 @media (width >= 480px) {
-  .cmedia {
-    --sp-xxxl: 56px;
-  }
-
   .cmedia .cmedia-media {
     max-width: 456px;
   }
@@ -94,8 +110,13 @@
 
 @media (width >= 768px) {
   .cmedia {
-    --sp-xxxl: 72px;
     --sp-l: 32px;
+
+    padding-block: 64px;
+  }
+
+  .cmedia .cmedia-buttons .btn {
+    width: auto;
   }
 
   .cmedia .cmedia-media {
@@ -130,7 +151,13 @@
 
   .cmedia .cmedia-text {
     margin-top: var(--sp-l);
-    line-height: 24px;
+  }
+}
+
+/* the source keeps a 32px side margin up to 1440px (the global token is 40px from 1024px) */
+@media (1024px <= width < 1440px) {
+  .cmedia {
+    --margin: 32px;
   }
 }
 
@@ -138,11 +165,18 @@
   .cmedia {
     --hm: 40px;
     --hm-lh: 48px;
-    --sp-xxxl: 88px;
     --sp-l: 40px;
     --sp-m: 24px;
 
-    padding-top: 90px;
+    padding-block: 88px;
+  }
+
+  .cmedia .cmedia-buttons .btn {
+    height: 48px;
+    padding: 12px 16px;
+    gap: 8px;
+    font-size: 16px;
+    line-height: 24px;
   }
 
   .cmedia .cmedia-media {
@@ -156,11 +190,7 @@
 }
 
 /* variant `right` — media on the right (cmp-content-media--right): 16:9 media bleeding to the
-   right edge, body text size-large (16/24), full-width CTA stacked on mobile, medium/large button */
-.cmedia.right {
-  padding-block: 40px;
-}
-
+   right edge, CTAs stacked on mobile; padding, text and button sizes are shared with the base */
 .cmedia.right .cmedia-media {
   aspect-ratio: 16 / 9;
   margin-left: auto;
@@ -172,30 +202,13 @@
   flex-direction: column-reverse;
 }
 
-.cmedia.right .cmedia-buttons .btn {
-  width: 100%;
-  height: 40px;
-  padding: 8px 12px;
-  gap: 6px;
-  font-size: 14px;
-  line-height: 20px;
-}
-
 @media (width >= 768px) {
-  .cmedia.right {
-    padding-block: 64px;
-  }
-
   .cmedia.right .cmedia-media {
     border-radius: 20px 0 0 20px;
   }
 
   .cmedia.right .cmedia-buttons {
     flex-direction: row;
-  }
-
-  .cmedia.right .cmedia-buttons .btn {
-    width: auto;
   }
 }
 
@@ -208,29 +221,5 @@
   .cmedia.right .cmedia-media {
     align-self: flex-end;
     margin-left: 0;
-  }
-
-  .cmedia.right .cmedia-text {
-    font-size: 16px;
-  }
-}
-
-@media (1024px <= width < 1440px) {
-  .cmedia.right {
-    --margin: 32px;
-  }
-}
-
-@media (width >= 1440px) {
-  .cmedia.right {
-    padding-block: 88px;
-  }
-
-  .cmedia.right .cmedia-buttons .btn {
-    height: 48px;
-    padding: 12px 16px;
-    gap: 8px;
-    font-size: 16px;
-    line-height: 24px;
   }
 }

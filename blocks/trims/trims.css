@@ -36,8 +36,8 @@
 }
 
 .trims .trims-subtitle {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 16px;
+  line-height: 24px;
   font-weight: 350;
   letter-spacing: var(--ls);
 }
@@ -148,8 +148,8 @@
   align-items: center;
   height: 24px;
   padding: 4px 8px;
-  border-radius: 100000px;
-  background: #1d4b4a;
+  border-radius: 20px;
+  background: rgb(14 98 97);
   font-size: 12px;
   line-height: 16px;
   font-weight: 400;
@@ -295,11 +295,6 @@
 }
 
 @media (width < 1024px) {
-  .trims .trims-subtitle {
-    font-size: 16px;
-    line-height: 24px;
-  }
-
   .trims .trims-list {
     margin-top: -2px;
   }
@@ -345,6 +340,36 @@
   .trims .trims-dots {
     display: none;
   }
+
+  /* 4+ versions overflow: source keeps a left-aligned swiper with hover arrows */
+  .trims .trims-list:has(> .trim:nth-child(4)) {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 45px;
+  }
+
+  .trims .shell:has(.trim:nth-child(4)) .trims-nav {
+    display: block;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+
+  .trims .shell:has(.trim:nth-child(4)) .trims-nav-prev {
+    left: 48px;
+  }
+
+  .trims .shell:has(.trim:nth-child(4)) .trims-nav-next {
+    right: 48px;
+  }
+}
+
+@media (width >= 1024px) and (hover: hover) and (pointer: fine) {
+  .trims .shell:has(.trim:nth-child(4)):hover .trims-nav-prev.is-visible,
+  .trims .shell:has(.trim:nth-child(4)):hover .trims-nav-next:not(.is-hidden) {
+    opacity: 1;
+    pointer-events: auto;
+  }
 }
 
 @media (width >= 1440px) {
@@ -370,5 +395,15 @@
 
   .trims .trim-ctas {
     padding-top: 24px;
+  }
+
+  .trims .shell:has(.trim:nth-child(4)) .trims-nav {
+    top: 364px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .trims .shell:has(.trim:nth-child(4)) .trims-nav::after {
+    inset: 12px;
   }
 }

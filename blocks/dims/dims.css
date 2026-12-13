@@ -76,8 +76,8 @@ body.bg-raval main {
 }
 
 .dims .dims-subtitle {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 16px;
+  line-height: 24px;
   font-weight: 350;
   letter-spacing: var(--ls);
 }
@@ -97,6 +97,7 @@ body.bg-raval main {
   display: block;
   width: 100%;
   height: auto;
+  object-fit: cover;
 }
 
 .dims .dims-box {
@@ -147,7 +148,7 @@ body.bg-raval main {
   line-height: 20px;
   font-weight: 350;
   letter-spacing: var(--ls);
-  color: var(--c-text-subtle);
+  color: var(--c-text);
 }
 
 .dims .dims-data {
@@ -163,10 +164,10 @@ body.bg-raval main {
 }
 
 .dims .dims-item dt {
-  font-size: 14px;
-  line-height: 20px;
-  font-weight: 350;
-  letter-spacing: var(--ls);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
 }
 
 .dims .dims-item dd {
@@ -194,6 +195,12 @@ body.bg-raval main {
   display: contents;
 }
 
+/* ds-button medium (40px), not the 36px small size */
+.dims .dims-cta .btn {
+  height: 40px;
+  padding: 8px 12px;
+}
+
 @media (width >= 480px) {
   .dims {
     --sp-xxxl: 56px;
@@ -217,13 +224,6 @@ body.bg-raval main {
 
   .dims .dims-box {
     border-radius: 20px;
-  }
-}
-
-@media (width < 1024px) {
-  .dims .dims-data {
-    gap: 24px;
-    padding: 24px 0;
   }
 }
 
@@ -262,7 +262,11 @@ body.bg-raval main {
   }
 
   .dims .dims-top {
-    padding-bottom: 53px;
+    padding-bottom: 48px;
+  }
+
+  .dims .dims-box-top {
+    gap: 8px;
   }
 
   .dims .dims-image {

@@ -8,6 +8,9 @@
 const tasks = new Set();
 let queued = false;
 
+/** Visitors who ask for less motion get the final state of decorative scroll effects. */
+export const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
 function flush() {
   queued = false;
   const pending = [...tasks].map((task) => [task, task.measure ? task.measure() : undefined]);
@@ -28,6 +31,7 @@ function bind() {
   window.addEventListener('scroll', requestScrollFrame, { passive: true });
   window.addEventListener('resize', requestScrollFrame);
   window.addEventListener('load', requestScrollFrame);
+  reducedMotion.addEventListener('change', requestScrollFrame);
 }
 
 /**
@@ -43,17 +47,26 @@ export function onScrollFrame(task) {
 
 /**
  * Scroll reveal shared by the blocks: each node fades in and rises 20px as it crosses 90% of the
- * viewport height (ease-out quad), and fades back out when scrolled back up.
+ * viewport height (ease-out quad), and fades back out when scrolled back up. With reduced motion
+ * the nodes are simply shown.
  */
 export function reveal(nodes) {
   const list = nodes.filter(Boolean);
   list.forEach((n) => n.setAttribute('data-reveal', ''));
   onScrollFrame({
-    measure: () => ({
+    measure: () => (reducedMotion.matches ? null : {
       line: window.innerHeight * 0.9,
       rects: list.map((n) => n.getBoundingClientRect()),
     }),
-    mutate: ({ line, rects }) => list.forEach((n, i) => {
+    mutate: (state) => list.forEach((n, i) => {
+      if (!state) {
+        n.dataset.ry = '0';
+        n.style.opacity = '';
+        n.style.visibility = '';
+        n.style.transform = '';
+        return;
+      }
+      const { line, rects } = state;
       const r = rects[i];
       const top = r.top - (parseFloat(n.dataset.ry) || 0);
       const p = Math.min(1, Math.max(0, (line - top) / Math.max(1, r.height)));

@@ -47,7 +47,9 @@ body.bg-raval main {
 
   position: relative;
   z-index: 2;
-  height: 810px;
+
+  /* live: the spacer is set to 90% of the viewport height on load */
+  height: 90svh;
 }
 
 .cwhero .cwhero-bg {
@@ -193,6 +195,46 @@ body.bg-raval main {
   font-size: 14px;
   line-height: 20px;
   text-shadow: none;
+  outline: 3px solid transparent;
+  outline-offset: 0;
+}
+
+/* ds-button states (dark mode): the primary fill is a gradient on the live site, so only its
+   text colour eases; the secondary eases fill, text and border */
+.cwhero .cwhero-cta.btn-primary {
+  transition: color 0.3s cubic-bezier(0, 0, 0.2, 1);
+}
+
+.cwhero .cwhero-cta.btn-secondary {
+  transition: background-color 0.3s cubic-bezier(0, 0, 0.2, 1),
+    color 0.3s cubic-bezier(0, 0, 0.2, 1), border-color 0.3s cubic-bezier(0, 0, 0.2, 1);
+}
+
+.cwhero .cwhero-cta.btn-primary:is(:hover, :has(a:focus-visible)) {
+  background: var(--c-text-subtlest);
+  color: #0e0e10;
+}
+
+.cwhero .cwhero-cta.btn-secondary:is(:hover, :has(a:focus-visible)) {
+  border-color: #f3f3f7;
+  background: rgb(195 195 203 / 5%);
+  color: #f3f3f7;
+}
+
+.cwhero .cwhero-cta:has(a:focus-visible) {
+  outline: 2px solid #6b8494;
+  outline-offset: 2px;
+}
+
+.cwhero .cwhero-cta.btn-primary:is(:active, :has(a:active)) {
+  background: var(--c-text-subtle);
+  color: #18181b;
+}
+
+.cwhero .cwhero-cta.btn-secondary:is(:active, :has(a:active)) {
+  border-color: #e4e4e7;
+  background: rgb(195 195 203 / 10%);
+  color: #e4e4e7;
 }
 
 .cwhero .cwhero-cta p {
@@ -202,6 +244,10 @@ body.bg-raval main {
 .cwhero .cwhero-cta a {
   flex: 1;
   text-align: center;
+}
+
+.cwhero .cwhero-cta a:focus-visible {
+  outline: none;
 }
 
 .cwhero .cwhero-euroncap {
@@ -234,13 +280,19 @@ body.bg-raval main {
 .cwhero .cwhero-scroll svg {
   display: block;
   color: var(--c-text);
-  animation: cwhero-scroll 2s infinite;
 }
 
-@keyframes cwhero-scroll {
-  50% {
-    transform: translate3d(0, 5px, 0);
-    opacity: 0.5;
+/* live: scroll-animation 2s infinite on the scroll hint chevron */
+@media (prefers-reduced-motion: no-preference) {
+  .cwhero .cwhero-scroll svg {
+    animation: cwhero-scroll 2s infinite;
+  }
+
+  @keyframes cwhero-scroll {
+    50% {
+      transform: translate3d(0, 5px, 0);
+      opacity: 0.5;
+    }
   }
 }
 

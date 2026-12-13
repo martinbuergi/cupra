@@ -8,7 +8,7 @@
  * Decode tier: template-slotted, cards reconstructive.
  */
 
-import { reveal, onScrollFrame } from '../../scripts/scroll.js';
+import { reveal, onScrollFrame, reducedMotion } from '../../scripts/scroll.js';
 
 function el(tag, className, attrs = {}) {
   const node = document.createElement(tag);
@@ -130,7 +130,7 @@ export default function decorate(block) {
         pin.classList.remove('is-pinned', 'is-pinned-end');
         return;
       }
-      const p = Math.min(1, Math.max(0, (y - (start - vh)) / vh));
+      const p = reducedMotion.matches ? 1 : Math.min(1, Math.max(0, (y - (start - vh)) / vh));
       phones.forEach((phone, i) => {
         const sc = i === 1 ? 1 + 0.5 * (1 - p) : 1;
         phone.style.transform = `translateY(${(PHONE_FROM[i] || 0) * (1 - p)}px) scale(${sc})`;

@@ -243,6 +243,38 @@
   text-align: center;
 }
 
+/* ds-button primary (dark) states: the fill is a background-image on the live site, so it
+   swaps instantly and only the text colour eases */
+.cclite .cclite-bottom .btn-primary {
+  transition: color 0.3s cubic-bezier(0, 0, 0.2, 1);
+}
+
+.cclite .cclite-bottom .btn-primary:hover {
+  background: var(--c-text-subtlest);
+  color: #0e0e10;
+}
+
+.cclite .cclite-bottom .btn-primary:active {
+  background: var(--c-text-subtle);
+  color: #18181b;
+}
+
+/* focus ring on the button (the source outlines the ds-button, not the link inside it) */
+@supports selector(:has(*)) {
+  .cclite .cclite-bottom .btn:has(a:focus-visible) {
+    outline: 2px solid #6b8494;
+    outline-offset: 2px;
+  }
+
+  .cclite .cclite-bottom .btn-primary:has(a:focus-visible) {
+    background: var(--c-text-subtlest);
+  }
+
+  .cclite .cclite-bottom .btn a:focus-visible {
+    outline: none;
+  }
+}
+
 @media (width >= 480px) {
   .cclite {
     --sp-xxxl: 56px;

@@ -20,8 +20,21 @@
  *  - removes leftover anchor targets, ghost spacers, the go-app QR dialog
  *    (folded into the mca block by its parser), scripts/styles and
  *    tracking/event attributes.
+ *
+ * preprocess (before the importer drops <script>):
+ *  - copies the scrollytelling's inline {"configuration": …} JSON onto the component as
+ *    `data-scrolly-config`, so the scrolly parser can still read the frame timing.
  */
 export default function transform(hookName, element, payload) {
+  if (hookName === 'preprocess') {
+    element.querySelectorAll('[data-video-directory]').forEach((host) => {
+      const raw = [...host.querySelectorAll('script')]
+        .map((n) => n.textContent || '')
+        .find((t) => t.includes('"configuration"'));
+      if (raw) host.setAttribute('data-scrolly-config', raw.trim());
+    });
+    return;
+  }
   const doc = element.ownerDocument || element;
 
   if (hookName === 'beforeTransform') {

@@ -78,6 +78,34 @@ export default function parse(element, { document }) {
     if (parts.length) cells.push([parts.map((t) => make('p', t))]);
   }
 
+  // image-sequence background: the source's frame folder and timing (data-video-directory and
+  // the inline {"configuration": …} JSON), as `key | value` rows the block reads
+  const host = element.querySelector('[data-video-directory]') || element.closest('[data-video-directory]');
+  const dir = host && host.getAttribute('data-video-directory');
+  if (dir) {
+    let conf = {};
+    // the cleanup transformer's preprocess hook keeps the JSON as data-scrolly-config (the
+    // importer drops <script> before parsing); read an inline script too, for the live page
+    const raw = host.getAttribute('data-scrolly-config') || [...element.querySelectorAll('script')]
+      .map((n) => n.textContent || '')
+      .find((t) => t.includes('"configuration"'));
+    try { conf = (JSON.parse(raw) || {}).configuration || {}; } catch (e) { conf = {}; }
+    const mob = conf.mobile || {};
+    const desk = conf.desktop || {};
+    const folder = new URL(dir, 'https://www.cupra.com').href;
+    const link = make('a', folder);
+    link.href = folder;
+    const linkP = make('p');
+    linkP.append(link);
+    cells.push([[make('p', 'Frames')], [linkP]]);
+    const count = desk.frameCount || mob.frameCount;
+    const fps = desk.fps || mob.fps;
+    const pps = desk.pixelsPerSecond || mob.pixelsPerSecond;
+    if (count) cells.push([[make('p', 'Frame count')], [make('p', String(count))]]);
+    if (fps) cells.push([[make('p', 'Frames per second')], [make('p', String(fps))]]);
+    if (pps) cells.push([[make('p', 'Pixels per second')], [make('p', String(pps))]]);
+  }
+
   const block = WebImporter.Blocks.createBlock(document, { name: 'scrolly', cells });
   element.replaceWith(block);
 }

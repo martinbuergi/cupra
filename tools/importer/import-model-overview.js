@@ -407,6 +407,8 @@ function markPageTargets(payload) {
 
 export default {
   preprocess: (payload) => {
+    // the importer removes <script> before transform: transformers can keep what they need here
+    executeTransformers('preprocess', payload.document.body, payload);
     if (CATALOG) markPageTargets(payload);
   },
   transform: (payload) => {

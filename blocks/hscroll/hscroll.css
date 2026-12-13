@@ -53,8 +53,8 @@
 }
 
 .hscroll .hscroll-text {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 16px;
+  line-height: 24px;
   font-weight: 350;
   letter-spacing: var(--ls);
 }
@@ -120,19 +120,21 @@
   overflow: hidden;
   -webkit-line-clamp: 6;
   -webkit-box-orient: vertical;
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 16px;
+  line-height: 24px;
   font-weight: 350;
   letter-spacing: var(--ls);
-  color: var(--c-text-subtlest);
+  color: var(--c-text);
 }
 
+/* the shadow link sizes to its label and arrow, as the source ds-link-button does */
 .hscroll .hcard-cta {
-  --cta-gap: 4px;
-  --cta-icon: 16px;
+  --cta-gap: 8px;
+  --cta-icon: 24px;
 
-  font-size: 12px;
-  line-height: 20px;
+  width: fit-content;
+  font-size: 16px;
+  line-height: 24px;
 }
 
 .hscroll .hcard-content:not(.is-in) {
@@ -173,27 +175,6 @@
   }
 }
 
-@media (width < 1024px) {
-  .hscroll .hcard-text {
-    font-size: 16px;
-    line-height: 24px;
-    color: var(--c-text);
-  }
-
-  .hscroll .hcard-cta {
-    --cta-gap: 8px;
-    --cta-icon: 24px;
-
-    font-size: 16px;
-    line-height: 24px;
-  }
-
-  .hscroll .hscroll-text {
-    font-size: 16px;
-    line-height: 24px;
-  }
-}
-
 @media (width >= 1024px) {
   .hscroll .hcard-video {
     opacity: 1;
@@ -221,14 +202,6 @@
 
   .hscroll .hcard-text {
     -webkit-line-clamp: 5;
-    font-size: 16px;
-    line-height: 24px;
-  }
-
-  .hscroll .hcard-cta {
-    --cta-icon: 20px;
-
-    font-size: 14px;
   }
 
   .hscroll .hscroll-stage:not(.is-revealed) .hcard-text,
@@ -257,7 +230,6 @@
   }
 
   .hscroll .hcard-media {
-    border-radius: 8px;
     margin-bottom: 24px;
   }
 
