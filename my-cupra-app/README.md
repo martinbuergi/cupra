@@ -44,7 +44,7 @@ CUPRA CONNECT service lists. The most reliable source is a test account, or a wa
 
 [SC Studio](https://github.com/AEMXSC/sc-studio) edits Experience Workspace records in place inside the app.
 The **Tribe** tab is wired as the example. Its items are `cupra-tribe-item` records under
-`/my-cupra-app/tribe/` in the site `martinbuergi/cupra` (override with `NEXT_PUBLIC_SC_SITE` / `NEXT_PUBLIC_SC_ROOT`).
+`/omnichannel/app/tribe/` in the site `martinbuergi/cupra` (override with `NEXT_PUBLIC_SC_SITE` / `NEXT_PUBLIC_SC_ROOT`).
 Until the site has records, the app shows its built-in list.
 
 Vehicle state (battery, locks, climate) is simulated, not content, so it stays local.
@@ -65,7 +65,7 @@ To set it up:
 3. **Route records to SC Studio and add the app as a channel.** This uses SC Studio's own script and needs org-admin rights for the org config:
    ```sh
    git clone --depth 1 https://github.com/AEMXSC/sc-studio && cd sc-studio
-   node scripts/setup-site.mjs --site martinbuergi/cupra --folders my-cupra-app/tribe \
+   node scripts/setup-site.mjs --site martinbuergi/cupra --folders omnichannel/app/tribe \
      --channel "cupra-tribe-item|App · Tribe|https://<deployed-app>/tribe?tier={tier}|phone" \
      --channel "cupra-tribe-item|App · Tribe (local)|http://localhost:3000/tribe?tier={tier}|phone"
    # dry run first; then add --apply

@@ -10,14 +10,14 @@
 // Re-running overwrites records with the files here, so it would replace authors' edits.
 //
 // Token: DA_TOKEN, or ~/.aem/da-token.json from `npx github:adobe-rnd/da-auth-helper token`.
-// Env: NEXT_PUBLIC_SC_SITE (default martinbuergi/cupra), NEXT_PUBLIC_SC_ROOT (default /my-cupra-app)
+// Env: NEXT_PUBLIC_SC_SITE (default martinbuergi/cupra), NEXT_PUBLIC_SC_ROOT (default /omnichannel/app)
 import { readFile, readdir } from "node:fs/promises";
 import { homedir } from "node:os";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const [ORG, SITE] = (process.env.NEXT_PUBLIC_SC_SITE || "martinbuergi/cupra").split("/");
-const ROOT = (process.env.NEXT_PUBLIC_SC_ROOT || "/my-cupra-app").replace(/\/+$/, "");
+const ROOT = (process.env.NEXT_PUBLIC_SC_ROOT || "/omnichannel/app").replace(/\/+$/, "");
 const SETUP = join(dirname(fileURLToPath(import.meta.url)), "../sc-setup");
 const APPLY = process.argv.includes("--apply");
 const BUILD_INDEX = process.argv.includes("--build-index");
@@ -63,6 +63,8 @@ async function main() {
     }
   }
   if (BUILD_INDEX) {
+    // Publishing takes a moment to reach the live tier; an index built right away comes back empty.
+    if (APPLY) await new Promise((r) => setTimeout(r, 10000));
     for (const tier of ["preview", "live"]) {
       await send(`index ${tier}`, `https://sc-api.adobeaem.workers.dev/${tier}/${ORG}/${SITE}/query.json`, { method: "POST", headers: auth });
     }
