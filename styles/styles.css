@@ -365,6 +365,13 @@ main > .section.next-steps p.button-wrapper .button {
   }
 }
 
+/* CUPRA Tribe colour per kind; blocks set `data-kind` from the authored kind */
+[data-kind='event'] { --tone-kind: #6b4a8a; }
+[data-kind='sport'] { --tone-kind: #2f7f7a; }
+[data-kind='draw'] { --tone-kind: #b2764d; }
+[data-kind='drive'] { --tone-kind: #8a3a3a; }
+[data-kind='reward'] { --tone-kind: #3a5a8a; }
+
 /* Section Metadata `Style: tribe-intro` / `tribe-list`: the CUPRA Tribe overview page */
 main > .section.tribe-intro > .default-content-wrapper {
   max-width: calc(1120px + 2 * var(--margin));

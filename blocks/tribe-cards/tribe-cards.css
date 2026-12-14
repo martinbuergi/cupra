@@ -13,7 +13,7 @@
 }
 
 .tribe-cards .tribe-cards-card {
-  --tone: #b2764d;
+  --tone: var(--tone-kind, #b2764d);
 
   position: relative;
   display: flex;
@@ -55,7 +55,11 @@
   text-transform: uppercase;
 }
 
-.tribe-cards .tribe-cards-title {
+.tribe-cards .tribe-cards-title h1,
+.tribe-cards .tribe-cards-title h2,
+.tribe-cards .tribe-cards-title h3,
+.tribe-cards .tribe-cards-title h4,
+.tribe-cards .tribe-cards-title p {
   font-size: 24px;
   line-height: 32px;
   font-weight: 400;
@@ -77,11 +81,6 @@
   font-size: 14px;
   line-height: 20px;
   color: var(--c-text-subtle);
-}
-
-.tribe-cards .tribe-cards-meta p:last-child:not(:first-child) {
-  color: var(--c-text);
-  font-weight: 500;
 }
 
 @media (width >= 768px) {
