@@ -70,6 +70,14 @@ To set it up:
      --channel "cupra-tribe-item|App · Tribe (local)|http://localhost:3000/tribe?tier={tier}|phone"
    # dry run first; then add --apply
    ```
+   Channel rows live in the `channels` sheet of the site config. `{slug}` gives each record its own page (`/tribe/{slug}`).
+   **Studio on da.live only shows `https://` channels**; `http://localhost` rows are ignored unless Studio itself runs locally.
+   Without a deployed app, expose the dev server through a tunnel and put that URL in the row:
+   ```sh
+   npm run dev -- -p 3100
+   cloudflared tunnel --protocol http2 --url http://localhost:3100   # prints https://<name>.trycloudflare.com
+   ```
+   `next.config.ts` allows `*.trycloudflare.com` as a dev origin. A quick tunnel gets a new URL on every restart, so update the row each time.
 4. **Edit:** run `npm run dev` and open
    `https://da.live/app/aemxsc/sc-studio/studio?app=http://localhost:3000/tribe`.
    The header should read `martinbuergi/cupra · 5 records on this page`. Click a title and type. **Send → Preview & Publish** makes the change live.
