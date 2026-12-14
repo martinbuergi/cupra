@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "schemaName": "cupra-tribe-item",
+    "title": "Football match tickets"
+  },
+  "data": {
+    "kind": "Draw",
+    "title": "Football match tickets",
+    "when": "Draw closes 31 Jan",
+    "cost": 150,
+    "tone": "#b2764d",
+    "order": 3,
+    "where": "Home match in Barcelona",
+    "summary": "Enter the draw for two tickets to a home match this season. Winners are picked at random and told in the app on 3 Feb.",
+    "includes": [
+      "Two match tickets",
+      "Parking at the stadium"
+    ],
+    "notes": "One entry per member. Points are not refunded if you don't win."
+  }
+}

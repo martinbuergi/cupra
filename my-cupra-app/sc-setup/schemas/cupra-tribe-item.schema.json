@@ -1,0 +1,87 @@
+{
+  "title": "CUPRA Tribe item",
+  "type": "object",
+  "properties": {
+    "metadata": {
+      "title": "Metadata",
+      "$ref": "https://headless.adobe.net/schemas/shared/metadata/versions/1.0.0"
+    },
+    "data": {
+      "title": "Data",
+      "description": "An event, draw or reward in the app's Tribe tab.",
+      "type": "object",
+      "required": [
+        "title",
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "title": "Kind",
+          "enum": [
+            "Event",
+            "Sport",
+            "Draw",
+            "Drive",
+            "Reward"
+          ]
+        },
+        "title": {
+          "type": "string",
+          "title": "Title",
+          "maxLength": 60
+        },
+        "when": {
+          "type": "string",
+          "title": "When",
+          "maxLength": 60,
+          "description": "Date and place, or how long it's valid"
+        },
+        "where": {
+          "type": "string",
+          "title": "Where",
+          "maxLength": 80
+        },
+        "summary": {
+          "type": "string",
+          "title": "Summary",
+          "maxLength": 300,
+          "description": "Shown at the top of the item's page"
+        },
+        "includes": {
+          "type": "array",
+          "title": "What's included",
+          "items": {
+            "type": "string",
+            "maxLength": 80
+          }
+        },
+        "notes": {
+          "type": "string",
+          "title": "Good to know",
+          "maxLength": 300
+        },
+        "cost": {
+          "type": "integer",
+          "title": "Points",
+          "minimum": 0,
+          "description": "0 means free"
+        },
+        "tone": {
+          "type": "string",
+          "title": "Tile colour",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "order": {
+          "type": "integer",
+          "title": "Order"
+        }
+      }
+    }
+  },
+  "required": [
+    "metadata",
+    "data"
+  ],
+  "additionalProperties": false
+}

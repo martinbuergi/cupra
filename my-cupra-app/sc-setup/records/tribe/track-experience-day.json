@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "schemaName": "cupra-tribe-item",
+    "title": "Track experience day"
+  },
+  "data": {
+    "kind": "Drive",
+    "title": "Track experience day",
+    "when": "Sat 7 Feb · 09:00–17:00",
+    "cost": 1200,
+    "tone": "#8a3a3a",
+    "order": 4,
+    "where": "Circuit de Barcelona-Catalunya",
+    "summary": "A full day on track with CUPRA's driving instructors. Start with a briefing, then build up from handling exercises to timed laps.",
+    "includes": [
+      "Instructor briefing and coaching",
+      "Track laps in a CUPRA performance car",
+      "Helmet and safety gear",
+      "Lunch in the paddock"
+    ],
+    "notes": "You need a driving licence you've held for at least 2 years. Bring it on the day."
+  }
+}

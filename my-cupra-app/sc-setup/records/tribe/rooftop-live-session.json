@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "schemaName": "cupra-tribe-item",
+    "title": "Rooftop live session"
+  },
+  "data": {
+    "kind": "Event",
+    "title": "Rooftop live session",
+    "when": "Fri 16 Jan · 20:00–23:00",
+    "cost": 400,
+    "tone": "#6b4a8a",
+    "order": 1,
+    "where": "CUPRA City Garage rooftop, Barcelona",
+    "summary": "An evening of live sets from up-and-coming Barcelona artists, on the rooftop above the city. Arrive early for the sunset and a drink with other Tribe members.",
+    "includes": [
+      "Entry for you and one guest",
+      "Welcome drink",
+      "Reserved parking with charging"
+    ],
+    "notes": "Show the QR code in your bookings at the door. Places are limited to 60 members."
+  }
+}

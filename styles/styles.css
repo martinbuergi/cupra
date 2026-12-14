@@ -365,6 +365,49 @@ main > .section.next-steps p.button-wrapper .button {
   }
 }
 
+/* Section Metadata `Style: tribe-intro` / `tribe-list`: the CUPRA Tribe overview page */
+main > .section.tribe-intro > .default-content-wrapper {
+  max-width: calc(1120px + 2 * var(--margin));
+  padding-top: calc(var(--header-h) + 48px);
+  padding-bottom: 48px;
+}
+
+main > .section.tribe-intro h1 {
+  font-size: 48px;
+  line-height: 56px;
+  font-weight: 300;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+main > .section.tribe-intro p:not(.button-wrapper) {
+  max-width: 640px;
+  margin: 16px 0 24px;
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--c-text-subtlest);
+}
+
+main > .section.tribe-list > .default-content-wrapper {
+  max-width: calc(1120px + 2 * var(--margin));
+  padding-bottom: 24px;
+}
+
+main > .section.tribe-list h2 {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 300;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+@media (width >= 1024px) {
+  main > .section.tribe-intro h1 {
+    font-size: 72px;
+    line-height: 88px;
+  }
+}
+
 /* ---------- mask icons (ds-assets cupra-diagonal icon set, rehosted under /icons) ---------- */
 .mi {
   display: inline-block;

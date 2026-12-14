@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "schemaName": "cupra-tribe-item",
+    "title": "Free public charging · 50 kWh"
+  },
+  "data": {
+    "kind": "Reward",
+    "title": "Free public charging · 50 kWh",
+    "when": "Valid 3 months",
+    "cost": 900,
+    "tone": "#3a5a8a",
+    "order": 5,
+    "where": "Public charging network partners",
+    "summary": "50 kWh of public charging credit, used up automatically the next times you charge with the app. Enough for roughly 300 km.",
+    "includes": [
+      "50 kWh charging credit",
+      "Applied automatically when you charge"
+    ],
+    "notes": "Valid for 3 months from the day you redeem it. Not for home charging."
+  }
+}
