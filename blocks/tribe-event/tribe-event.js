@@ -87,7 +87,7 @@ export default function decorate(block) {
   const tone = fields.tone?.textContent.trim();
 
   const hero = el('div', 'tribe-event-hero');
-  if (tone && CSS.supports('color', tone)) hero.style.setProperty('--tone', tone);
+  if (tone && CSS.supports('color', tone)) block.style.setProperty('--tone', tone);
 
   const backLink = fields.back?.querySelector('a[href]');
   if (backLink) {
