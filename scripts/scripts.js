@@ -12,6 +12,9 @@ import {
   buildBlock,
   getMetadata,
   sampleRUM,
+  readBlockConfig,
+  toCamelCase,
+  toClassName,
 } from './aem.js';
 import { runExperimentation, runExperimentationLazy } from './experiment-loader.js';
 import cohortRules from './cohort-rules.js';
@@ -154,6 +157,28 @@ function decorateButtons(main) {
 }
 
 /**
+ * Applies Section Metadata (style → classes, other keys → data attributes) and removes
+ * the table. The vendored aem.js does not, and cohorts read the data attributes before
+ * any section loads.
+ * @param {Element} main The main element
+ */
+function decorateSectionMetadata(main) {
+  main.querySelectorAll(':scope > .section > div > .section-metadata').forEach((block) => {
+    const section = block.closest('.section');
+    const meta = readBlockConfig(block);
+    Object.entries(meta).forEach(([key, value]) => {
+      if (key === 'style') {
+        value.split(',').map((v) => toClassName(v.trim())).filter(Boolean)
+          .forEach((c) => section.classList.add(c));
+      } else {
+        section.dataset[toCamelCase(key)] = value;
+      }
+    });
+    block.parentElement.remove();
+  });
+}
+
+/**
  * Decorates the main element.
  * @param {Element} main The main element
  */
@@ -162,6 +187,7 @@ export function decorateMain(main) {
   decorateIcons(main);
   buildAutoBlocks(main);
   decorateSections(main);
+  decorateSectionMetadata(main);
   decorateBlocks(main);
   decorateButtons(main);
 }

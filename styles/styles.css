@@ -317,6 +317,54 @@ a.button.btn-sm {
   height: 100%;
 }
 
+/* Section Metadata `Style: next-steps`: a row of action buttons under a heading */
+main > .section.next-steps > .default-content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-block: 48px;
+}
+
+main > .section.next-steps h2 {
+  flex-basis: 100%;
+  margin: 0 0 12px;
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: var(--ls);
+  text-transform: uppercase;
+}
+
+main > .section.next-steps p.button-wrapper {
+  flex: 1 1 100%;
+}
+
+main > .section.next-steps p.button-wrapper .button {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (width >= 768px) {
+  main > .section.next-steps p.button-wrapper {
+    flex: 0 0 auto;
+  }
+
+  main > .section.next-steps p.button-wrapper .button {
+    width: auto;
+  }
+}
+
+@media (width >= 1024px) {
+  main > .section.next-steps > .default-content-wrapper {
+    padding-block: 88px;
+  }
+
+  main > .section.next-steps h2 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+}
+
 /* ---------- mask icons (ds-assets cupra-diagonal icon set, rehosted under /icons) ---------- */
 .mi {
   display: inline-block;
