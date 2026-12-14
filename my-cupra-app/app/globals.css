@@ -173,6 +173,7 @@ a.row:hover { background: var(--surface); }
 .event { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 12px; align-items: center; }
 .event .thumb { width: 64px; height: 64px; border-radius: 12px; display: grid; place-items: center; font-size: 11px; text-align: center; text-transform: uppercase; letter-spacing: 0.08em; }
 .card .event + .event { border-top: 1px solid var(--border); }
+.event-title { font-size: inherit; font-weight: inherit; letter-spacing: normal; text-transform: none; margin: 0; }
 
 .timeline { list-style: none; position: relative; }
 .timeline li { position: relative; padding: 0 0 18px 28px; }

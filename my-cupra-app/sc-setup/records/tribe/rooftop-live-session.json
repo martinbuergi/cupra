@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "schemaName": "cupra-tribe-item",
+    "title": "Rooftop live session"
+  },
+  "data": {
+    "kind": "Event",
+    "title": "Rooftop live session",
+    "when": "Fri 16 Jan · Barcelona",
+    "cost": 400,
+    "tone": "#6b4a8a",
+    "order": 1
+  }
+}

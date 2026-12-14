@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "schemaName": "cupra-tribe-item",
+    "title": "Tribe running club · 10K"
+  },
+  "data": {
+    "kind": "Sport",
+    "title": "Tribe running club · 10K",
+    "when": "Sun 18 Jan · Montjuïc",
+    "cost": 0,
+    "tone": "#2f7f7a",
+    "order": 2
+  }
+}

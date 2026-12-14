@@ -39,6 +39,42 @@ To go deeper than the marketing pages: read the app store listings (Apple App St
 "My CUPRA App"), the model owner's manuals (Infotainment / CONNECT chapters), and the per-market
 CUPRA CONNECT service lists. The most reliable source is a test account, or a walk-through with someone who owns the car.
 
+## Editing content in SC Studio
+
+[SC Studio](https://github.com/AEMXSC/sc-studio) edits Experience Workspace records in place inside the app.
+The **Tribe** tab is wired as the example. Its items are `cupra-tribe-item` records under
+`/my-cupra-app/tribe/` in the site `martinbuergi/cupra` (override with `NEXT_PUBLIC_SC_SITE` / `NEXT_PUBLIC_SC_ROOT`).
+Until the site has records, the app shows its built-in list.
+
+Vehicle state (battery, locks, climate) is simulated, not content, so it stays local.
+
+What is in the app:
+
+- `app/layout.tsx`: the `sc:site` meta tag and SC Studio's `bridge.js` (inert unless Studio frames the app).
+- `lib/sc.ts`: `useRecords()` reads published records (`?tier=preview` reads previewed ones). It applies Studio's live drafts.
+- `app/tribe/page.tsx`: `data-content-path` on each item, plus `data-aue-prop` on the title and date (the fields you can type into).
+- `sc-setup/`: the model (`schemas/`) and the starting records (`records/tribe/`).
+
+To set it up:
+
+1. **Sign in once:** `npx github:adobe-rnd/da-auth-helper token`. This saves `~/.aem/da-token.json`.
+2. **Load the model and records:** `node scripts/seed-sc.mjs` does a dry run. Then run
+   `node scripts/seed-sc.mjs --apply --build-index`. Use `--build-index` only the first time.
+3. **Route records to SC Studio and add the app as a channel.** This uses SC Studio's own script and needs org-admin rights for the org config:
+   ```sh
+   git clone --depth 1 https://github.com/AEMXSC/sc-studio && cd sc-studio
+   node scripts/setup-site.mjs --site martinbuergi/cupra --folders my-cupra-app/tribe \
+     --channel "cupra-tribe-item|App · Tribe|https://<deployed-app>/tribe?tier={tier}|phone" \
+     --channel "cupra-tribe-item|App · Tribe (local)|http://localhost:3000/tribe?tier={tier}|phone"
+   # dry run first; then add --apply
+   ```
+4. **Edit:** run `npm run dev` and open
+   `https://da.live/app/aemxsc/sc-studio/studio?app=http://localhost:3000/tribe`.
+   The header should read `martinbuergi/cupra · 5 records on this page`. Click a title and type. **Send → Preview & Publish** makes the change live.
+
+To make another screen editable, add a model and records in `sc-setup/` and read them with `useRecords()`.
+Then mark the elements the same way.
+
 ## How it works
 
 - `lib/vehicle.tsx` holds the simulated vehicle in a React context. `command()` mimics a round trip to the car

@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "schemaName": "cupra-tribe-item",
+    "title": "Free public charging · 50 kWh"
+  },
+  "data": {
+    "kind": "Reward",
+    "title": "Free public charging · 50 kWh",
+    "when": "Valid 3 months",
+    "cost": 900,
+    "tone": "#3a5a8a",
+    "order": 5
+  }
+}

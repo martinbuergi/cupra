@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "schemaName": "cupra-tribe-item",
+    "title": "Football match tickets"
+  },
+  "data": {
+    "kind": "Draw",
+    "title": "Football match tickets",
+    "when": "Draw closes 31 Jan",
+    "cost": 150,
+    "tone": "#b2764d",
+    "order": 3
+  }
+}

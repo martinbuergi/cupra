@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "schemaName": "cupra-tribe-item",
+    "title": "Track experience day"
+  },
+  "data": {
+    "kind": "Drive",
+    "title": "Track experience day",
+    "when": "Sat 7 Feb · Circuit",
+    "cost": 1200,
+    "tone": "#8a3a3a",
+    "order": 4
+  }
+}
