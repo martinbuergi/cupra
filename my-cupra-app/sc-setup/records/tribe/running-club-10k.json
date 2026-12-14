@@ -6,9 +6,17 @@
   "data": {
     "kind": "Sport",
     "title": "Tribe running club · 10K",
-    "when": "Sun 18 Jan · Montjuïc",
+    "when": "Sun 18 Jan · 09:00",
     "cost": 0,
     "tone": "#2f7f7a",
-    "order": 2
+    "order": 2,
+    "where": "Montjuïc · meet at Plaça d'Espanya",
+    "summary": "A Sunday-morning 10K through the Montjuïc gardens, with groups at two paces so nobody runs alone. Everyone is welcome, whatever their pace.",
+    "includes": [
+      "Guided route with pacers",
+      "Tribe running shirt",
+      "Breakfast after the run"
+    ],
+    "notes": "Bag drop and showers at the meeting point. Free for all Tribe members."
   }
 }

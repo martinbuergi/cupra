@@ -4,42 +4,9 @@ import { useState } from "react";
 import Icon from "@/components/Icon";
 import { Header } from "@/components/ui";
 import { useVehicle } from "@/lib/vehicle";
-import { num, str, useRecords, type ScRecord } from "@/lib/sc";
-
-interface TribeItem {
-  id: string;
-  path?: string;
-  kind: string;
-  title: string;
-  when: string;
-  cost: number;
-  tone: string;
-  order?: number;
-}
-
-// cupra-tribe-item records (sc-setup/schemas); the list below is shown until the site has some.
-function toItem(r: ScRecord): TribeItem | null {
-  const d = r.data ?? {};
-  if (!str(d.title)) return null;
-  return {
-    id: r.path,
-    path: r.path,
-    kind: str(d.kind) || "Event",
-    title: str(d.title),
-    when: str(d.when),
-    cost: num(d.cost),
-    tone: /^#[0-9a-f]{3,8}$/i.test(str(d.tone)) ? str(d.tone) : "#6b4a8a",
-    order: num(d.order),
-  };
-}
-
-const fallback: TribeItem[] = [
-  { id: "e1", kind: "Event", title: "Rooftop live session", when: "Fri 16 Jan · Barcelona", cost: 400, tone: "#6b4a8a" },
-  { id: "e2", kind: "Sport", title: "Tribe running club · 10K", when: "Sun 18 Jan · Montjuïc", cost: 0, tone: "#2f7f7a" },
-  { id: "e3", kind: "Draw", title: "Football match tickets", when: "Draw closes 31 Jan", cost: 150, tone: "#b2764d" },
-  { id: "e4", kind: "Drive", title: "Track experience day", when: "Sat 7 Feb · Circuit", cost: 1200, tone: "#8a3a3a" },
-  { id: "e5", kind: "Reward", title: "Free public charging · 50 kWh", when: "Valid 3 months", cost: 900, tone: "#3a5a8a" },
-];
+import Link from "next/link";
+import { useRecords } from "@/lib/sc";
+import { fallback, toItem } from "@/lib/tribe";
 
 export default function TribePage() {
   const { state: s, update, notify } = useVehicle();
@@ -81,11 +48,11 @@ export default function TribePage() {
             const affordable = s.tribePoints >= i.cost;
             return (
               <div className="event" key={i.id} data-content-path={i.path}>
-                <div className="thumb" style={{ background: `linear-gradient(140deg, ${i.tone}, #15181e)` }}>
+                <Link href={`/tribe/${i.slug}`} className="thumb" style={{ background: `linear-gradient(140deg, ${i.tone}, #15181e)` }} aria-hidden tabIndex={-1}>
                   {i.kind}
-                </div>
+                </Link>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
-                  <div>
+                  <Link href={`/tribe/${i.slug}`} className="event-link">
                     <h3 className="event-title" data-aue-prop="title" data-aue-type="text" data-aue-label="Title">
                       {i.title}
                     </h3>
@@ -95,7 +62,7 @@ export default function TribePage() {
                       </span>{" "}
                       · {i.cost ? `${i.cost} pts` : "Free"}
                     </p>
-                  </div>
+                  </Link>
                   <button
                     className={`chip ${redeemed ? "on" : ""}`}
                     disabled={redeemed || !affordable}

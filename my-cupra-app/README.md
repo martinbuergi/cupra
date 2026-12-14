@@ -33,6 +33,7 @@ Feature inventory from the public pages
 | Speed alert, area alert, anti-theft alert | `/alerts` |
 | Driving data (distance, consumption, trips) | `/driving` |
 | CUPRA Tribe loyalty (events, rewards, points) | `/tribe` |
+| Tribe experience page (details, what's included, book or redeem) | `/tribe/[slug]` |
 | Profile, CONNECT subscription, notifications | `/profile`, `/profile/notifications` |
 
 To go deeper than the marketing pages: read the app store listings (Apple App Store and Google Play, search
@@ -52,7 +53,8 @@ What is in the app:
 
 - `app/layout.tsx`: the `sc:site` meta tag and SC Studio's `bridge.js` (inert unless Studio frames the app).
 - `lib/sc.ts`: `useRecords()` reads published records (`?tier=preview` reads previewed ones). It applies Studio's live drafts.
-- `app/tribe/page.tsx`: `data-content-path` on each item, plus `data-aue-prop` on the title and date (the fields you can type into).
+- `app/tribe/page.tsx` and `app/tribe/[slug]/page.tsx`: `data-content-path` on each item, plus `data-aue-prop` on the fields you can type into (title and date on the list; also summary, place and notes on the item's page). The item's page is `/tribe/<record name>`.
+- `lib/tribe.ts`: maps a record to an item, and the built-in items shown until the site has records.
 - `sc-setup/`: the model (`schemas/`) and the starting records (`records/tribe/`).
 
 To set it up:
