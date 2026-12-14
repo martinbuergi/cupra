@@ -12,6 +12,7 @@ const ACT = 'carshop|localizador-stock|prueba|test-drive|/red|formulario|concesi
 export default {
   experiment: 'homepage-cohorts',
   pocPath: '/es-es/',
+  paths: ['/es-es/'],
 
   intents: [
     ['raval', 'raval'],
