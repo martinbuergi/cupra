@@ -1,0 +1,3 @@
+# The App editor (another origin) loads the catalog to draw the app's components.
+/a2ui/*
+  Access-Control-Allow-Origin: *

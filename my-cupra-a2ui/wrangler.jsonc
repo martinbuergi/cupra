@@ -1,0 +1,10 @@
+// Static assets only (no Worker code): free on the Cloudflare Workers free plan.
+// Deploy: npm run deploy  ->  https://my-cupra-a2ui.<account>.workers.dev
+{
+  "name": "my-cupra-a2ui",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
