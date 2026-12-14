@@ -1,16 +1,26 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import type { ReactNode } from "react";
 import Icon from "./Icon";
 
+// The page the app was opened on. SC Studio and shared links open deep pages directly; there,
+// history.back() would leave the app (or step back the Studio window around the frame).
+let landing = typeof window === "undefined" ? null : window.location.pathname.replace(/\/+$/, "") || "/";
+
 export function Header({ title, back = true, right }: { title: string; back?: boolean; right?: ReactNode }) {
   const router = useRouter();
+  const pathname = usePathname();
+  const goBack = () => {
+    if (pathname !== landing) return router.back();
+    landing = pathname.replace(/\/[^/]*$/, "") || "/";
+    router.replace(landing);
+  };
   return (
     <header className="screen-header">
       {back ? (
-        <button className="icon-btn" onClick={() => router.back()} aria-label="Back">
+        <button className="icon-btn" onClick={goBack} aria-label="Back">
           <Icon name="back" />
         </button>
       ) : (
