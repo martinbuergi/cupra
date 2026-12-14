@@ -10,7 +10,21 @@ import {
   loadSections,
   loadCSS,
   buildBlock,
+  getMetadata,
+  sampleRUM,
+  readBlockConfig,
+  toCamelCase,
+  toClassName,
 } from './aem.js';
+import { runExperimentation, runExperimentationLazy } from './experiment-loader.js';
+import cohortRules from './cohort-rules.js';
+import { runCohorts, rememberVisit, watchSignIn } from './cohorts.js';
+import { previewForce, listenForPicks } from './cohort-preview.js';
+
+const experimentationConfig = {
+  prodHost: 'www.cupra.com',
+  audiences: {},
+};
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
   const innerTT = window.trustedTypes.createPolicy('tt-inner', {
@@ -143,6 +157,28 @@ function decorateButtons(main) {
 }
 
 /**
+ * Applies Section Metadata (style → classes, other keys → data attributes) and removes
+ * the table. The vendored aem.js does not, and cohorts read the data attributes before
+ * any section loads.
+ * @param {Element} main The main element
+ */
+function decorateSectionMetadata(main) {
+  main.querySelectorAll(':scope > .section > div > .section-metadata').forEach((block) => {
+    const section = block.closest('.section');
+    const meta = readBlockConfig(block);
+    Object.entries(meta).forEach(([key, value]) => {
+      if (key === 'style') {
+        value.split(',').map((v) => toClassName(v.trim())).filter(Boolean)
+          .forEach((c) => section.classList.add(c));
+      } else {
+        section.dataset[toCamelCase(key)] = value;
+      }
+    });
+    block.parentElement.remove();
+  });
+}
+
+/**
  * Decorates the main element.
  * @param {Element} main The main element
  */
@@ -151,6 +187,7 @@ export function decorateMain(main) {
   decorateIcons(main);
   buildAutoBlocks(main);
   decorateSections(main);
+  decorateSectionMetadata(main);
   decorateBlocks(main);
   decorateButtons(main);
 }
@@ -166,9 +203,15 @@ async function loadEager(doc) {
   const m = /^([a-z]{2})-([a-z]{2})$/.exec(locale || '');
   document.documentElement.lang = m ? `${m[1]}-${m[2].toUpperCase()}` : 'en';
   decorateTemplateAndTheme();
+  // the plugin picks the arm and, for the challenger, swaps in the cohort page's <main>
+  await runExperimentation(doc, experimentationConfig);
   const main = doc.querySelector('main');
   if (main) {
     decorateMain(main);
+    // after decoration (sections carry their metadata), before the first section shows
+    const force = previewForce();
+    const cohort = runCohorts(main, cohortRules, { sampleRUM, getMetadata, force });
+    if (cohort) listenForPicks(force?.id || 'default');
     document.body.classList.add('appear');
     await loadSection(main.querySelector('.section'), waitForFirstImage);
   }
@@ -201,6 +244,11 @@ async function loadLazy(doc) {
 
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
   loadFonts();
+
+  // on-device memory on every page: visits, interests, signed in
+  rememberVisit(cohortRules);
+  watchSignIn(cohortRules);
+  await runExperimentationLazy(doc, experimentationConfig);
 }
 
 /**
@@ -209,7 +257,10 @@ async function loadLazy(doc) {
  */
 function loadDelayed() {
   import('./consent-check.js');
-  // load anything that can be postponed to the latest here
+  if (new URLSearchParams(window.location.search).has('demo')) {
+    loadCSS(`${window.hlx.codeBasePath}/styles/cohort-panel.css`);
+    import('./cohort-panel.js').then((m) => m.default(cohortRules));
+  }
 }
 
 async function loadPage() {
