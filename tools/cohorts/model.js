@@ -336,9 +336,10 @@ export function campaignFor(rules, intent) {
 
 export function previewUrl(origin, path, exp, rules) {
   // everyone else gets the original page: that is the homepage itself, not a forced rule
-  // variations on the homepage itself: ?cohort=original pins it, whatever the visit matches
+  // variations on the homepage itself: ?cohort=none pins it, whatever the visit matches
   if (exp.id === 'default') {
-    return new URL(rules.pocPath === '/' ? '/?cohort=original&demo' : '/', origin).toString();
+    const home = rules.pocPath?.endsWith('/') ? rules.pocPath : '/';
+    return new URL(rules.pocPath === home ? `${home}?cohort=none&demo` : home, origin).toString();
   }
   const u = new URL(path || '/', origin);
   {

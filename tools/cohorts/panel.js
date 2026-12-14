@@ -620,12 +620,16 @@ function renderOverview(root) {
     : 'Shares appear when cohorts.json (homepage-cohorts size.js) is published at /cohorts/cohorts.json.'));
 }
 
+// the homepage: the cohort page itself when it is a folder root (/es-es/), else the site root
+const HOME = rules.pocPath?.endsWith('/') ? rules.pocPath : '/';
+const atHome = (path) => [HOME, `${HOME}index`].includes(path);
+
 function renderChecks(root) {
   const issues = lint(state.doc, rules);
   const def = viewById('default');
-  // cohort sections on the homepage itself (pocPath '/'): the holdout and "everyone else" both get
-  // the default sections of this one document, so there is no second page that could drift
-  const onHome = rules.pocPath === '/' && ['/', '/index'].includes(state.path);
+  // cohort sections on the homepage itself (pocPath '/' or '/es-es/'): the holdout and "everyone
+  // else" both get the default sections of this one document, so there is no second page to drift
+  const onHome = rules.pocPath === HOME && atHome(state.path);
   if (onHome && def) {
     root.append(h('div', 'check ok', `Everyone else and the holdout both get this page's ${def.order.length} default sections, so the holdout comparison is fair.`));
   } else if (state.original && def) {
@@ -696,7 +700,7 @@ function render() {
   }
   const usesCohorts = state.doc.sections.some((s) => COHORT_KEYS.some((k) => s.meta[k]));
   if (!usesCohorts) {
-    const home = ['/', '/index'].includes(state.path) && rules.pocPath && rules.pocPath !== '/';
+    const home = atHome(state.path) && rules.pocPath && rules.pocPath !== HOME;
     app.append(
       h('p', 'status-line', 'This page has no cohort sections, so every visitor sees all of it.'),
       home ? h('p', 'status-line', `The homepage's page variations live on ${rules.pocPath}: open that page to edit them.`) : null,
