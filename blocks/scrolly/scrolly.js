@@ -10,7 +10,8 @@
  *   Frame count       | number of frames (default 264)
  *   Frames per second | default 12
  *   Pixels per second | scroll px per second of the sequence (default 500); sets the block length
- * Without a Frames row the stage stays a plain dark backdrop.
+ * Without a Frames row the block uses the known sequence of the model page (SEQUENCES below),
+ * else the stage stays a plain dark backdrop.
  * Decode tier: template-slotted (each row moved into its layer).
  */
 
@@ -76,6 +77,26 @@ function readConfigRow(row) {
   const link = cells[1].querySelector('a[href]');
   const value = (link ? link.getAttribute('href') : cells[1].textContent).trim();
   return [key, value];
+}
+
+// Sequences of the model pages, from each cupra.com page's scrollytelling configuration. Used
+// when the authored block has no Frames row; authored rows always win.
+const SEQUENCES = {
+  raval: {
+    dir: 'https://www.cupra.com/content/dam/cupra/scrollytelling/raval', count: 264, fps: 12, pps: 500,
+  },
+  formentor: {
+    dir: 'https://www.cupra.com/content/dam/cupra/scrollytelling/formentor', count: 350, fps: 8, pps: 300,
+  },
+  born: {
+    dir: 'https://www.cupra.com/content/dam/cupra/scrollytelling/born-pa', count: 258, fps: 12, pps: 600,
+  },
+};
+
+/** The known sequence for a model page (…/coches/<model>), if any. */
+function knownSequence() {
+  const model = (window.location.pathname.match(/\/coches\/([^/]+?)\/?$/) || [])[1];
+  return (model && SEQUENCES[model]) || null;
 }
 
 // the source picks its portrait (9:16) sequence below this width
@@ -258,6 +279,8 @@ export default function decorate(block) {
   if (ctl) layers.append(ctl);
   rows.forEach((row) => row.remove());
   block.append(stage, layers);
+
+  if (!config.dir) Object.assign(config, knownSequence());
 
   let seq = null;
   if (config.dir) {
