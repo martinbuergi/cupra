@@ -1,37 +1,19 @@
+import { toClassName } from '../../scripts/aem.js';
+
 /**
  * tribe-event — one CUPRA Tribe experience (event, sport, draw, drive or reward).
  *
- * Authoring: a key/value table, one row per field, any order, any row optional.
- *   Kind | Event                       → eyebrow
- *   Title | Rooftop live session       → h1 (a heading in the cell is kept as is)
- *   Colour | #6b4a8a                   → panel tone
- *   Summary | text                     → lede
- *   When / Where / Cost | text         → facts list (any other unknown key is a fact too)
- *   Included | list                    → "What's included"
- *   Good to know | text                → "Good to know"
- *   Action | **link** / *link*         → buttons (strong = primary, em = secondary)
- *   Back | link                        → back link above the eyebrow
+ * Authoring: one block; its content can sit in one cell or several. Parts are found by
+ * element type, not by position in the table:
+ *   plain link before the h1            → back link
+ *   paragraph before the h1             → kind (Event, Sport, Draw, Drive, Reward)
+ *   h1                                  → title
+ *   other paragraphs and lists          → summary
+ *   list whose items start in bold      → facts (**When** Fri 16 Jan · 20:00)
+ *   h2 and what follows it              → a detail section (What's included, Good to know)
+ *   bold or italic link alone in a line → button (bold = primary, italic = secondary)
+ * Section Metadata `Tone` (#rrggbb) colours the panel; otherwise the kind's colour is used.
  */
-
-const ALIASES = {
-  colour: 'tone',
-  color: 'tone',
-  tone: 'tone',
-  kind: 'kind',
-  type: 'kind',
-  title: 'title',
-  summary: 'summary',
-  intro: 'summary',
-  included: 'includes',
-  includes: 'includes',
-  "what's included": 'includes',
-  'good to know': 'notes',
-  notes: 'notes',
-  action: 'actions',
-  actions: 'actions',
-  cta: 'actions',
-  back: 'back',
-};
 
 function el(tag, className, ...kids) {
   const e = document.createElement(tag);
@@ -40,92 +22,70 @@ function el(tag, className, ...kids) {
   return e;
 }
 
-function readRows(block) {
-  const fields = {};
-  const facts = [];
-  [...block.children].forEach((row) => {
-    const [keyCell, valueCell] = row.children;
-    if (!keyCell || !valueCell) return;
-    const label = keyCell.textContent.trim();
-    if (!label) return;
-    const key = ALIASES[label.toLowerCase().replace(/[’‘]/g, "'")];
-    if (key) fields[key] = valueCell;
-    else facts.push({ label, cell: valueCell });
+const isButton = (item) => item.tagName === 'P'
+  && (item.classList.contains('button-wrapper') || Boolean(item.querySelector('a.button')));
+
+const isPlainLink = (item) => {
+  const links = item.tagName === 'P' ? item.querySelectorAll('a[href]') : [];
+  return links.length === 1 && item.textContent.trim() === links[0].textContent.trim();
+};
+
+const isFacts = (item) => item.tagName === 'UL' && item.children.length > 0
+  && [...item.children].every((li) => {
+    const label = li.querySelector('strong');
+    return label && li.textContent.trim().startsWith(label.textContent.trim());
   });
-  return { fields, facts };
-}
-
-function inline(cell) {
-  const only = cell.children.length === 1 ? cell.firstElementChild : null;
-  return only && only.tagName === 'P' ? [...only.childNodes] : [...cell.childNodes];
-}
-
-function section(title, cell, className) {
-  if (!cell || !cell.textContent.trim()) return null;
-  const body = el('div', 'tribe-event-section-body', ...cell.childNodes);
-  if (!body.querySelector('p, ul, ol')) body.replaceChildren(el('p', '', ...body.childNodes));
-  return el('section', `tribe-event-section ${className}`, el('h2', '', title), body);
-}
-
-function actions(cell) {
-  if (!cell) return null;
-  const links = [...cell.querySelectorAll('a[href]')];
-  if (!links.length) return null;
-  const wrap = el('div', 'tribe-event-actions');
-  links.forEach((a, i) => {
-    if (!a.classList.contains('button')) {
-      const em = a.closest('em') && !a.closest('strong');
-      a.classList.add('button', em || i > 0 ? 'secondary' : 'primary');
-    }
-    wrap.append(a);
-  });
-  return wrap;
-}
 
 export default function decorate(block) {
-  const { fields, facts } = readRows(block);
-  const tone = fields.tone?.textContent.trim();
+  const items = [...block.querySelectorAll(':scope > div > div')].flatMap((cell) => [...cell.children]);
+  const title = items.find((item) => item.tagName === 'H1')
+    || items.find((item) => /^H[1-6]$/.test(item.tagName));
+  const titleAt = items.indexOf(title);
 
   const hero = el('div', 'tribe-event-hero');
+  const summary = el('div', 'tribe-event-summary');
+  const facts = el('div', 'tribe-event-facts');
+  const details = el('div', 'tribe-event-details');
+  const actions = el('div', 'tribe-event-actions');
+  let detail = null;
+  let detailBody = null;
+
+  items.forEach((item, i) => {
+    if (isButton(item)) {
+      actions.append(item);
+    } else if (i < titleAt) {
+      if (isPlainLink(item)) {
+        hero.append(el('div', 'tribe-event-back', item));
+      } else {
+        block.dataset.kind = toClassName(item.textContent);
+        hero.append(el('div', 'tribe-event-kind', item));
+      }
+    } else if (item === title) {
+      hero.append(el('div', 'tribe-event-title', item));
+    } else if (isFacts(item)) {
+      facts.append(item);
+      detail = null;
+    } else if (/^H[2-6]$/.test(item.tagName)) {
+      detailBody = el('div', 'tribe-event-section-body');
+      detail = el('section', 'tribe-event-section', item, detailBody);
+      details.append(detail);
+    } else if (detail) {
+      detailBody.append(item);
+    } else {
+      summary.append(item);
+    }
+  });
+
+  const tone = block.closest('.section')?.dataset.tone?.trim();
   if (tone && CSS.supports('color', tone)) block.style.setProperty('--tone', tone);
 
-  const backLink = fields.back?.querySelector('a[href]');
-  if (backLink) {
-    const label = backLink.textContent.trim();
-    backLink.className = 'tribe-event-back';
-    backLink.replaceChildren(el('span', 'mi mi-arrow-left'), el('span', '', label));
-    hero.append(backLink);
-  }
-
-  if (fields.kind) hero.append(el('p', 'tribe-event-kind', fields.kind.textContent.trim()));
-  if (fields.title) {
-    const heading = fields.title.querySelector('h1, h2, h3');
-    hero.append(el('h1', 'tribe-event-title', ...(heading ? heading.childNodes : inline(fields.title))));
-  }
-  if (fields.summary) hero.append(el('div', 'tribe-event-summary', ...fields.summary.childNodes));
+  if (summary.children.length) hero.append(summary);
+  const body = el('div', 'tribe-event-body');
+  [facts, details, actions].forEach((part) => {
+    if (part.children.length) body.append(part);
+  });
 
   const inner = el('div', 'tribe-event-inner', hero);
-  const body = el('div', 'tribe-event-body');
-
-  if (facts.length) {
-    const dl = el('dl', 'tribe-event-facts');
-    facts.forEach(({ label, cell }) => {
-      dl.append(el('div', '', el('dt', '', label), el('dd', '', ...inline(cell))));
-    });
-    body.append(dl);
-  }
-
-  const details = el(
-    'div',
-    'tribe-event-details',
-    section("What's included", fields.includes, 'tribe-event-includes'),
-    section('Good to know', fields.notes, 'tribe-event-notes'),
-  );
-  if (details.children.length) body.append(details);
-
-  const cta = actions(fields.actions);
-  if (cta) body.append(cta);
-
   if (body.children.length) inner.append(body);
   block.replaceChildren(inner);
 }

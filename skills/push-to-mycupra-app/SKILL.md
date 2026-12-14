@@ -9,7 +9,7 @@ license: Apache-2.0
 
 Copy a Tribe experience page into one structured-content record for the **mycupra-app** channel (the Tribe tab of the My CUPRA app).
 
-- Read the page's `tribe-event` block, plus the `tribe-cards` block of `/en/tribe` for the item's position. Ignore every other block.
+- Read the page's `tribe-event` block and its section's Section Metadata (`Tone`), plus the `tribe-cards` block of `/en/tribe` for the item's position. Ignore every other block.
 - Never edit a page or the schema. The only file you write is the output record; the link is registered by the omni-link skill.
 - Never invent content. Leave out a field the page does not support.
 - Do not preview or publish the output.
@@ -30,27 +30,43 @@ Copy a Tribe experience page into one structured-content record for the **mycupr
 1. `content_read` the schema. The JSON Schema is inside the `<code>` element; the record's fields are under `properties.data.properties`, required fields in `properties.data.required` (`title`, `kind`).
 2. `content_read` the source page (default: the current page).
 3. Find the block `div.tribe-event`. If there is none, stop and ask for a Tribe item page.
-4. `content_read` `/en/tribe/index` and find the block `div.tribe-cards`.
+4. Find the `section-metadata` block in the same section as `tribe-event` (if any) and its `Tone` row.
+5. `content_read` `/en/tribe/index` and find the block `div.tribe-cards`.
 
 ## 2. Map
 
-The `tribe-event` block is a key | value table: each row has a label cell and a value cell. Find each field **by its label** (case-insensitive, whitespace normalised), not by row position, so reordered rows map the same way. Ignore rows with other labels (`Back`, `Action`, …) and rows with an empty value.
+The `tribe-event` block holds authored content, not a key | value table. Read all its cells in order as one stream of elements and find each field **by element type and heading**, never by row or cell position (authors may split the content over one or more cells).
 
-| Field | Label on the page | Rule |
+Example (one row, two cells):
+
+```html
+<div class="tribe-event"><div>
+  <div><p><a href="/en/tribe">All Tribe experiences</a></p><p>Event</p><h1>Rooftop live session</h1><p>An evening of …</p></div>
+  <div><ul><li><strong>When</strong> Fri 16 Jan · 20:00–23:00</li><li><strong>Where</strong> …</li><li><strong>Cost</strong> 400 points</li></ul>
+    <h2>What’s included</h2><ul><li>…</li></ul>
+    <h2>Good to know</h2><p>…</p>
+    <p><strong><a href="…">Book a place in the app</a></strong></p><p><em><a href="/en/tribe">See all experiences</a></em></p></div>
+</div></div>
+<div class="section-metadata"><div><div><p>Tone</p></div><div><p>#6b4a8a</p></div></div></div>
+```
+
+| Field | Where on the page | Rule |
 | --- | --- | --- |
-| `kind` | Kind | text, e.g. `Event` |
-| `title` | Title | text |
-| `when` | When | text |
-| `cost` | Cost (or Points) | a whole number: `Free` → `0`; otherwise the digits only (`400 points` → `400`, `1,200 points` → `1200`) |
-| `tone` | Colour (or Color, Tile colour) | text, lowercase, e.g. `#6b4a8a` |
+| `kind` | the `p` before the `h1` that is not just a link (the back link is) | text, e.g. `Event` |
+| `title` | the `h1` | text |
+| `when` | facts list: the `ul` whose items each start with `<strong>`; the item labelled `When` | the text after the `strong` label, trimmed |
+| `cost` | facts item `Cost` (or `Points`) | a whole number: `Free` → `0`; otherwise the digits only (`400 points` → `400`, `1,200 points` → `1200`) |
+| `tone` | Section Metadata `Tone` of the block's section | text, lowercase, e.g. `#6b4a8a`. When missing, the colour of the kind: Event `#6b4a8a`, Sport `#2f7f7a`, Draw `#b2764d`, Drive `#8a3a3a`, Reward `#3a5a8a` |
 | `order` | — | position (1, 2, …) of the card in `tribe-cards` on `/en/tribe` whose link points to this page (compare paths without a trailing slash). Leave it out when no card links to the page |
-| `where` | Where | text |
-| `summary` | Summary | text |
-| `includes` | Included (or What's included) | one entry per list item (`li`), in order |
-| `notes` | Good to know | text |
+| `where` | facts item `Where` | text after the label |
+| `summary` | the `p` elements after the `h1` and before the facts list or the first `h2`, excluding links-only paragraphs (buttons) | text; several paragraphs joined with one space |
+| `includes` | the `ul` under the `h2` "What’s included" (or "Included"; match `'` and `’`) | one entry per `li`, in order |
+| `notes` | the `p` elements under the `h2` "Good to know", excluding links-only paragraphs (buttons) | text |
 
+- Labels and headings match case-insensitively, whitespace normalised; ignore other headings and their content.
+- A links-only paragraph is a `p` whose only content is one `a` (optionally wrapped in `strong` or `em`); those are the back link and the buttons, never a field.
 - Copy text as written: keep `·`, `–`, capitals and punctuation. Do not rewrite, shorten or translate. Normalise whitespace (trim, single spaces).
-- Do not take the page's metadata title (`… | CUPRA Tribe`) or the description; the `Title` and `Summary` rows are the source.
+- Do not take the page's metadata title (`… | CUPRA Tribe`) or the description; the `h1` and the summary paragraph are the source.
 - The source block name for the link is `tribe-event`.
 
 **Checks.** If one fails, stop, show it and ask the user. Do not fix the value yourself.

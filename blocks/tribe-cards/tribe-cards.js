@@ -1,10 +1,12 @@
+import { toClassName } from '../../scripts/aem.js';
+
 /**
  * tribe-cards — grid of CUPRA Tribe experiences, each card links to its page.
  *
- * Authoring: one row per card.
- *   cell 1: kind (first paragraph), linked title (heading or a lone link), then when / cost lines
- *   cell 2 (optional): tone colour, e.g. #6b4a8a
- * The title link makes the whole card clickable.
+ * Authoring: one row per card; its content can sit in one cell or several.
+ *   paragraph before the heading → kind (Event, Sport, Draw, Drive, Reward), sets the card colour
+ *   heading with a link          → title; the link makes the whole card clickable
+ *   paragraphs after the heading → details such as date and cost
  */
 
 function el(tag, className, ...kids) {
@@ -15,35 +17,30 @@ function el(tag, className, ...kids) {
 }
 
 function decorateCard(row) {
-  const [content, toneCell] = row.children;
-  if (!content || !content.textContent.trim()) return null;
+  const items = [...row.children].flatMap((cell) => [...cell.children]);
+  const title = items.find((item) => /^H[1-6]$/.test(item.tagName))
+    || items.find((item) => item.querySelector('a[href]'));
+  if (!title) return null;
+  const titleAt = items.indexOf(title);
 
   const li = el('li', 'tribe-cards-card');
-  const tone = toneCell?.textContent.trim();
-  if (tone && CSS.supports('color', tone)) li.style.setProperty('--tone', tone);
-
-  const link = content.querySelector('a[href]');
-  const heading = content.querySelector('h2, h3, h4')
-    || (link && [...content.children].find((c) => c.contains(link)));
-  const parts = [...content.children].filter((c) => c !== heading);
-  const kind = heading && parts[0] && parts[0].compareDocumentPosition(heading) === 4
-    ? parts.shift() : null;
-
   const panel = el('div', 'tribe-cards-panel');
-  if (kind) panel.append(el('p', 'tribe-cards-kind', kind.textContent.trim()));
+  const meta = el('div', 'tribe-cards-meta');
 
-  const title = el('h3', 'tribe-cards-title');
-  if (link) {
-    link.removeAttribute('class');
-    title.append(link);
-  } else if (heading) {
-    title.append(...heading.childNodes);
-  }
-  panel.append(title);
+  items.forEach((item, i) => {
+    if (i < titleAt) {
+      li.dataset.kind = toClassName(item.textContent);
+      panel.append(el('div', 'tribe-cards-kind', item));
+    } else if (item === title) {
+      panel.append(el('div', 'tribe-cards-title', item));
+    } else {
+      meta.append(item);
+    }
+  });
+
   li.append(panel);
-
-  if (parts.length) li.append(el('div', 'tribe-cards-meta', ...parts.map((p) => el('p', '', ...p.childNodes))));
-  if (link) li.classList.add('has-link');
+  if (meta.children.length) li.append(meta);
+  if (title.querySelector('a[href]')) li.classList.add('has-link');
   return li;
 }
 
