@@ -1,7 +1,8 @@
 /*
  * Where the Cohorts panel's numbers come from.
  *
- *   optel  /cohorts/cohorts.json, published from size.js on Optel data
+ *   optel  /cohorts/cohorts.json from size.js on Optel data: served by the site, or stored in DA
+ *          (not previewed) and read with the author's sign-in
  *   fake   synthetic: the site's fake-data sheet in DA (/optel/fake-data, read with the author's
  *          sign-in, never published) turned into bundles by optel-fake.js and sized here, in
  *          the browser, with size.js's own code
@@ -48,10 +49,25 @@ export function projectOf(sdk) {
   return org && site ? `${org}/${site}` : '';
 }
 
-async function published() {
+/**
+ * The Optel cohorts.json: served by the site, else kept in DA (stored, never previewed: DA does
+ * not preview nested JSON) and read with the author's sign-in, so real numbers stay private.
+ */
+async function published(sdk) {
   try {
     const res = await fetch('/cohorts/cohorts.json', { cache: 'no-store' });
-    return res.ok ? await res.json() : null;
+    if (res.ok) return await res.json();
+  } catch { /* not served */ }
+  const project = projectOf(sdk);
+  if (!project) return null;
+  const url = `https://admin.da.live/source/${project}/cohorts/cohorts.json`;
+  try {
+    const res = typeof sdk.actions?.daFetch === 'function'
+      ? await sdk.actions.daFetch(url)
+      : await fetch(url, { headers: sdk.token ? { Authorization: `Bearer ${sdk.token}` } : {} });
+    if (!res.ok) return null;
+    const json = await res.json();
+    return json?.meta && json?.experiences ? json : null;
   } catch { return null; }
 }
 
@@ -107,7 +123,7 @@ export async function loadCohortsJson({
   const fakeParam = (params.get('fake') || '').toLowerCase();
   const urlOff = ['0', 'off', 'false', 'no'].includes(fakeParam);
   const urlFake = fakeParam && !urlOff ? fakeParam : null;
-  const live = await published();
+  const live = await published(sdk);
   if (!project || urlOff) return { cohortsJson: live, mode: 'optel', decision: null };
   // real numbers win: no switch, no remote code, no DA read
   if (live && !urlFake) return { cohortsJson: live, mode: 'optel', decision: { mode: 'optel', source: 'data', why: 'cohorts.json is published' } };
