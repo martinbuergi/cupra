@@ -16,7 +16,9 @@ export default function TribeItem() {
   const i = items.find((x) => x.slug === slug);
 
   // The app shell scrolls inside .screen, which Next doesn't reset on navigation.
-  useEffect(() => document.querySelector(".screen")?.scrollTo(0, 0), [slug]);
+  useEffect(() => {
+    document.querySelector(".screen")?.scrollTo(0, 0);
+  }, [slug]);
 
   if (!i) {
     return (
