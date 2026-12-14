@@ -8,7 +8,8 @@
     "lint:css": "stylelint \"blocks/**/*.css\" \"styles/*.css\"",
     "lint": "npm run lint:js && npm run lint:css && npm run lint:tokens",
     "lint:fix": "npm run lint:js -- --fix && npm run lint:css -- --fix",
-    "lint:tokens": "node stardust/scripts/stardust/design-tokens.mjs check"
+    "lint:tokens": "node stardust/scripts/stardust/design-tokens.mjs check",
+    "test": "node --test test/*.test.mjs"
   },
   "repository": {
     "type": "git",

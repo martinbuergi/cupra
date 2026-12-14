@@ -3,3 +3,4 @@ helix-importer-ui
 # stardust pipeline tooling and captures (not served runtime code)
 stardust/
 content/
+plugins/
