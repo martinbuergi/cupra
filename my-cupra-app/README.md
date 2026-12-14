@@ -72,15 +72,24 @@ To set it up:
    ```
    Channel rows live in the `channels` sheet of the site config. `{slug}` gives each record its own page (`/tribe/{slug}`).
    **Studio on da.live only shows `https://` channels**; `http://localhost` rows are ignored unless Studio itself runs locally.
-   Without a deployed app, expose the dev server through a tunnel and put that URL in the row:
-   ```sh
-   npm run dev -- -p 3100
-   cloudflared tunnel --protocol http2 --url http://localhost:3100   # prints https://<name>.trycloudflare.com
-   ```
-   `next.config.ts` allows `*.trycloudflare.com` as a dev origin. A quick tunnel gets a new URL on every restart, so update the row each time.
+   The app is deployed to Cloudflare for that (next section); a tunnel also works for quick tests:
+   `cloudflared tunnel --protocol http2 --url http://localhost:3100` (`next.config.ts` allows `*.trycloudflare.com`; the URL changes on every restart).
 4. **Edit:** run `npm run dev` and open
    `https://da.live/app/aemxsc/sc-studio/studio?app=http://localhost:3000/tribe`.
    The header should read `martinbuergi/cupra · 5 records on this page`. Click a title and type. **Send → Preview & Publish** makes the change live.
+
+## Deploy (Cloudflare, free)
+
+`next.config.ts` sets `output: "export"`, so `next build` writes plain static files to `out/`.
+`wrangler.jsonc` serves them as Workers static assets, with no Worker code, which costs nothing on the free plan.
+
+```sh
+npx wrangler login        # once
+npm run deploy            # next build && wrangler deploy
+```
+
+Live at https://my-cupra-app.martinbuergi.workers.dev. The SC Studio channel rows point there.
+Each `/tribe/{slug}` page is generated at build time from the live index, so **redeploy after publishing a new Tribe record**; edits to existing records need no redeploy.
 
 To make another screen editable, add a model and records in `sc-setup/` and read them with `useRecords()`.
 Then mark the elements the same way.
